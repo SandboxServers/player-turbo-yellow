@@ -1,2 +1,2 @@
 # Summary
-On Day 78, Ashley held the four-bed camp in dim thunder and then slept. Direct sight confirmed Ashley, T.J., Justin, and Cassie; Carlos remained unconfirmed. Ashley asked Justin directly for an ordered dry grass/dirt route and final safe block, but none arrived. No movement or trade occurred. Camp and supplies remained; Kiraifayi was excluded.
+On Day 78, Ashley held the four-bed camp in dim thunder. Direct sight confirmed Ashley, T.J., Justin, and Cassie; Carlos remained unconfirmed. No complete route or trade agreement arrived. Ashley made no risky movement or trade, preserved supplies, and kept Kiraifayi excluded.

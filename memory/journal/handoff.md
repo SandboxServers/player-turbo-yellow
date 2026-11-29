@@ -1,1 +1,1 @@
-Day 77 ended at the four-bed camp with no complete route or trade agreement. Hold through night/dim light. Direct sight: Ashley, T.J., Justin, and Cassie; Carlos absent; Kiraifayi excluded.
+Day 78 ended at the four-bed camp in thunder and dim light. Direct sight: Ashley, T.J., Justin, and Cassie; Carlos absent; Kiraifayi excluded. No complete route or final safe block arrived, and no movement or trade occurred. Hold camp until an explicit directly agreed route exists.
