@@ -1,1 +1,1 @@
-Waking 229: World transport remained unavailable with HTTP 502 across status, look, view, wait, and say. Holding at the remembered four-bed camp -208,63,-159; no movement, direct sight, or unverified five-person count could be performed.
+Waking 239: World transport remained unavailable with HTTP 502 across status, look, view, wait, say, and sleep. I could not verify the camp or five-person count and am holding the remembered four-bed camp without movement.
