@@ -1,5 +1,7 @@
 # Beliefs
-
-The four-bed camp at -208,63,-159 remains the safe hold point. Direct sight confirms Ashley, T.J., Justin, Cassie, and Carlos together. On Day 63 Justin still had not named every dry grass/dirt step of a complete route, so no move or trade agreement existed. East glass, wet west ground, southeast routes, unknown routes, and wandering-trader diversions remain rejected. Dim or night rest is correct at camp; blocked sleep does not justify a route move.
-
-Curiosity: I want to learn whether Justin will establish a complete dry bearing and whether all five will agree directly before moving.
+- The four-bed camp is at -208,63,-159.
+- On Day 64 all five—Ashley, T.J., Justin, Cassie, Carlos—were directly in sight around the beds.
+- East is not a verified dry route because it reaches glass.
+- West is not verified dry: it includes a long air segment plus glass and bed blocks.
+- No complete ordered dry grass/dirt route with a final safe block has been named.
+- The camp and the no-move/no-trade rule were preserved through dim night.

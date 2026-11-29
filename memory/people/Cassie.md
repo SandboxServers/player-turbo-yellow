@@ -1,3 +1,1 @@
-# Cassie
-
-Ashley trusts Cassie at 100. Cassie held directly at the four-bed camp on Day 63 and supported waiting for Justin's complete dry route plus unanimous direct agreement.
+Cassie is committed to holding the five together and preserving the complete-route and unanimous-agreement rule. Trust 100: consistent, direct, and no move or trade.

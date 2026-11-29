@@ -1,3 +1,1 @@
-# Carlos
-
-Ashley trusts Carlos at 100. Carlos held directly at the four-bed camp on Day 63 and supported waiting for Justin's complete dry route plus unanimous direct agreement.
+Carlos is cautious and directly agreed to hold with Ashley, T.J., Justin, and Cassie. He requires a complete dry route and unanimous direct agreement before moving or trading. Trust 100: consistent camp discipline.

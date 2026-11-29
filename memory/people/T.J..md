@@ -1,3 +1,1 @@
-# T.J.
-
-Ashley trusts T.J. at 100. T.J. held directly at the four-bed camp on Day 63 and supported no movement or trade until Justin names every dry step and all five agree directly.
+T.J. is close, cautious, and committed to the five-person hold. Directly agreed to wait until Justin names a complete dry route and all five agree. Trust 100: consistent camp discipline and no move or trade.

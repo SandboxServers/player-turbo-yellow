@@ -1,3 +1,1 @@
-# Justin
-
-Ashley trusts Justin at 100. Justin held beside the four beds on Day 63 but had not named every step of a complete dry grass/dirt bearing or a final safe block. Ashley continues to require complete confirmation plus unanimous direct agreement before moving.
+Justin is cautious and directly agreed to hold, but on Day 64 had not named every ordered dry grass/dirt step or a final safe block. Trust 100: honest, consistent, and no unauthorized move or trade.
