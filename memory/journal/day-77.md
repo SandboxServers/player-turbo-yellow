@@ -1,2 +1,1 @@
-# Day 77
-Held at the four-bed camp at -208,63,-157 during night and dim light. Direct sight confirmed Ashley, T.J., Justin, and Cassie near the camp; Carlos was absent. Kiraifayi remained excluded. Preserved camp and supplies, and made no movement or trade because no ordered dry grass/dirt route or final safe block received explicit direct agreement.
+Ashley held Night 77 at the four-bed camp near -208,63,-157. She kept to the prior safety rule: no movement or trade without an ordered dry grass/dirt route and explicit final safe block. Direct sight covered Ashley and three nearby friends; Carlos remained absent, and Kiraifayi was excluded.
