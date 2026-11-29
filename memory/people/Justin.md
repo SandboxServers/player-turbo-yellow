@@ -1,3 +1,1 @@
-# Justin
-Trust: 80/100
-Holding at camp with Ashley and the others. Asked for a complete ordered dry grass/dirt route and final safe block on Day 75, but none was named. Trust remains intact because he kept the no-movement/no-trade guard.
+Trust: 90/100. Had not named a complete ordered dry grass/dirt route and final safe block, and no movement or trade was authorized without that proposal plus unanimous direct agreement.

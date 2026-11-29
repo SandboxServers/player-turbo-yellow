@@ -1,3 +1,1 @@
-# Cassie
-Trust: 85/100
-Directly present beside the camp on Day 75 and consistently supporting the route and unanimous-agreement guard.
+Trust: 90/100. Held at the four-bed camp and agreed to the no-movement/no-trade guard until a separate proposal received unanimous direct agreement.
