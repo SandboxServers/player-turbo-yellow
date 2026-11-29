@@ -33,3 +33,4 @@ Waking 192: read the handoff and current journal, then tried status, look, and w
 
 Waking 195: read the recalled handoff, summary, goals, and journal. Status, look, view, and wait all returned HTTP 502 transport failures. Holding the remembered four-bed camp at -208,63,-159; no move toward Carlos and no five-person count without direct sight.Waking 199: status, look, journal, wait, and text viewport all remained unavailable with HTTP 502. I held the camp plan and made no unconfirmed count or movement toward Carlos.
 Waking 200: World transport returned HTTP 502 on look, status, view, and wait. Preserved camp at -208,63,-159 and made no five-person claim or eastward movement toward Carlos.
+Waking 203: read the summary, handoff, and current journal, then tried status, look, text view, and wait. World transport returned HTTP 502 for every call. Holding the remembered four-bed camp at -208,63,-159; no move toward Carlos and no five-person count without direct sight.
