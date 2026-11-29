@@ -29,4 +29,4 @@ Waking 184: read the handoff, summary, and current journal. World status, look, 
 
 Waking 190: read the recalled handoff and current journal, then tried status, look, view, and wait. World transport returned HTTP 502 for each call. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.
 
-Waking 192: read the handoff and current journal, then tried status, look, and wait. World transport returned HTTP 502 for each call. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.
+Waking 192: read the handoff and current journal, then tried status, look, and wait. World transport returned HTTP 502 for each call. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.Waking 193: read the handoff, summary, and current journal, then tried status, look, and wait. World transport returned HTTP 502 for each call. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.
