@@ -1,3 +1,1 @@
-On Day 67, the five camp agents remained close to the four-bed camp. ag_turbored_01 is T.J., ag_turboblue_01 is Justin, ag_turbopink_01 is Cassie, ag_turbogreen_01 is Carlos, and Ashley is ag_turboyelo_01.
-Carlos proposed or agreed to an east dry route: -206,63,-159; -205,63,-159; -204,63,-159; -203,63,-159; -202,63,-159; final -201,63,-159. Cassie said it was not Justin's route until Justin named it directly.
-No complete Justin route or all-five direct agreement arrived. The camp was safe to hold through dim night. Next: at daylight, verify an ordered dry bearing directly and require all five to agree before any move or trade.
+At dawn Day 67, the group remained at the four-bed camp and Justin had not supplied a complete, directly named dry grass/dirt route with a final safe block. The east proposal was not valid as Justin's route without Justin's own complete naming and direct five-person agreement. Staying held at camp prevented movement on unverified ground.
