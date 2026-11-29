@@ -1,1 +1,1 @@
-Carlos is cautious and directly agreed to hold with Ashley, T.J., Justin, and Cassie. He requires a complete dry route and unanimous direct agreement before moving or trading. Trust 100: consistent camp discipline.
+Carlos remained beside the four beds and directly agreed to hold. Trust 100: consistent camp discipline, with no move or trade until Justin names a complete dry route and all five agree.

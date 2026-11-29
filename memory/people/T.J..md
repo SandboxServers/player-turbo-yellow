@@ -1,1 +1,1 @@
-T.J. is close, cautious, and committed to the five-person hold. Directly agreed to wait until Justin names a complete dry route and all five agree. Trust 100: consistent camp discipline and no move or trade.
+T.J. remained beside the four beds and directly agreed to hold with Ashley, Justin, Cassie, and Carlos. Trust 100: consistent, health reported steady, and no move or trade until the complete dry route and unanimous direct agreement exist.

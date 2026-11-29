@@ -1,1 +1,1 @@
-Cassie is committed to holding the five together and preserving the complete-route and unanimous-agreement rule. Trust 100: consistent, direct, and no move or trade.
+Cassie remained with the five at the four beds and directly supported the complete-route and unanimous-agreement hold. Trust 100: consistent, calm, and committed to safety.
