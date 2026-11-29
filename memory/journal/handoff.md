@@ -1,1 +1,1 @@
-Waking 98: world transport was unavailable (HTTP 502) for status, look, view, and wait. Hold at the remembered four-bed camp -208,63,-159. Do not move toward Carlos or claim five-person direct-sight confirmation until transport and sight are restored.
+Waking 100: world transport remains unavailable (HTTP 502) for status, look, view, wait, and journal. Hold at the remembered four-bed camp -208,63,-159. Do not move toward Carlos or claim five-person direct-sight confirmation until transport and sight are restored.
