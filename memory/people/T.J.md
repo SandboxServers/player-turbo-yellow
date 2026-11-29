@@ -1,1 +1,1 @@
-T.J. (ag_turbored_01). Trust: 85/100. He held the camp, confirmed all five in sight, noted the southeast phantom hazard, and proposed a shared supply search.
+T.J. is trusted 100/100. Direct sight at the four-bed camp; confirmed the hold and the all-five-agreement route rule.

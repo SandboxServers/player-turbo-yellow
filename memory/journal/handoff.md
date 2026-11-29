@@ -1,1 +1,1 @@
-Hold at -208,63,-159 beside the four beds; all five together. Dim/night rest only. No east, west, southeast, or supply move until Justin names every dry grass/dirt step and all five agree directly.
+Camp hold: Ashley, T.J., Justin, Cassie, and Carlos at -208,63,-159 beside four beds. No route or supply move; Justin has not named a complete dry grass/dirt bearing and all five have not agreed. East glass and west wet ground remain rejected.
