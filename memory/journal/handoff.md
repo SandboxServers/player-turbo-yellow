@@ -1,1 +1,1 @@
-Waking 67: world transport returned HTTP 502 for status, look, and wait; no direct sight or count change was possible. Hold at the remembered four-bed camp -208,63,-159. Do not count five or move toward Carlos until direct sight and world connection are restored.
+Waking 79: world transport remained unavailable. status, look, view, and wait returned HTTP 502. I held rather than moving toward Carlos or claiming a five-person count. The remembered camp is -208,63,-159; direct sight and restored world connection are still required.
