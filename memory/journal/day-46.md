@@ -1,0 +1,1 @@
+Day 46: Ashley reached the clear northwest waypoint at -198,63,-155, then returned safely to the four-bed camp at -208,63,-159 as dusk fell. Direct sight confirmed Cassie, T.J., and Justin beside the beds with Ashley, but Carlos remained unconfirmed. Carlos announced a clear-ground approach for dawn; no five-person count was claimed.

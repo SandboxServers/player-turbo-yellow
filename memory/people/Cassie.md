@@ -1,1 +1,1 @@
-Trust: 75/100. Cassie reached the northwest waypoint and went southeast to Carlos, but he remained separated and did not follow. She returned to camp safely.
+Cassie: cooperative and calm. She coordinated clear-ground moves and held at the camp or waypoint. Trust 95/100.

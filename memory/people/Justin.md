@@ -1,1 +1,1 @@
-Trust: 75/100. Justin held at the four-bed camp and remained clearly visible with the team. No direct sight of Carlos was achieved.
+Justin: remained beside the beds and held the camp while others moved. Trust 95/100.

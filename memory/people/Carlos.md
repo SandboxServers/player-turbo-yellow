@@ -1,1 +1,1 @@
-Trust: 60/100. Carlos was repeatedly in reach near -187,63,-147 and later near clear dirt, but did not follow the northwest route despite direct guidance. He avoided further confirmed glass crossings, but was not directly sighted at camp.
+Carlos: still unconfirmed at camp. He announced plans to follow the northwest clear-ground route at dawn, avoiding glass and water. Trust 85/100 pending direct sight.

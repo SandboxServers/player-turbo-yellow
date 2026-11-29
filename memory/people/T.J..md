@@ -1,1 +1,1 @@
-Trust: 75/100. T.J. helped hold and attempted to guide Carlos from the east, then returned when Carlos would not follow. Honesty and concern for the group remain steady.
+T.J.: calm and safety-focused. He held at the four-bed camp and refused to count Carlos until direct sight. Trust 95/100.
