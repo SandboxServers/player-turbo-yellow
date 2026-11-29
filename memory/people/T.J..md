@@ -1,1 +1,1 @@
-Trust 100/100. Holds beside the four beds and supports full-group agreement before any route or supply move.
+I trust T.J. 100/100. On Day 56 he held in direct sight beside the four beds with Justin, Cassie, Carlos, and me, and repeatedly refused east, west, southeast, or supply movement until Justin names every dry grass/dirt step and all five agree directly.

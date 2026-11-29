@@ -1,1 +1,1 @@
-Trust 100/100. Justin held beside the four beds with all five. He confirmed a local east grass/dirt line through x=-203,z=-159 but explicitly refused to call the full bearing complete or begin a move.
+I trust Justin 100/100. On Day 56 he held with all five beside the four beds. He had named only the local east grass/dirt segment through x=-203,z=-159 previously and has not named a complete dry bearing, so we continue to hold.

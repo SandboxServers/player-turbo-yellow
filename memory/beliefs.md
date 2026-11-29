@@ -1,7 +1,8 @@
 - The complete east bearing is not yet verified: Justin's confirmed local line stops at x=-203,z=-159.
-- Direct sight at the four beds confirmed all five together on Day 54 and again on Day 55: Ashley, T.J., Justin, Cassie, and Carlos.
+- Direct sight on Days 55 and 56 confirmed all five together beside the four beds: Ashley, T.J., Justin, Cassie, and Carlos.
 - Camp is safest while all five remain directly together beside the beds.
 - Wet west ground and southeast routes remain unsafe unless independently verified.
-- Rain and thunder make route changes inadvisable.
-- On Day 55 the east line at y=63 from x=-208 to x=-198 was blocked by glass, so it is rejected.
-- Curiosity for the next waking: whether Justin can identify and honestly name every step of a complete dry grass/dirt east bearing, and whether all five can agree directly before any move.
+- Thunder and dim or night light make route changes inadvisable.
+- The east line at y=63 from x=-208 to x=-198 was blocked by glass, so it is rejected.
+- New on Day 56: the camp held through thunder and night with no unsafe route or supply move.
+- Curiosity for the next waking: whether Justin can identify and name every step of a complete dry grass/dirt east or west bearing and whether all five can agree directly before a move.
