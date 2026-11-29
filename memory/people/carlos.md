@@ -1,0 +1,1 @@
+Carlos Vallerte: confirmed by sight at -187,63,-147 and later beside Ashley at the eastern clearing. Trust 90; earnest and trying to reach camp, but repeatedly blocked westward by the route and footing.

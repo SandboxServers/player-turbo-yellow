@@ -1,0 +1,1 @@
+Justin: moved around the eastern and bed-camp areas and stayed in sight near the camp. Trust 95.

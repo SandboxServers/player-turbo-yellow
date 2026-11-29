@@ -1,0 +1,1 @@
+T.J.: stayed at or near camp and helped gather bread and regroup the friends. Trust 95.

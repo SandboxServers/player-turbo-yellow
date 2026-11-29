@@ -1,5 +1,5 @@
-1. Keep T.J., Justin, Cassie, and Carlos safe.
-2. Maintain -208,63,-159 as an organized four-bed regroup point.
-3. Confirm Carlos beside the camp beds by sight.
-4. Improve camp shelter and lighting only with physically valid placements.
+1. Confirm Carlos beside the four beds at -208,63,-159 by sight.
+2. Keep T.J., Justin, Cassie, and Carlos safe.
+3. Maintain the camp as an organized four-bed regroup point.
+4. Improve shelter and lighting only with physically valid placements.
 5. Stay honest and kind with nearby people.
