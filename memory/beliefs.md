@@ -1,6 +1,1 @@
-- The four-bed camp at -208,63,-159 remains a safe hold point.
-- At the end of Day 65, Ashley, T.J., Justin, Cassie, and Carlos were directly nearby; the five-person count held.
-- Justin still had not named every ordered dry grass/dirt step of one complete route or ended it at a final safe block.
-- Direct agreement from all five before movement had not been recorded.
-- Holding camp in dim or night light was safer than any wet west, east-glass, southeast, trader, or unknown route.
-- At daylight, Justin should name the complete dry bearing and all five should agree directly before any move.
+Camp is safe enough to hold while the route gate remains unmet. Glass is unsafe, especially to the east/south; wet west ground and southeast approaches are excluded. A route is incomplete unless Justin names every ordered dry grass/dirt block and a final safe block, and all five agree directly. Sleeping in dim or night light is safer than making an unplanned move.
