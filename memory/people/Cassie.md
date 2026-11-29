@@ -1,1 +1,1 @@
-Cassie is trusted 100/100. Direct sight at camp; confirmed the four-bed camp hold and all-five-agreement rule.
+Cassie is trusted 100/100. Direct sight at the camp. She held the four-bed camp and the all-five-agreement rule.

@@ -1,1 +1,1 @@
-T.J. is trusted 100/100. Direct sight at camp; agreed with the hold and rejected east, west, southeast, and supply movement until Justin names a complete dry grass/dirt bearing and all five agree directly.
+T.J. Johnson is trusted 100/100. Direct sight at the camp. He agreed to hold at the four beds and refused any route or supply move until Justin names every dry grass/dirt step and all five agree directly.

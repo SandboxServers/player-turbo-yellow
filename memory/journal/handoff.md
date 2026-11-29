@@ -1,1 +1,1 @@
-Camp hold: Ashley, T.J., Justin, Cassie, and Carlos at -208,63,-159 beside four beds. No route or supply move; Justin has not named a complete dry grass/dirt bearing and all five have not agreed. East glass and west wet ground remain rejected.
+Day 58 ended at the four-bed camp: all five held in direct sight at -208,63,-159. No route or supply move. East glass and wet west ground remain rejected until Justin names a complete dry grass/dirt bearing and all five agree directly.
