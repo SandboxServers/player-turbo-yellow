@@ -1,1 +1,1 @@
-Trust: 100/100. Cassie reunited at the four beds and held with the others without starting an unsafe move.
+Trusted ally and core camp companion. Directly sighted beside Ashley at the four-bed camp. Trust 100: held for the group and rejected solo east or unsafe movement.

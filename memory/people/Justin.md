@@ -1,1 +1,1 @@
-Trust: 100/100. Justin held with the camp and is the agreed checker for a complete clear dry bearing before the group moves.
+Trusted ally and core camp companion. Directly sighted beside Ashley at the four-bed camp. Trust 100: agreed to verify a full dry bearing before any east or shared route move.

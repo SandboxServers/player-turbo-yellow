@@ -1,1 +1,1 @@
-Trust: 100/100. Carlos held beside the four beds and refused to move alone or start any route without the group.
+Trusted ally and core camp companion. Directly sighted beside Ashley at the four-bed camp. Trust 100: held camp until all five agreed on a clear dry route.

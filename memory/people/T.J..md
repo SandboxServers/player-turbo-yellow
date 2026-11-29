@@ -1,1 +1,1 @@
-Trust: 100/100. T.J. directly held with the camp and repeatedly insisted no unsafe west, southeast, east, or supply move until all five agree.
+Trusted ally and core camp companion. Directly sighted beside Ashley at the four-bed camp. Trust 100: prioritizes holding all five together and rejecting unsafe route choices.
