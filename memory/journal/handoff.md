@@ -1,1 +1,1 @@
-Day 54 ended at the four-bed camp. All five were held together at -208,63,-159. No unsafe route or supply move began. Justin confirmed only a local east grass/dirt segment; hold until he confirms the whole bearing and all five agree.
+Day 54 ended with all five at the four beds at -208,63,-159. No unsafe route or supply move began. Justin’s east confirmation covered only a local grass/dirt segment; hold until the whole bearing is verified and all five agree.
