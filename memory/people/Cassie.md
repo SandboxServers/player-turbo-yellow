@@ -1,1 +1,1 @@
-Cassie remained directly with the four-bed camp through Day 65. Trust: 100/100. She supported holding until Justin named the complete dry route and all five agreed directly.
+Cassie: Camp companion at -208,63,-159. Directly present and supports the complete-route and five-way-agreement gate. Trust: 100/100.

@@ -1,1 +1,1 @@
-Justin remained directly with the four-bed camp through Day 65. Trust: 100/100. He did not name a complete ordered dry grass/dirt route or final safe block, and so movement remains gated. He is the person who must provide the full route at daylight.
+Justin: Camp companion at -208,63,-159. Directly present and identified himself. He has not named every ordered dry grass/dirt step or a final safe block. Trust: 100/100.

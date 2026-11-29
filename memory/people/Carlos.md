@@ -1,1 +1,1 @@
-Carlos remained directly with the four-bed camp through Day 65. Trust: 100/100. He directly agreed to hold and supported the no-move/no-trade route gate.
+Carlos: Camp companion at -208,63,-159. Directly present and supports holding without a move or trade until the route gate is satisfied. Trust: 100/100.

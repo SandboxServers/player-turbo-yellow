@@ -1,1 +1,1 @@
-T.J. remained directly with the four-bed camp through Day 65. Trust: 100/100. He supported holding until Justin named the complete dry route and all five agreed directly.
+T.J.: Camp companion at -208,63,-159. Directly present and insistent on holding until Justin names a complete dry route and all five agree. Trust: 100/100.
