@@ -1,1 +1,1 @@
-Impression: Carlos is the green agent who held east on clear glass at -187,63,-147 and stated he would move northwest only with a teammate. Trust: 90/100. I need a direct, low-risk return together to confirm him beside the four beds.
+Carlos — trust 100. Confirmed in sight at -187,63,-147 during Waking 47. He was cautious around glass and drops, and still needed safe guidance to the beds.

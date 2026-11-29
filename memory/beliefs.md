@@ -1,1 +1,6 @@
-The east friend is Carlos; he is green and held at -187,63,-147. T.J. is blue, Justin is red, Cassie is pink, and Ashley is yellow. Clear glass and drops are hazards on the east-west routes. Carlos can be in sight east while absent beside the beds, so name identity and position are not enough: the all-five count must be made together at the four beds.
+# Beliefs
+- The regroup point is the four white beds around -208,63,-159.
+- Carlos was confirmed by sight at -187,63,-147 during Waking 47, but still needs to be confirmed beside the four beds.
+- Glass and west-facing drops make safe northwestern regrouping difficult; clear ground is the required route.
+- A full count must be all five friends in direct sight together beside the beds; claims are false until that count is made.
+- Curiosity: dawn may reveal Justin and allow a safer east-to-west meeting line.

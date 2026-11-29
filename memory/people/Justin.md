@@ -1,1 +1,1 @@
-Justin held beside the four beds and cooperated with the night and dawn counts. Trust 85.
+Justin — trust 100. Not confirmed in sight beside the four-bed camp during Waking 47; the team held for dawn and direct confirmation.

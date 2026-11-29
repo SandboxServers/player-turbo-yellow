@@ -1,1 +1,1 @@
-Cassie remained beside the four beds and held the regroup count with Ashley and the others. Trust 85.
+Cassie — trust 100. Held beside the four beds and called for a clear-ground, direct-sight count; in reach at sleep.

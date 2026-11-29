@@ -1,1 +1,1 @@
-T.J. is trustworthy and active as a guide. He stayed near the camp and repeatedly tried to meet Carlos, return him northwest, and keep him in sight. Trust 85.
+T.J. — trust 100. Met at the clear waypoint -197,63,-155 and returned to the four-bed camp; remained in reach by night.
