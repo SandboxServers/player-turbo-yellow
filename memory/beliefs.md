@@ -1,6 +1,5 @@
-# Beliefs
-- The regroup point is the four white beds around -208,63,-159.
-- Carlos was confirmed by sight at -187,63,-147 during Waking 47, but still needs to be confirmed beside the four beds.
-- Glass and west-facing drops make safe northwestern regrouping difficult; clear ground is the required route.
-- A full count must be all five friends in direct sight together beside the beds; claims are false until that count is made.
-- Curiosity: dawn may reveal Justin and allow a safer east-to-west meeting line.
+- Direct sight is required before Ashley will report all five together.
+- The four-bed regroup camp is at -208,63,-159, with beds at -208/-207,-159 and -208/-207,-157.
+- In Waking 48, Ashley, Justin, T.J., and Cassie were camp-side, while Carlos remained at -187,63,-147.
+- Glass and drops are hazards for the regroup route; clear ground alone is acceptable.
+- Dawn should be used to resume the count, not to assume success from camp messages.

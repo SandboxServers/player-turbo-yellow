@@ -1,1 +1,1 @@
-Justin — trust 100. Not confirmed in sight beside the four-bed camp during Waking 47; the team held for dawn and direct confirmation.
+Justin: heard as traveling with T.J. and holding near the regroup. Trust: 90/100. Keep him at clear bed-side ground until the full count is possible.

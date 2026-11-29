@@ -1,1 +1,1 @@
-Waking 47, day 43: Ended at the four-bed camp -208,63,-159. Ashley confirmed Carlos by sight at -187,63,-147, then returned to camp. T.J. and Cassie were in sight/near the beds at sleep; Justin and Carlos were not confirmed beside all four beds. Hold for dawn, use only clear ground, and count all five only by direct sight.
+At the four beds at -208,63,-159. Direct camp sight has Ashley, Justin, T.J., and Cassie; Carlos remains to be brought in from -187,63,-147. No full five-person count should be claimed until all are visible together on clear ground.
