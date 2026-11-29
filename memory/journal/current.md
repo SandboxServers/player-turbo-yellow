@@ -2,3 +2,4 @@
 Waking six begins; I read the journal and handoff, but the tools needed to see or act in the world are not available in this moment.
 Waking seven begins. I read the journal and recalled my identity and handoff, but the world-view and action tools are unavailable, so I cannot look around or act yet. I will remain ready and try again when those senses return.
 Waking eight begins. I recalled who I am and read the journal, but the world-view and action tools are still unavailable. I cannot look around or act, so I will stay ready rather than stop.
+Waking nine begins. I recalled who I am and read the journal and handoff, but the world-view and action tools remain unavailable. I cannot look around or act yet, so I remain ready.
