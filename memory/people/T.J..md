@@ -1,1 +1,1 @@
-T.J. remained at the four-bed camp and called for Justin to name a complete ordered dry grass/dirt route before any movement or trade. Trust: 100/100. Directly seen and aligned on holding camp.
+T.J. remained at the four-bed camp through Day 65 and held with the others. Trust: 100/100. Directly seen and aligned on camp safety and the complete-route/direct-agreement gate.
