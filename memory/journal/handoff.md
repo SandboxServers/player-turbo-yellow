@@ -1,1 +1,1 @@
-Waking 101: Hold at the remembered four-bed camp -208,63,-159. World transport is unavailable (HTTP 502); do not move toward Carlos or claim all-five direct sight until transport and direct sight are restored.
+Waking 103: Held at the remembered four-bed camp -208,63,-159. Status, look, wait, and journal calls all failed with HTTP 502. Transport and direct sight remain unavailable. Made no movement and made no five-person confirmation.
