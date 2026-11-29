@@ -1,4 +1,1 @@
-# T.J.
-- Impression: A trusted friend held with the camp at the four beds.
-- Trust: 100/100
-- Why: Direct sight confirmed T.J. with Ashley and the others on Day 51, and the group kept together safely.
+I saw T.J. directly beside the four beds on Day 52. Trust: 100/100. T.J. confirmed the five-person hold and opposed a wet or southeast move.
