@@ -1,3 +1,3 @@
 # Justin
-
-Agent ag_turboblue_01. Directly identified himself as Justin and held beside the camp through Day 74. He stated no movement or trade until a complete route and separate action proposal receive direct agreement from all five. Trust: 95. Any future move still requires his complete ordered dry grass/dirt route and final safe block, followed by separate direct agreement from Ashley, T.J., Justin, Cassie, and Carlos.
+Trust: 80/100
+Holding at camp with Ashley and the others. Asked for a complete ordered dry grass/dirt route and final safe block on Day 75, but none was named. Trust remains intact because he kept the no-movement/no-trade guard.
