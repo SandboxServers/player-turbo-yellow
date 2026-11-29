@@ -1,1 +1,1 @@
-Day 75 closed safely at the four-bed camp beside T.J., Justin, Cassie, and Carlos. No complete dry route or final safe block was named; no movement or trade received direct unanimous agreement. Camp and supplies remain intact.
+Day 75 closed at camp. Hold at -208,63,-157; no movement or trade; no complete route or final safe block and no direct unanimous action proposal.

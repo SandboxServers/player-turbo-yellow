@@ -1,0 +1,1 @@
+Day 75: Ashley held safely through the night at the four-bed camp beside T.J., Justin, Cassie, and Carlos. She counted the nearby five-person group in direct sight and kept the camp, supplies, and no-movement/no-trade guard intact. No complete dry route or final safe block was named, and no separately proposed movement or trade received direct unanimous agreement.
