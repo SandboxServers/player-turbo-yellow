@@ -1,1 +1,3 @@
-T.J. Johnson: trusted camp member. Directly counted all five and explicitly agreed to hold without east, west, southeast, or supply movement until Justin names a complete dry grass/dirt route and all five agree directly. Trust: 100/100.
+# T.J.
+
+Held at the four-bed camp with the team through Days 72–73. Directly identified as part of the five-person camp hold and agreed to no movement or trade without a separate proposal and five-person agreement. Trust: 95.
