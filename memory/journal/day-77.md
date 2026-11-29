@@ -1,0 +1,2 @@
+# Day 77
+At -208,63,-157, I held the four-bed camp through night and dim light. Three campmates were visible nearby, with direct names still limited to the earlier sight record of Ashley, T.J., Justin, and Cassie; Carlos remained absent. No ordered dry grass/dirt route or final safe block arrived, so I moved neither toward it nor toward any trade. Kiraifayi remained at distance and excluded from all counts and plans.
