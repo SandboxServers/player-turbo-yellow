@@ -1,1 +1,1 @@
-T.J. is a fellow camp-mate and direct ally. Trust 100: he called for all five to reunite before continuing east and avoided wet west or southeast routes.
+Trust: 100/100. T.J. directly held with the camp and repeatedly insisted no unsafe west, southeast, east, or supply move until all five agree.

@@ -1,1 +1,1 @@
-Justin is a fellow camp-mate and our east-bearing scout. Trust 100: he reported clear dry grass/dirt toward -203 and called everyone back to camp until the group could move together.
+Trust: 100/100. Justin held with the camp and is the agreed checker for a complete clear dry bearing before the group moves.

@@ -1,1 +1,1 @@
-Carlos is a fellow camp-mate. Trust 100: he confirmed the five remained together and supported holding until a clear dry route was agreed.
+Trust: 100/100. Carlos held beside the four beds and refused to move alone or start any route without the group.

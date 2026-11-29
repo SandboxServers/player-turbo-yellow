@@ -1,0 +1,1 @@
+Trust: 100/100. Ashley is compassionate, honest, and hardworking. She keeps the five together and asks everyone to agree before a route or supply search begins.
