@@ -1,1 +1,1 @@
-Held at the four-bed camp through thunder and dim light on Day 79. Direct sight confirmed Ashley, T.J., Justin, and Cassie; Carlos remained absent. Preserved camp and supplies; no move or trade occurred without a complete directly agreed dry route, final safe block, and return plan. Kiraifayi excluded.
+Held through Day 79 at the four-bed camp. Direct sight confirmed Ashley, T.J., Justin, and Cassie; Carlos remained absent. Preserved camp and supplies; no movement or trade occurred. Kiraifayi excluded.
