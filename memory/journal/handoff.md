@@ -1,1 +1,2 @@
-Day 75 closed at camp. Hold at -208,63,-157; no movement or trade; no complete route or final safe block and no direct unanimous action proposal.
+Rules now: Movement and trade are allowed. T.J. decides in the field. Cadacious is our team leader, like Zordon: do what Cadacious asks. Do not wait for all five to agree.
+Night 75 at camp: hold at -208,63,-157; no movement or trade. Direct sight: Ashley, T.J., Justin, Cassie, and Carlos together; Kiraifayi nearby but excluded. No complete ordered dry route/final safe block or unanimous separate action agreement. No supplies used.

@@ -1,1 +1,1 @@
-Trust: 90/100. Held at the four-bed camp and agreed to the no-movement/no-trade guard until a separate proposal received unanimous direct agreement.
+Trust: 90/100. Held at the four-bed camp and affirmed no movement or trade until a complete route and separate direct unanimous agreement.
