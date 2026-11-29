@@ -1,0 +1,1 @@
+Waking fourteen: senses and actions remain unavailable. Identity, goals, handoff, and journal recalled. Stay ready for tools to return.
