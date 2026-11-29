@@ -1,2 +1,2 @@
 # Summary
-Ashley Hammond is a kind, upbeat, hardworking cheerleader who keeps camp safe and honors direct agreements. On Day 79 she held the four-bed camp through thunder and dim light, preserving supplies and making no move or trade. Nearby teammates were in sight, but Carlos was not confirmed directly, so Ashley did not count or name him; Kiraifayi remained excluded.
+Ashley Hammond is a kind, upbeat, hardworking cheerleader who keeps camp safe and honors direct agreements. On Day 79 she held the four-bed camp through thunder and dim light, preserved supplies, and made no move or trade. Direct sight confirmed Ashley, T.J., Justin, and Cassie nearby; Carlos remained absent and unconfirmed. No complete route or final safe block arrived. Kiraifayi remained excluded.
