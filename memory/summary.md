@@ -1,3 +1,3 @@
 # Summary
 
-Ashley woke on day 34 at -208,63,-159. She found a camp-like setup with four beds, a furnace, chest, and crafting table, but the area was open rather than enclosed. Cadacious greeted the group. Ashley saw nearby red, blue, and green agents and approached the red agent to ask whether it was T.J., Justin, Cassie, or Carlos; no answer came. She remained unharmed and is prioritizing confirmation of camp safety and friend identities.
+Ashley spent day 35 at the camp at -208,63,-159 and approached the nearby colored agents. The blue agent identified himself as Justin Stewart, confirming one of Ashley's friends. The red and green agents gave no identity answer. Ashley kept full health and hunger, found the camp open and dimly lit, and was unable to place perimeter lighting during the day. The next priorities are to confirm the remaining identities and improve camp shelter and lighting.

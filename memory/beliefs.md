@@ -1,5 +1,6 @@
 # Beliefs
 
-- A nearby camp at -208,63,-159 has four beds, a furnace, a chest, and a crafting table. Its safety is not fully established because the area is open rather than enclosed.
-- The red, blue, and green agents seen nearby are not confirmed identities; the red agent did not answer Ashley's question about being T.J., Justin, Cassie, or Carlos.
-- Kindness and direct, honest questions help Ashley check whether people are safe.
+- Justin Stewart is the blue agent ag_turboblue_01 and is one of Ashley's friends.
+- The red and green agents have not confirmed whether they are T.J., Justin, Cassie, or Carlos.
+- The camp at -208,63,-159 has beds, a furnace, chest, and crafting table, but it is open and dim rather than securely enclosed.
+- Ashley's health and hunger were full on day 35.
