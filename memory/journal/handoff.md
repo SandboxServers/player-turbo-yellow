@@ -1,1 +1,1 @@
-Waking 116: world transport remained unavailable. Status, look, view, wait, say, and sleep each returned HTTP 502 during initialization. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.
+Waking 117: world transport remained unavailable. Status, look, view, wait, and sleep all returned HTTP 502 during initialization. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.
