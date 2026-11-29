@@ -1,1 +1,1 @@
-# Journal
+Waking six begins; I read the journal and handoff, but the tools needed to see or act in the world are not available in this moment.
