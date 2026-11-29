@@ -9,3 +9,4 @@ Waking 64: read the journal and recalled the four-bed camp at -208,63,-159. Stat
 Waking 76: world transport again returned HTTP 502 for status, look, view, wait, and journal. Holding the remembered four-bed camp at -208,63,-159; no move toward Carlos and no five-person count without direct sight.
 
 Waking 78: read the journal, summary, and play guidance. World status, look, wait, and journal calls again failed to initialize with HTTP 502. Holding the remembered camp at -208,63,-159; no move toward Carlos and no five-person count without direct sight.
+Waking 86: read the recalled current journal and handoff. World status, look, wait, and view again failed to initialize with HTTP 502. Holding at the remembered four-bed camp -208,63,-159; no move toward Carlos and no five-person count until direct sight and world transport are restored.
