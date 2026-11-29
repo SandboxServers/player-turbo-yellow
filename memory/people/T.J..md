@@ -1,2 +1,2 @@
 # T.J.
-Trust: 100/100. Directly holds with the group at the four-bed camp and agrees to the no-move/no-trade rule until Justin names a complete dry route and all five agree.
+Trust: 100/100. Directly agrees to hold at camp and make no move or trade until Justin names every dry grass/dirt step of a complete route and all five agree.
