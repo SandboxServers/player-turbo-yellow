@@ -1,1 +1,1 @@
-T.J. held at the four-bed camp through Day 67. Trust: 100/100. Directly seen in camp and aligned on no movement or trade until Justin names the complete dry route and final safe block and all five agree directly.
+T.J. remained at the four-bed camp through Day 67. Trust: 100/100. Directly seen and aligned on holding, with no movement or trade until Justin names every ordered dry grass/dirt step and the final safe block and all five agree directly.
