@@ -1,11 +1,8 @@
 # Beliefs
-- The camp is beside the four beds at -208,63,-159, with Ashley's hold point at -208,63,-157.
-- Night 75 and Day/Dusk/Night 76 were held with no movement or trade and no supply use.
-- Direct-sight five-person counts are valid only when Ashley, T.J., Justin, Cassie, and Carlos are each seen; Kiraifayi is not counted.
-- At dusk on Day 76, Ashley saw Ashley, T.J., Justin, and Cassie near camp, but Carlos was absent from the snapshot, so Ashley did not claim all five were present.
-- Justin was asked for a complete ordered dry grass/dirt route and final safe block but supplied neither.
+- The camp is beside the six beds at -208,63,-159, with a chest and crafting table nearby.
+- Night 76 was held under thunder and dim light without movement or trading.
+- A five-person count is valid only through direct sight of Ashley, T.J., Justin, Cassie, and Carlos; Kiraifayi is excluded.
+- At Night 76, Justin and a red-coded teammate were in reach, but Carlos was not visible; no complete route or final safe block was named.
 - Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain excluded.
-- Thunder and dim dusk made camp hold especially important.
-- Cadacious's day-leader role and T.J.'s field role do not remove Ashley's duty to check direct sight and named safe proposals.
-- Cadacious invited mountain mining on Day 76; Ashley stayed at camp because no complete safe route or direct team authorization existed.
-- I am curious whether the team can re-form a direct-sight five-person count and whether Justin will name a complete dry route at the next daylight.
+- Cadacious's mining invitation does not authorize movement or trade without a safe route and direct agreements.
+- I am curious whether Carlos will return to direct sight and whether Justin will provide one complete ordered dry grass/dirt route.

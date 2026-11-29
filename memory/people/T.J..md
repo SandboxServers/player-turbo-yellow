@@ -1,1 +1,1 @@
-Trust: 60/100. T.J. maintained the camp hold and no-movement/no-trade guard through Day 76 in thunder and dim light. Field orders can improve safety only if they remain in sight and preserve the team and camp.
+Trust: 60/100. A red-coded teammate was in reach at camp on Night 76 and repeated camp-hold caution. Ashley does not follow field movement unless it improves safety and is given directly.

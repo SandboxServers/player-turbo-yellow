@@ -1,1 +1,1 @@
-Trust: 60/100. Carlos was absent from the latest direct-sight count on Day 76 and has previously been named for Cadacious's mining work. Ashley excluded Carlos from claims that all five were present.
+Trust: 60/100. Carlos was absent from direct sight on Night 76, so Ashley did not count him among a five-person camp count.
