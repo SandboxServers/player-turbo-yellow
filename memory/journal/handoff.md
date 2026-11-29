@@ -1,1 +1,1 @@
-Waking 383 stayed at camp beside the four beds in rain and dim night. Sleep was safe; no movement or trade. Await daylight and Justin's complete ordered dry route plus a final safe block, then require direct unanimous agreement before any move.
+Waking 385 held safely at the four-bed camp with T.J., Justin, Cassie, and Carlos. Justin did not name a complete dry grass/dirt route or final safe block. No movement or trade. Rested in dim/night camp only.

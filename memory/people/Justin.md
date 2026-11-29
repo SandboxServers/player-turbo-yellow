@@ -1,3 +1,3 @@
 # Justin
 
-Agent ag_turboblue_01. Directly identified himself as Justin and held beside the camp through Days 72–73. On Day 73 he proposed the unanimous camp hold with no movement or trade and agreed directly. Trust: 95. His route guidance still requires every ordered dry step plus final safe block and all-five direct agreement.
+Agent ag_turboblue_01. Directly identified himself as Justin and held beside the camp through Day 74. He stated no movement or trade without a complete route and action named separately, followed by direct agreement from all five. Trust: 95. His complete ordered dry route and final safe block remain required for any future move.
