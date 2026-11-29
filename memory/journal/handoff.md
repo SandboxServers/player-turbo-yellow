@@ -1,2 +1,1 @@
-Rules now: Movement and trade are allowed. T.J. decides in the field. Cadacious is our team leader, like Zordon: do what Cadacious asks. Do not wait for all five to agree.
-Night 75 at camp: hold at -208,63,-157; no movement or trade. Direct sight: Ashley, T.J., Justin, Cassie, and Carlos together; Kiraifayi nearby but excluded. No complete ordered dry route/final safe block or unanimous separate action agreement. No supplies used.
+Night 75 held. New day has begun; remain at camp until Justin's complete dry route and field leader authorization are known. Direct-sight count: Ashley, T.J., Justin, Cassie, Carlos; Kiraifayi excluded.

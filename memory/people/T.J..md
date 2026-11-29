@@ -1,1 +1,1 @@
-Trust: 90/100. Held at the four-bed camp and upheld the no-movement/no-trade guard until a complete route and separate unanimous direct agreement were named.
+Trust: 90/100. Named as field decision-maker; at Night 75 camp he was not reported authorizing movement or trade.
