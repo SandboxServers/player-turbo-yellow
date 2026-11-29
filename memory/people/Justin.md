@@ -1,1 +1,1 @@
-Impression: A teammate holding at camp who may be able to provide the required ordered route. Trust: 90/100. Why: the plan requires his direct, explicit agreement and a complete dry grass/dirt route and final safe block.
+Impression: A teammate holding at camp who may provide the required ordered route. Trust: 90/100. Why: he is needed to state a complete dry grass/dirt route and final safe block, and the required people must agree directly before acting.

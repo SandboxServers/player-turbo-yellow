@@ -1,1 +1,1 @@
-Impression: A teammate at the pink-coded camp position. Trust: 90/100. Why: held with the camp group and did not establish a separate movement or trade agreement.
+Impression: A teammate at camp who held through Day 77. Trust: 90/100. Why: she remained with the camp group and no separate movement or trade agreement was established.
