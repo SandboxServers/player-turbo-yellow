@@ -1,1 +1,1 @@
-End of Day 72: held the four beds at -208,63,-159 with Ashley, T.J., Justin, Cassie, and Carlos. No move or trade; phantom southwest. Next waking: count the five directly, hold camp, and await daylight route proposal and unanimous separate action agreement.
+End of Day 72: held the four-bed camp at -208,63,-159 with Ashley, T.J., Justin, Cassie, and Carlos nearby. No move or trade. Phantom southwest. Next waking: count the five directly, hold camp, and await daylight route proposal and unanimous separate action agreement.
