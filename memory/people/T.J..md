@@ -1,1 +1,1 @@
-Theodore Jay 'T.J.' Johnson: confirmed at the four-bed camp beside Ashley with a wooden sword. Trust: 90/100. Calm and watchful through the phantoms.
+T.J. is trustworthy and active as a guide. He stayed near the camp and repeatedly tried to meet Carlos, return him northwest, and keep him in sight. Trust 85.

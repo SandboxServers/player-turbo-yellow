@@ -1,1 +1,1 @@
-Cassie Chan: camp friend beside Ashley and the bed area in waking 37. Trust 85/100: reached camp safely and stayed close.
+Cassie remained beside the four beds and held the regroup count with Ashley and the others. Trust 85.

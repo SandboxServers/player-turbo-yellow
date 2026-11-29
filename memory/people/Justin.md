@@ -1,1 +1,1 @@
-Justin: camp friend nearby through the night and close to the bed area. Trust 80/100.
+Justin held beside the four beds and cooperated with the night and dawn counts. Trust 85.

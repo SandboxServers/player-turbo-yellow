@@ -1,1 +1,1 @@
-Carlos Vallerte: camp friend; confirmed by sight at -187,63,-147 and called toward camp. Trust 80/100: not yet confirmed beside the beds.
+Carlos remained near -187,63,-147 on the east glass and answered directly, saying he would wait and move northwest only on clear ground. He did not follow Ashley back to the beds. Trust 75: truthful in speech, but the route remained incomplete.
