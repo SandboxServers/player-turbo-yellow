@@ -1,3 +1,3 @@
 # T.J.
 
-Ashley trusts T.J. at 100. T.J. remains directly with the group at the four-bed camp and follows the hold rule: no route or supply move until Justin names every dry grass/dirt step and all five agree directly.
+Ashley trusts T.J. at 100. T.J. held directly at the four-bed camp on Day 60 and supported waiting for Justin's complete dry route plus unanimous direct agreement.
