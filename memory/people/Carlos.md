@@ -1,1 +1,4 @@
-Friend and camp companion. Trust: 100. Held with Ashley and the other three beside the four beds on Day 51; visible and accounted for.
+# Carlos
+- Impression: A trusted friend held with the camp at the four beds.
+- Trust: 100/100
+- Why: Direct sight confirmed Carlos with Ashley and the others on Day 51, and the group kept together safely.

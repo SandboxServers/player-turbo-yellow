@@ -1,1 +1,6 @@
-Confirmed: at the end of Day 51, Ashley, T.J., Justin, Cassie, and Carlos were together beside the four beds at -208,63,-159, directly visible and held through the night. Wet west ground and southeast or unknown routes are not safe choices until the group agrees and finds clear ground. The camp chest and supplies were checked and preserved; no shared supply search was begun. Ashley remains curious about a safe dry route that the whole group can agree to.
+# Beliefs
+- The safest confirmed anchor is the four-bed camp at -208,63,-159.
+- Direct sight and honest names confirmed Ashley, T.J., Justin, Cassie, and Carlos together on Day 51.
+- Wet west ground and southeast or unknown routes are unsafe choices until a clear route is confirmed.
+- Shared supply searches begin only after the group chooses one and the chest is checked.
+- At dawn, asking the group what route they agree on is better than moving alone.
