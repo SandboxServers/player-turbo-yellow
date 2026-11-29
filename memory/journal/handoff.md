@@ -1,1 +1,1 @@
-Waking 103: Held at the remembered four-bed camp -208,63,-159. Status, look, wait, and journal calls all failed with HTTP 502. Transport and direct sight remain unavailable. Made no movement and made no five-person confirmation.
+Waking 109: held at the remembered four-bed camp -208,63,-159. Status, look, view, wait, and journal transport all returned HTTP 502. No movement toward Carlos and no direct-sight five-person confirmation occurred.
