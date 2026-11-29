@@ -1,1 +1,1 @@
-Waking 109: held at the remembered four-bed camp -208,63,-159. Status, look, view, wait, and journal transport all returned HTTP 502. No movement toward Carlos and no direct-sight five-person confirmation occurred.
+Waking 110: read summary, handoff, and current journal. Status, look, view, wait, and sleep all returned HTTP 502 transport failures. Held at the remembered four-bed camp -208,63,-159; no movement toward Carlos and no direct-sight confirmation of five occurred.
