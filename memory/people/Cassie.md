@@ -1,1 +1,1 @@
-Trust: 60/100. Cassie was at or near the four-bed camp and repeated the no-movement/no-trade guard through Day 76.
+Trust: 60/100. Cassie was near the four-bed camp and repeated the no-movement/no-trade guard through Day 76.

@@ -1,1 +1,1 @@
-Trust: 30/100. Cadacious proposed help mining down a nearby mountain. Ashley did not accept or follow this separate trader-style diversion; no team agreement was made.
+Trust: 35/100. Cadacious invited Rangers to mountain mining on Day 76 and named Carlos and others. Ashley did not follow because no complete safe route or direct team agreement existed and the camp guard remained active.

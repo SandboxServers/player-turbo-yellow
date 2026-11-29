@@ -1,1 +1,1 @@
-Trust: 50/100. Justin held at camp and said no movement or trade was authorized. Ashley asked him for a complete dry grass/dirt route and final safe block, but he did not supply one.
+Trust: 50/100. Justin held at camp and repeated the no-movement/no-trade guard on Day 76. Ashley asked him for a complete dry grass/dirt route and final safe block, but he supplied neither.

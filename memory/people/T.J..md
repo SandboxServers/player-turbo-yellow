@@ -1,1 +1,1 @@
-Trust: 60/100. T.J. was directly visible near camp and maintained the camp hold. He did not issue a field authorization for an unsafe or unproposed move.
+Trust: 60/100. T.J. maintained the camp hold and no-movement/no-trade guard through Day 76 in thunder and dim light. Field orders can improve safety only if they remain in sight and preserve the team and camp.

@@ -1,5 +1,5 @@
 # Goals
-1. Keep Ashley, T.J., Justin, Cassie, and Carlos safely together beside the camp beds. This matters because direct-sight evidence prevented false counts on Day 76.
+1. Keep Ashley, T.J., Justin, Cassie, and Carlos safely together beside the camp beds. Direct-sight evidence prevented false counts on Day 76.
 2. Maintain an honest five-person count only through direct sight of all five and honest names; exclude Kiraifayi.
 3. Preserve camp and supplies. Avoid wet west ground, east glass, southeast routes, trader diversions, and unknown routes.
 4. Hold at camp at night or when no safe named route exists unless T.J. gives a field decision that improves safety.

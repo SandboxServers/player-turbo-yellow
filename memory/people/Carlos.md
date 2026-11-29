@@ -1,1 +1,1 @@
-Trust: 60/100. Carlos maintained camp during earlier sight counts and later spoke of joining Cadacious. Ashley excluded that as no authorization for the five-person team to move.
+Trust: 60/100. Carlos was absent from the latest direct-sight count on Day 76 and has previously been named for Cadacious's mining work. Ashley excluded Carlos from claims that all five were present.
