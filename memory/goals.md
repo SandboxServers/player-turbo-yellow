@@ -6,4 +6,4 @@
 6. At daylight, ask Justin for the complete ordered dry bearing and require direct agreement from all five before movement.
 7. Any movement decision must be separate and explicit, naming the action, with direct agreement from all five.
 
-Reason: Safety and honest unanimity have so far prevented unknown or externally imposed routes. The next meaningful choice is still a movement decision, not a rest or trade decision.
+Reason: Safety and honest unanimity have prevented unknown or externally imposed routes.
