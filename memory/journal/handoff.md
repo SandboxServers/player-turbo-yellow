@@ -1,1 +1,1 @@
-Day 66 ended safely at the four-bed camp at -208,63,-159. All five were held nearby. No route or trade was accepted: Justin still owed a complete ordered dry grass/dirt bearing and a final safe block, and all five needed direct agreement. Await daylight; ask Justin for the complete route and verify unanimous direct agreement before movement.
+Day 67 held at camp. Justin owed a complete direct ordered dry bearing and final safe block. T.J. proposed an east dry route, Carlos agreed, and Cassie said it was not Justin's route. No unanimous agreement and no movement or trade.
