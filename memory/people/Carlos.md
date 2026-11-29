@@ -1,1 +1,1 @@
-Carlos is trusted 100/100. Direct sight at the camp. He agreed to hold with no east, west, southeast, or supply move until Justin names every dry grass/dirt step and all five agree directly.
+Carlos is trusted 100/100. Direct sight at the four-bed camp. He held with Ashley, T.J., Justin, and Cassie and agreed to make no route or supply move until Justin named every dry grass/dirt step and all five agreed.

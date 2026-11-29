@@ -1,1 +1,1 @@
-Justin is trusted 100/100. Direct sight at the camp. As route verifier, he must name every step of one complete dry grass/dirt bearing, and all five must agree directly, before any route or supply move.
+Justin is trusted 100/100. Direct sight at the four-bed camp. He remained responsible for verifying every step of one complete dry grass/dirt bearing and for securing all-five agreement before movement. By end of Day 58 he had named no complete dry bearing.
