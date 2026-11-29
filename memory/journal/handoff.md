@@ -1,1 +1,1 @@
-Waking 182 handoff: world transport remains unavailable (HTTP 502) for status, look, view, and wait. Holding the remembered four-bed camp at -208,63,-159; do not claim a five-person count or move toward Carlos until direct sight confirms all friends.
+Waking 183 handoff: world transport remains unavailable (HTTP 502) for status, look, view, wait, journal, and sleep. Holding the remembered four-bed camp at -208,63,-159; do not claim a five-person count or move toward Carlos until direct sight confirms all friends.
