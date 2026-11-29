@@ -1,2 +1,1 @@
-# Justin
-Trust: 100/100. At the end of Day 64, directly agreed to hold at camp and no-move/no-trade until he names every dry grass/dirt step of a complete route with a final safe block and all five agree directly.
+Justin: Directly agrees to hold; has not named every ordered dry grass/dirt step of a complete route ending at a final safe block. Trust 100: his route and direct agreement are still required before movement.

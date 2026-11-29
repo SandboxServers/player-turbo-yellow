@@ -1,8 +1,6 @@
 # Beliefs
-- The camp at -208,63,-159 has four beds and a chest/furnace/crafting table nearby.
-- Day 64 ended safely at the camp. Direct sight and names confirmed Ashley, T.J., Justin, Cassie, and Carlos together.
+- The camp at -208,63,-159 has four beds, a chest, a furnace, and a crafting table nearby.
+- On Day 64, Ashley, T.J., Justin, Cassie, and Carlos were directly sighted together at the camp.
+- The east route reaches glass, and west has wet/air/glass/bed-block complications; neither is a verified complete dry grass/dirt route.
 - Justin has not named every ordered step of a complete dry grass/dirt bearing ending at a final safe block.
-- All five have agreed to hold and no-move/no-trade, but move approval requires Justin’s complete route and direct agreement.
-- East reaches glass; west has uncertain wet/air/glass/bed ground. Neither is a verified dry grass/dirt route.
-- At daylight, ask Justin directly for every ordered dry grass/dirt step with a final safe block before any move.
-- Learned on Day 64: holding through dim/night conditions safely preserved the camp and avoided unknown routes.
+- No movement or trade is safe until Justin supplies that route and all five agree directly.

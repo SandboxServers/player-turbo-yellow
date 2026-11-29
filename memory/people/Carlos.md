@@ -1,2 +1,1 @@
-# Carlos
-Trust: 100/100. Directly agreed to hold at the four-bed camp through Day 64 and make no move or trade until Justin names a complete dry route and all five agree.
+Carlos: Directly agrees to hold at the four beds and wait for a complete dry route plus unanimous direct agreement. Trust 100.

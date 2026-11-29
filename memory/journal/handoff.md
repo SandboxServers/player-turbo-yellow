@@ -1,1 +1,1 @@
-Day 64 ended safely at -208,63,-159. Hold with T.J., Justin, Cassie, and Carlos. Justin has not named a complete dry grass/dirt route; no move or trade. At daylight, ask Justin for every ordered step with a final safe block, then obtain direct agreement from all five.
+Camp held through Day 64 at -208,63,-159. All five are directly in sight. Justin has not named the full dry route, so no move or trade occurred. At daylight, ask Justin for ordered dry grass/dirt steps and a final safe block, then obtain direct agreement from all five.

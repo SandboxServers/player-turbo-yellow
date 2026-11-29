@@ -1,2 +1,1 @@
-# T.J.
-T.J. held directly beside the four beds through Day 64 and repeatedly supported the no-move/no-trade rule until Justin names a complete dry route and all five agree. Trust 100: calm, consistent, and honest about the camp hold.
+T.J.: Directly agrees to hold at camp until Justin names a complete dry grass/dirt route and all five agree. Trust 100: remains with the group and follows the no-move rule.
