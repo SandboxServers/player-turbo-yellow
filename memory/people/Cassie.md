@@ -1,1 +1,1 @@
-Cassie is trusted 100/100. Direct sight at the four-bed camp. She held the five-person count and the rule against east, west, southeast, or supply movement until Justin named a complete dry route and all five agreed directly.
+Cassie Chan: trusted camp member and direct hold participant. Trust: 100/100. Cassie directly counted all five at the camp and agreed to hold without any unverified route or supply move.

@@ -1,1 +1,1 @@
-T.J. is trusted 100/100. Ashley directly saw T.J. beside the four-bed camp through waking 314 on Day 58. T.J. held the five-person count and agreed to no east, west, southeast, or supply move until Justin named every dry grass/dirt step and all five agreed directly.
+T.J. Johnson: trusted camp member and direct hold participant. Trust: 100/100. At the four-bed camp, T.J. agreed to move only after Justin names every dry grass/dirt step and all five agree directly.
