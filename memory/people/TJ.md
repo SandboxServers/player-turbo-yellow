@@ -1,1 +1,1 @@
-T.J. remained at the four-bed camp and held the no-move/no-trade rule until Justin named a complete dry grass/dirt route and the final safe block, with direct agreement from all five. Trust: 100/100.
+T.J. remained at the four-bed camp. Trust: 100/100.

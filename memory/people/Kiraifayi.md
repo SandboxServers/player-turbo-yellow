@@ -1,2 +1,1 @@
-# Kiraifayi
-Near the camp on Day 75. Polished andesite was held nearby. Trust: unknown. Not counted among Ashley's five-person group.
+Trust: 40/100. Kiraifayi remained nearby the camp but was excluded from the direct-sight five-person count.

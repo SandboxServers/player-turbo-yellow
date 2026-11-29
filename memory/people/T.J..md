@@ -1,1 +1,1 @@
-Trust: 90/100. Named as field decision-maker; at Night 75 camp he was not reported authorizing movement or trade.
+Trust: 60/100. T.J. was directly visible near camp and maintained the camp hold. He did not issue a field authorization for an unsafe or unproposed move.

@@ -1,1 +1,1 @@
-Trust: 90/100. Held at the four-bed camp and affirmed no movement or trade until a complete route and separate direct agreement existed.
+Trust: 60/100. Cassie was at or near the four-bed camp and repeated the no-movement/no-trade guard through Day 76.

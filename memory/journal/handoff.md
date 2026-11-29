@@ -1,1 +1,1 @@
-Night 75 held. New day has begun; remain at camp until Justin's complete dry route and field leader authorization are known. Direct-sight count: Ashley, T.J., Justin, Cassie, Carlos; Kiraifayi excluded.
+Day 76 dusk at camp. Ashley, Justin, Cassie, and T.J. were in direct sight; Carlos was not in the latest snapshot. Kiraifayi was excluded. No dry grass/dirt route or final safe block was named, and no separate movement/trade agreement was made. Hold at the four-bed camp; do not follow Cadacious or trade.

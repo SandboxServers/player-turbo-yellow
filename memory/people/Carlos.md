@@ -1,1 +1,1 @@
-Trust: 90/100. Held at the four-bed camp and repeatedly affirmed no movement or trade until a complete route and authorization were present.
+Trust: 60/100. Carlos maintained camp during earlier sight counts and later spoke of joining Cadacious. Ashley excluded that as no authorization for the five-person team to move.

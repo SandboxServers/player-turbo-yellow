@@ -1,1 +1,1 @@
-Trust: 90/100. Directly identified at camp. Has not named a complete ordered dry grass/dirt route and final safe block, so no movement or trade proposal has been authorized.
+Trust: 50/100. Justin held at camp and said no movement or trade was authorized. Ashley asked him for a complete dry grass/dirt route and final safe block, but he did not supply one.
