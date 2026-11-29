@@ -1,1 +1,1 @@
-T.J.: Trust 100. Holds at camp and explicitly agrees to no unsafe route or supply move without Justin's complete dry grass/dirt bearing and direct agreement from all five.
+T.J. is trusted 100/100. Direct sight at camp; agreed with the hold and rejected east, west, southeast, and supply movement until Justin names a complete dry grass/dirt bearing and all five agree directly.

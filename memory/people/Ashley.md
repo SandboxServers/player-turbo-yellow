@@ -1,1 +1,1 @@
-Trust: 100/100. Ashley is compassionate, honest, and hardworking. She keeps the five together and asks everyone to agree before a route or supply search begins.
+Ashley is upbeat, kind, hardworking, and honest. Health was steady and hunger low but she did not leave camp or begin a risky route move. Her priority is keeping all four friends safe at the four-bed camp.

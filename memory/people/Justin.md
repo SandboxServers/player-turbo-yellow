@@ -1,1 +1,1 @@
-Justin: Trust 100. Responsible for verifying a complete dry grass/dirt bearing; has found no complete east or west route. East glass and wet west ground remain rejected.
+Justin is trusted 100/100. Direct sight at camp. As route verifier, Justin must name every step of one complete dry grass/dirt bearing before any route or supply move.

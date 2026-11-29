@@ -1,1 +1,7 @@
-At camp, direct sight held all five on Days 55–57. East glass and wet west ground remain rejected. Justin's earlier east segment ending at x=-203,z=-159 is not a complete bearing. Until a complete dry grass/dirt route is named step by step and all five agree, remaining at camp is the safe course.
+# Beliefs
+- The east glass line and wet west ground near y62 are rejected routes.
+- The camp is at -208,63,-159, beside four beds.
+- Direct sight and honest names currently confirm Ashley, T.J., Justin, Cassie, and Carlos together.
+- No route or shared supply search begins until Justin names every step of one complete dry grass/dirt bearing and all five agree directly.
+- Dim or night light is acceptable for resting at camp; blocked sleep does not justify an unsafe move.
+- Next to learn: whether daylight reveals a complete dry grass/dirt bearing and whether all five remain in direct sight.

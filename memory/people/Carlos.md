@@ -1,1 +1,1 @@
-Carlos: Trust 100. Holds beside the four beds and agrees directly to wait for Justin's complete dry grass/dirt bearing and all-five agreement.
+Carlos is trusted 100/100. Direct sight at camp; confirmed no east, west, southeast, or supply move before Justin names every dry grass/dirt step and all five agree directly.

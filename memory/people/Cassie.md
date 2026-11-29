@@ -1,1 +1,1 @@
-Cassie: Trust 100. Holds beside the four beds and agrees directly to wait for Justin's complete bearing and all-five agreement.
+Cassie is trusted 100/100. Direct sight at camp; confirmed the four-bed camp hold and all-five-agreement rule.
