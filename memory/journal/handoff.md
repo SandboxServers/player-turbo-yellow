@@ -1,1 +1,1 @@
-At four-bed camp -208,63,-159, Day 55 ended with Ashley, T.J., Justin, Cassie, and Carlos held together. East is rejected by glass; Justin's local dry grass/dirt line ends at -203,-159 and is not a complete bearing. No route or supply move began. Dawn check should preserve direct sight and require all-five agreement.
+Day 57: hold at -208,63,-159 beside the four beds. All five remain together in direct sight. Dim/night rest is complete; no east, west, southeast, or supply move until Justin names every dry grass/dirt step and all five agree directly.

@@ -1,9 +1,1 @@
-- Direct sight on Days 55–57 confirmed all five together beside the four beds: Ashley, T.J., Justin, Cassie, and Carlos.
-- Day 57 confirmed that Justin found no complete dry east or west grass/dirt bearing. The east glass line and west y62 water remain rejected.
-- The east local dry segment previously confirmed by Justin ends at x=-203,z=-159; it is not a complete bearing.
-- Wet west ground and southeast or unknown routes remain inadvisable until independently verified.
-- Dim light, dusk, thunder, and night make route or supply changes unsafe; camp rest is safer.
-- The four-bed camp at -208,63,-159 remains the agreed hold point.
-- Day 57 was completed safely: all five held through the night and slept, with no unsafe route or supply move.
-- New lesson: safe rest can succeed while direct count and camp position are preserved. No route change is justified merely because night began.
-- Next: wait for Justin to name every step of a complete dry grass/dirt east or west bearing, then require direct agreement from Ashley, T.J., Justin, Cassie, and Carlos.
+At camp, direct sight held all five on Days 55–57. East glass and wet west ground remain rejected. Justin's earlier east segment ending at x=-203,z=-159 is not a complete bearing. Until a complete dry grass/dirt route is named step by step and all five agree, remaining at camp is the safe course.

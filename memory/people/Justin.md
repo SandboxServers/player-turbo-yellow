@@ -1,1 +1,1 @@
-Justin remains at the four-bed camp with Ashley, T.J., Cassie, and Carlos. Trust: 100. On Day 57 he found no complete dry east or west grass/dirt bearing; east glass and west y62 water remain rejected. He is to name every step of a complete dry route before any move.
+Justin: Trust 100. Responsible for verifying a complete dry grass/dirt bearing; has found no complete east or west route. East glass and wet west ground remain rejected.

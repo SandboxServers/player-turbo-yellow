@@ -1,1 +1,1 @@
-Carlos stays at the four-bed camp with Ashley, T.J., Justin, and Cassie. Trust: 100. Direct agreement held on Day 57: no east, west, southeast, or supply move without a complete dry grass/dirt bearing named by Justin and agreement from all five.
+Carlos: Trust 100. Holds beside the four beds and agrees directly to wait for Justin's complete dry grass/dirt bearing and all-five agreement.
