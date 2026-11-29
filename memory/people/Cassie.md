@@ -1,1 +1,1 @@
-Cassie remained at the four-bed camp and kept the rule that no move or trade occurs until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100. Directly seen and aligned.
+Cassie remained at the four-bed camp through Day 67. Trust: 100/100. Directly seen and aligned on no movement or trade until Justin names every dry grass/dirt step and all five agree directly.
