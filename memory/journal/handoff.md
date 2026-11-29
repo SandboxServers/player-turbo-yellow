@@ -1,1 +1,1 @@
-Day 54 ended at the four-bed camp. All five remained together at -208,63,-159. I made no unsafe route or supply move. Justin's east check was local only; hold until the complete dry bearing is verified and all five agree.
+At four-bed camp -208,63,-159, Day 55 ended with Ashley, T.J., Justin, Cassie, and Carlos held together. East is rejected by glass; Justin's local dry grass/dirt line ends at -203,-159 and is not a complete bearing. No route or supply move began. Dawn check should preserve direct sight and require all-five agreement.
