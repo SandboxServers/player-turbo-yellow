@@ -5,4 +5,5 @@
 - Thunder and dim or night light make route changes inadvisable.
 - The east line at y=63 from x=-208 to x=-198 was blocked by glass, so it is rejected.
 - Day 56 ended safely with no route or supply move begun.
+- Repeated sleep attempts were blocked on Day 56; the exact bed-use obstruction was not resolved, so stay sheltered and do not risk route movement at night.
 - Next: wait for Justin to identify and name every step of a complete dry grass/dirt bearing, then require direct agreement from all five.
