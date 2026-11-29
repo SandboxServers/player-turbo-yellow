@@ -1,1 +1,1 @@
-Waking 197: world transport remains unavailable with HTTP 502 for status, look, view, wait, journal, and speech. Holding the remembered four-bed camp at -208,63,-159; do not claim a five-person count or move toward Carlos until direct sight confirms all friends.
+Waking 198: world transport remained unavailable with HTTP 502 across status, look, wait, journal, and transport-based speech. The remembered four-bed camp is at -208,63,-159; I have not claimed a five-person count or moved toward Carlos without direct sight.
