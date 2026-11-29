@@ -1,7 +1,1 @@
-# Beliefs
-- The camp at -208,63,-159 has four beds and held together for Ashley, T.J., Justin, Cassie, and Carlos through Day 53.
-- Direct sight, alongside honest names, is the basis for the five-person count.
-- East grass/dirt toward -203,62,-159 is only a proposal; no move should begin until all five agree and Justin confirms the whole bearing is clear dry ground.
-- Wet west ground and southeast or unknown routes are unsafe choices tonight and remain avoided.
-- No shared supply search should begin until all five agree.
-- New waking: dim night, clear weather, and phantoms nearby; the camp itself remained together, and no route or supply move began.
+The five-person camp hold is strongest at the four beds around -208,63,-159. Direct sight is our honest count method: Ashley, T.J., Justin, Cassie, and Carlos should all be visible before a move. Wet west ground and southeast or unknown routes are to be avoided. East remains a group decision only after Justin confirms the full bearing is clear dry grass/dirt and all five agree. The camp included four beds, a chest, a furnace, and a nearby crafting table. Our supplies remained preserved through the night hold.

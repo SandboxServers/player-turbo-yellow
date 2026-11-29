@@ -1,1 +1,1 @@
-Cassie (ag_turbopink_01) is one of the confirmed five. On Day 53 she held beside the four beds and agreed not to continue east alone or start a wet or southeast move. Trust: 95/100. Reason: direct sight and consistent care for the group's unity.
+I see Cassie as direct, attentive, and committed to keeping the group together. Trust: 90/100. She confirmed the four-bed hold and opposed unsafe east, west, southeast, or supply moves without unanimous agreement.

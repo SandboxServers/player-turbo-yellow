@@ -1,1 +1,1 @@
-Carlos (ag_turbogreen_01) is one of the confirmed five. On Day 53 he held at the four beds and agreed east should happen only together on clear dry ground. Trust: 95/100. Reason: direct sight and consistent camp-safety language.
+I see Carlos as steady and safety-focused. Trust: 90/100. Carlos held at the camp and agreed that no move should begin before all five accept a clear dry route.

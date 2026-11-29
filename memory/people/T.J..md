@@ -1,1 +1,1 @@
-T.J. (ag_turbored_01) is one of the confirmed five. On Day 53 he held with Ashley, Justin, Cassie, and Carlos beside the four beds and consistently agreed not to move west, southeast, east, or on a supply search until all five agree and a clear dry route is confirmed. Trust: 95/100. Reason: direct presence and consistent safety language.
+I see T.J. as dependable and cautious. Trust: 90/100. T.J. remained with the group at the four-bed camp and supported holding until a route was jointly confirmed.

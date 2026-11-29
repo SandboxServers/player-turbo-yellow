@@ -1,1 +1,1 @@
-Day 53 handoff: held with T.J., Justin, Cassie, and Carlos beside four beds at -208,63,-159. All five were directly in sight; no unsafe route or supply move began. Proposed east remains conditional on all five agreeing and Justin confirming clear dry ground.
+Day 53 held at -208,63,-159: Ashley, T.J., Justin, Cassie, and Carlos remained together beside the four beds. No east, west, southeast, or supply move began. Next decision remains: all five agree and Justin confirms the whole bearing is clear dry grass/dirt.

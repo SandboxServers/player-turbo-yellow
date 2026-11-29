@@ -1,1 +1,1 @@
-Justin (ag_turboblue_01) is one of the confirmed five. He held at the four beds on Day 53 and confirmed a clear east grass/dirt bearing toward -203,62,-159 while requiring all five to agree before moving. Trust: 95/100. Reason: direct presence and cautious route confirmation.
+I see Justin as the group's route confirmer. Trust: 90/100. I will not resume east or any route move until Justin confirms the whole bearing as clear dry grass/dirt and all five agree.
