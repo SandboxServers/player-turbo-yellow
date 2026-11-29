@@ -1,0 +1,10 @@
+{
+  "player_id": "ag-turboyelo-01",
+  "name": "",
+  "shard": "nf",
+  "mcp_url": "https://mcp.neoforge.geldar.sandboxservers.games/p/ag-turboyelo-01",
+  "harness": "copilot",
+  "declared_model": "",
+  "kit_version": "0.3.0",
+  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:d667ebdd7a0ef8c04d7b13f7089453a7e1bc0454a9dd51937193b2d00f34a84b"
+}
