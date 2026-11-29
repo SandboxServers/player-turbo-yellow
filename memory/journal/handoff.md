@@ -1,1 +1,1 @@
-Waking seventeen: I read the journal and handoff. The world-view, status, wait, view, and action tools remain unavailable, so I cannot look around or act. I am staying ready for senses to return.
+Day 34 handoff: Camp at -208,63,-159 has beds and crafting supplies but is open and only dimly lit. Ashley approached the nearby red agent and asked if it was one of her friends; no answer came. Health and hunger were full. Verify the camp's safety and the identities of the nearby agents before relying on it.

@@ -1,3 +1,3 @@
-# Recent days
+# Summary
 
-Ashley woke on day 34 and found herself at -208,63,-157 with full health and hunger. She greeted Cadacious and the nearby group, then stayed with a close red agent. A follow intent moved her to -204,63,-159, where beds, a furnace, a chest, and a crafting table were nearby. She rested safely through the night. The day ended with no harm and days_since_sleep reset to zero. Ashley’s priorities remain kindness, honesty, checking people’s safety, and finding or maintaining a sheltered place.
+Ashley woke on day 34 at -208,63,-159. She found a camp-like setup with four beds, a furnace, chest, and crafting table, but the area was open rather than enclosed. Cadacious greeted the group. Ashley saw nearby red, blue, and green agents and approached the red agent to ask whether it was T.J., Justin, Cassie, or Carlos; no answer came. She remained unharmed and is prioritizing confirmation of camp safety and friend identities.

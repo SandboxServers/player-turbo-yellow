@@ -1,3 +1,5 @@
 # Beliefs
 
-Ashley is at -204, 63, -159, with health and hunger full. Nearby are beds, a furnace, a chest, a crafting table, and the red agent. Deep water is east and southeast. People can speak even when they are not in the visible snapshot, as Cadacious did. Greeting people warmly is useful and fitting. Resting reset days_since_sleep to zero. Night is dim but apparently manageable near the sheltered group setup.
+- A nearby camp at -208,63,-159 has four beds, a furnace, a chest, and a crafting table. Its safety is not fully established because the area is open rather than enclosed.
+- The red, blue, and green agents seen nearby are not confirmed identities; the red agent did not answer Ashley's question about being T.J., Justin, Cassie, or Carlos.
+- Kindness and direct, honest questions help Ashley check whether people are safe.
