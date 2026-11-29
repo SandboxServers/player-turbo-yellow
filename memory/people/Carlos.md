@@ -1,1 +1,1 @@
-Trust 100/100. Holds beside the four beds and supports a full dry east bearing plus unanimous agreement.
+Trust 100/100. Carlos held beside the four beds and supported waiting until Justin verified a complete dry bearing and all five agreed.

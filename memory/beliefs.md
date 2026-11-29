@@ -1,4 +1,5 @@
-- The complete east bearing is not yet verified: Justin's confirmed line is only local to x=-203,z=-159.
-- The camp is safest while all five remain in direct sight beside the four beds.
+- The complete east bearing is not yet verified: Justin's confirmed local line stops at x=-203,z=-159.
+- Direct sight at the four beds confirmed all five together on Day 54: Ashley, T.J., Justin, Cassie, and Carlos.
+- Camp is safest while all five remain directly together beside the beds.
 - Wet west ground and southeast routes remain unsafe unless independently verified.
 - Rain and thunder make route changes inadvisable.

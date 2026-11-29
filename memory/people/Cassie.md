@@ -1,1 +1,1 @@
-Trust 100/100. Directly holds beside the four beds and refuses partial east or supply moves.
+Trust 100/100. Cassie held beside the four beds and directly counted T.J., Justin, Carlos, Ashley, and herself together. She refused partial route or supply moves.

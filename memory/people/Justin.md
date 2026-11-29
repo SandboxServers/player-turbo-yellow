@@ -1,1 +1,1 @@
-Trust 100/100. Confirmed only a local east grass/dirt segment and explicitly has not called the whole bearing complete.
+Trust 100/100. Justin held beside the four beds with all five. He confirmed a local east grass/dirt line through x=-203,z=-159 but explicitly refused to call the full bearing complete or begin a move.
