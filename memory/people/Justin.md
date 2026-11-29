@@ -1,1 +1,1 @@
-Justin: Camp companion at -208,63,-159. Directly present and identified himself. He has not named every ordered dry grass/dirt step or a final safe block. Trust: 100/100.
+Justin remained at the four-bed camp. He did not name a complete ordered dry grass/dirt route or final safe block, so agreement for movement remained incomplete. Trust: 100/100. Honest and aligned on holding rather than moving.

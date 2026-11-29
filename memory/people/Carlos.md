@@ -1,1 +1,1 @@
-Carlos: Camp companion at -208,63,-159. Directly present and supports holding without a move or trade until the route gate is satisfied. Trust: 100/100.
+Carlos remained at the four-bed camp and held with the others. Trust: 100/100. Directly seen and aligned on the route and five-way-agreement gate.

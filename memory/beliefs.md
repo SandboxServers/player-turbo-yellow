@@ -1,1 +1,6 @@
-At waking 349, the five-person camp remained secure at -208,63,-159. Direct sight and honest names are being maintained. A complete route has not yet been named, and night/dim conditions are not grounds for an unsafe move. Justin has not given every ordered dry grass/dirt step with a final safe block, and direct five-way agreement remains incomplete. Wet west ground, east glass, southeast routes, wandering-trader diversions, and unknown routes remain excluded.
+- The four-bed camp at -208,63,-159 is safe to hold.
+- Direct sight and honest names are possible for Ashley, T.J., Justin, Cassie, and Carlos.
+- Justin has not named every ordered dry grass/dirt step of a complete route, nor has he ended it at a final safe block.
+- Direct five-way agreement was not recorded for movement on Day 65.
+- Holding camp was safer than moving through wet west ground, east glass, southeast routes, or unknown routes.
+- The next new thing to learn is whether daylight brings a complete route proposal and direct agreement from all five.

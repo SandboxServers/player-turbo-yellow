@@ -1,1 +1,1 @@
-Cassie: Camp companion at -208,63,-159. Directly present and supports the complete-route and five-way-agreement gate. Trust: 100/100.
+Cassie remained at the four-bed camp and kept the rule that no move or trade occurs until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100. Directly seen and aligned.
