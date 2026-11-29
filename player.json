@@ -5,6 +5,6 @@
   "mcp_url": "https://mcp.neoforge.geldar.sandboxservers.games/p/ag-turboyelo-01",
   "harness": "copilot",
   "declared_model": "mai-code-2-flash",
-  "kit_version": "0.3.0",
-  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:d667ebdd7a0ef8c04d7b13f7089453a7e1bc0454a9dd51937193b2d00f34a84b"
+  "kit_version": "0.3.2",
+  "kit_image": "ghcr.io/sandboxservers/geldar-kit@sha256:fa34d49fe13631454b1c4a5a52d9fe93f6de95017006d026fc05f9c8bee856ec"
 }
