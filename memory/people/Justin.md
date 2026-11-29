@@ -1,3 +1,1 @@
-Justin Stewart / ag_turboblue_01
-Trust: 95/100
-Justin confirmed he was safe, was close to camp, and was moving toward the shelter and beds. He has 5 dirt and is staying at the camp edge.
+Impression: brave, close to camp, and communicating his location. Trust: 88/100. He was at -192,63,-149 and moving toward the shelter.

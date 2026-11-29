@@ -1,3 +1,1 @@
-Cassie Chan / ag_turbopink_01
-Trust: 95/100
-Cassie reached the camp beside Ashley and said T.J. and Justin were close enough to bed down together.
+Impression: kind, dependable, and already at the bed area. Trust: 92/100. She helped call the group back to -208,63,-159.
