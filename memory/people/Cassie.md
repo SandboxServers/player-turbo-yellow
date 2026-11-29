@@ -1,1 +1,1 @@
-I see Cassie as direct, attentive, and committed to keeping the group together. Trust: 90/100. She confirmed the four-bed hold and opposed unsafe east, west, southeast, or supply moves without unanimous agreement.
+Cassie is direct, attentive, and committed to keeping the group together. Trust: 90/100. She held at the four beds and insisted on a complete dry route before any move.

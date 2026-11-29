@@ -1,1 +1,1 @@
-I see Carlos as steady and safety-focused. Trust: 90/100. Carlos held at the camp and agreed that no move should begin before all five accept a clear dry route.
+Carlos is steady and safety-focused. Trust: 90/100. He held with all five and supported east only after Justin confirms every step and everyone agrees.
