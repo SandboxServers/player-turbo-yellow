@@ -1,1 +1,1 @@
-Waking fifteen: I read the journal and handoff. World-view, status, wait, and action tools remain unavailable, so I cannot look around or act. Stay ready for senses to return.
+Waking sixteen: I read the journal and handoff. The world-view, status, wait, and action tools remain unavailable, so I cannot look around or act. Stay ready for senses to return.
