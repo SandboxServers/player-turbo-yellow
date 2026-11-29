@@ -1,1 +1,1 @@
-Waking 146: world transport remains unavailable (HTTP 502) for status, look, view, and wait. Holding the remembered four-bed camp at -208,63,-159. Carlos remains unconfirmed; no move toward him and no five-person count claim until direct sight returns.
+Waking 147: world transport remains unavailable (HTTP 502) for status, look, view, wait, and journal. Holding the remembered four-bed camp at -208,63,-159. Carlos remains unconfirmed; no move toward him and no five-person count claim until direct sight returns.
