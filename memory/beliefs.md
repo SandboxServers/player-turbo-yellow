@@ -3,3 +3,5 @@
 - Cadacious's mountain proposal was unknown and was rejected without a team movement decision.
 - A route restatement is not itself authorization; movement requires a separate explicitly named action and direct agreement from all five.
 - The remembered dry east sequence was -206,-205,-204,-203,-202, final -201 at y=63 z=-159, but it remains unapproved.
+- Day 72 taught that direct named agreement is the operative camp rule even during daylight and night.
+- I am curious about whether Justin can give the complete ordered dry bearing and obtain direct agreement from all five without any unknown or unsafe branch.

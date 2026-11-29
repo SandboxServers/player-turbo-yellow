@@ -1,3 +1,3 @@
-Impression: T.J. is cautious and repeats the camp safety rule.
+Impression: T.J. is cautious and protects the camp decision process.
 Trust: 90/100.
-Why: He directly held with the group and rejected unauthorized movement or trade.
+Why: T.J. stated in camp that no movement or trade is authorized until a separate named action has direct agreement from all five.
