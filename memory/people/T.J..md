@@ -1,1 +1,1 @@
-I trust T.J. 100/100. On Day 56 he held in direct sight beside the four beds with Justin, Cassie, Carlos, and me, and repeatedly refused east, west, southeast, or supply movement until Justin names every dry grass/dirt step and all five agree directly.
+I trust T.J. 100/100. He held at the four-bed camp with Ashley, Justin, Cassie, and Carlos through Day 56 and made no unsafe route or supply move.

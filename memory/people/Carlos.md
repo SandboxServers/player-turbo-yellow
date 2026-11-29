@@ -1,1 +1,1 @@
-I trust Carlos 100/100. On Day 56 he held beside the four beds with Ashley, T.J., Justin, and Cassie, and agreed to make no move until Justin names a complete dry grass/dirt bearing and all five agree directly.
+I trust Carlos 100/100. He held beside Ashley, T.J., Justin, and Cassie through Day 56 and agreed to wait for a complete dry bearing and direct all-five agreement.

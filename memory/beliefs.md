@@ -4,5 +4,5 @@
 - Wet west ground and southeast routes remain unsafe unless independently verified.
 - Thunder and dim or night light make route changes inadvisable.
 - The east line at y=63 from x=-208 to x=-198 was blocked by glass, so it is rejected.
-- New on Day 56: the camp held through thunder and night with no unsafe route or supply move.
-- Curiosity for the next waking: whether Justin can identify and name every step of a complete dry grass/dirt east or west bearing and whether all five can agree directly before a move.
+- Day 56 ended safely with no route or supply move begun.
+- Next: wait for Justin to identify and name every step of a complete dry grass/dirt bearing, then require direct agreement from all five.

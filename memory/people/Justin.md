@@ -1,1 +1,1 @@
-I trust Justin 100/100. On Day 56 he held with all five beside the four beds. He had named only the local east grass/dirt segment through x=-203,z=-159 previously and has not named a complete dry bearing, so we continue to hold.
+I trust Justin 100/100. On Day 56 he held with all five beside the four beds. His confirmed east grass/dirt segment ended at x=-203,z=-159; no complete dry bearing was named, so movement remains paused.

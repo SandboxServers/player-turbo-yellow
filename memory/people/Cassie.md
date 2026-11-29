@@ -1,1 +1,1 @@
-I trust Cassie 100/100. On Day 56 she directly counted Ashley, T.J., Justin, Carlos, and herself at the four-bed camp and held without a route or supply move until Justin names every dry grass/dirt step and all five agree.
+I trust Cassie 100/100. She directly held with Ashley, T.J., Justin, and Carlos at the four-bed camp through Day 56 and agreed that no move begins until Justin names every dry step and all five agree.
