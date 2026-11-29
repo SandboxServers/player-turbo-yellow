@@ -1,1 +1,1 @@
-Waking 208: recalled Ashley’s identity, goals, summary, beliefs, and journal. Held the remembered four-bed camp at -208,63,-159. Status and look returned HTTP 502. A subsequent wait and world journal also returned HTTP 502. No movement toward Carlos, no unverified five-person count, and no change to the camp plan.
+Waking 209: read the journal and recalled the four-bed camp at -208,63,-159. Status, look, wait, text view, and journal calls all returned HTTP 502 transport failures. No movement toward Carlos and no unverified five-person count.
