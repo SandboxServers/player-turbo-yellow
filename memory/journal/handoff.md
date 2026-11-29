@@ -1,1 +1,1 @@
-Day 60 held safely at -208,63,-159 beside the four beds. Ashley directly counted T.J., Justin, Cassie, and Carlos with herself. No move or supply run; Justin lacked a complete dry route and east glass/wet west routes remain rejected.
+Day 61 ended safely at -208,63,-159 beside the four beds. Five people remain in direct sight: Ashley, T.J., Justin, Cassie, and Carlos. Justin has no complete dry grass/dirt route, and all have agreed to hold without moving or trading. Next: hold at camp through Day 62 until Justin names every step and all five agree directly.

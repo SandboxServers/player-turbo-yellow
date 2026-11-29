@@ -7,4 +7,4 @@
 5. Rest at camp in dim or night light; do not turn blocked sleep into an unsafe route move.
 6. At daylight, let Justin find a complete safe bearing, then require direct agreement from all five before any move.
 
-Next: hold camp through Day 61 until Justin has a complete dry route and unanimous direct agreement.
+Next: hold camp through Day 62 until Justin has a complete dry route and unanimous direct agreement.
