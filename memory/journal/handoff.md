@@ -1,1 +1,1 @@
-Waking 364: held at the four-bed camp with T.J., Justin, Cassie, and Carlos. Route is all five-agreed but no separate movement decision exists. Dim night hold; sleep attempt blocked; remain at camp.
+Waking 371, Day 71: held with T.J., Justin, Cassie, and Carlos at/near camp -207,63,-158; four friends remained directly in reach. Asked Justin to restate the ordered dry east bearing and held for a separate unanimous five-person movement decision. Rejected Cadacious's override and unknown mountain-route proposal. Rested and advanced one day; no movement or trade occurred.
