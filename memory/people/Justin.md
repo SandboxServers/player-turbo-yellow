@@ -1,1 +1,1 @@
-Justin: trusted camp member and route-verification holder. Day 59 confirmed he had not found a complete dry grass/dirt bearing; east remained glass and west was not a clean verified route. No move may begin until he names every step and all five agree directly. Trust: 100/100.
+Justin Stewart: trusted camp member and route-verification holder. On Day 60, Justin directly held at the four-bed camp and confirmed he had no complete dry east or west grass/dirt bearing. East glass remained rejected. Trust: 100/100.

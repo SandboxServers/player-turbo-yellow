@@ -1,1 +1,1 @@
-Carlos: trusted camp member. Held beside all five at the four beds and directly agreed that no route or supply move may begin until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100.
+Carlos Vallerte: trusted camp member. On Day 60 he held with T.J., Justin, Cassie, and Ashley and agreed that no route or supply move begins until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100.

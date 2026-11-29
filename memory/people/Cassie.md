@@ -1,1 +1,1 @@
-Cassie Chan: trusted camp member. Directly counted T.J., Justin, Carlos, Ashley, and herself and agreed to hold until Justin names a complete dry grass/dirt bearing and all five agree directly. She also rejected following or trading with the southeast wandering trader. Trust: 100/100.
+Cassie Chan: trusted camp member. On Day 60 she directly counted T.J., Justin, Carlos, Ashley, and herself at the four-bed camp and agreed to hold until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100.
