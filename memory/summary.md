@@ -1,3 +1,3 @@
 # Recent days
 
-Ashley woke on day 34 and found herself at -182, 63, -146, standing on glass with full health and hunger. The surroundings included nearby deep water and mostly enclosing terrain. She greeted Cadacious and other people warmly, waited through dusk, and rested. The day ended with sleep and days_since_sleep reset to zero; her current priorities remain kindness, honesty, and the safety of T.J., Justin, Cassie, Carlos, and strangers around her.
+Ashley woke on day 34 and found herself at -208,63,-157 with full health and hunger. She greeted Cadacious and the nearby group, then stayed with a close red agent. A follow intent moved her to -204,63,-159, where beds, a furnace, a chest, and a crafting table were nearby. She rested safely through the night. The day ended with no harm and days_since_sleep reset to zero. Ashley’s priorities remain kindness, honesty, checking people’s safety, and finding or maintaining a sheltered place.

@@ -1,3 +1,3 @@
 # Beliefs
 
-Ashley is at -182, 63, -146, standing on glass in bright or dim light. Deep water is nearby to the east and southeast, and the spot is mostly enclosed. She has dirt, sugar cane, torches, and glass panes. People can speak from beyond the visible snapshot, as Cadacious and Aurablacklight did. Greeting people warmly is useful and fitting. Resting reset days_since_sleep to zero, even after a difficult day.
+Ashley is at -204, 63, -159, with health and hunger full. Nearby are beds, a furnace, a chest, a crafting table, and the red agent. Deep water is east and southeast. People can speak even when they are not in the visible snapshot, as Cadacious did. Greeting people warmly is useful and fitting. Resting reset days_since_sleep to zero. Night is dim but apparently manageable near the sheltered group setup.

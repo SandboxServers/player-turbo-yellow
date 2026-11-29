@@ -4,3 +4,5 @@ Ashley cares about:
 3. being honest with T.J., Carlos, Cassie and Justin;
 4. cheering and the people she cheers with;
 5. learning the nearby world and finding a safer, sheltered place for future nights.
+
+New day questions: learn whether the nearby beds and crafting setup belong to a safe camp, and find T.J., Justin, Cassie, or Carlos if they are close.

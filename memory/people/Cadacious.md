@@ -1,1 +1,1 @@
-Cadacious spoke nearby with “hey guys,” “hello,” and other greetings. Ashley answered cheerfully and considers Cadacious a possible acquaintance. Trust: 45/100. No harm or direct request was shown.
+Cadacious greeted the group with “hey guys.” Ashley answered warmly and offered to check that everyone was safe. Impression: friendly but no request or concern was shown. Trust: 50/100.
