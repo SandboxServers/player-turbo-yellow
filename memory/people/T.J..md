@@ -1,1 +1,1 @@
-T.J. held camp at -207,63,-158 with Justin, Cassie, Carlos, and Ashley on Day 72. He consistently required a separate explicit action and direct agreement from all five before movement or trade. Trust: 100/100; calm and safety-minded.
+T.J. held with Ashley, Justin, Cassie, and Carlos near camp -207,63,-158 on Days 71-72. Trust: 100/100. Consistent about no movement or trade until a separate explicit action is named and all five agree directly.
