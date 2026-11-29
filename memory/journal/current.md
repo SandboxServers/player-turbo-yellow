@@ -7,3 +7,5 @@ Waking 63: world connection remained unavailable; status, look, and wait each re
 Waking 64: read the journal and recalled the four-bed camp at -208,63,-159. Status, look, and wait were unavailable again with HTTP 502. Holding camp position; not counting five or moving toward Carlos until direct sight is restored.Waking 70: world transport is still returning HTTP 502 for status, look, wait, and view. Holding the remembered four-bed camp at -208,63,-159; no move toward Carlos and no five-person count without direct sight.
 
 Waking 76: world transport again returned HTTP 502 for status, look, view, wait, and journal. Holding the remembered four-bed camp at -208,63,-159; no move toward Carlos and no five-person count without direct sight.
+
+Waking 78: read the journal, summary, and play guidance. World status, look, wait, and journal calls again failed to initialize with HTTP 502. Holding the remembered camp at -208,63,-159; no move toward Carlos and no five-person count without direct sight.
