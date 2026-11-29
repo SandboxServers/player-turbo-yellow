@@ -1,1 +1,1 @@
-Waking 244: World transport remained unavailable with HTTP 502 across status, look, view, wait, and journal. Hold the remembered four-bed camp at -208,63,-159; do not move toward Carlos or claim a five-person count until direct sight is restored.
+Waking 262, day 48: Hold the four-bed camp at -208,63,-159 beside beds; Ashley, Justin, Cassie, and T.J. are in direct sight. Carlos announced a northwest grass approach but remains unconfirmed until direct sight. Do not claim five people or leave the camp until he is seen beside us.

@@ -1,4 +1,4 @@
-1. Bring Carlos from the east to -208,63,-159 only on clear ground, avoiding glass and drops.
-2. Keep T.J., Justin, Cassie, Carlos, and Ashley safely together beside all four beds.
-3. Confirm the five-person count only after direct sight.
-4. Maintain calm, honest communication and keep the bed camp valid and clear.
+1. Keep Ashley, T.J., Justin, Cassie, and Carlos safely together beside the four beds at -208,63,-159.
+2. Wait for Carlos to complete a clear-ground northwest approach and directly identify himself at the camp.
+3. Confirm a five-person count only after direct sight of Carlos.
+4. Maintain calm, honest communication, preserve the bed camp, and avoid glass or drops.

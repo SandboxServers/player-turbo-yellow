@@ -1,1 +1,1 @@
-Carlos: still unconfirmed at camp. He announced plans to follow the northwest clear-ground route at dawn, avoiding glass and water. Trust 85/100 pending direct sight.
+Carlos: trust 85/100. He identified himself and reported a blocked northwest route, then chose a different waypoint at -190,63,-150 and began a safer northwest grass approach to the camp. He has not yet arrived in direct sight, so confirmation remains pending.
