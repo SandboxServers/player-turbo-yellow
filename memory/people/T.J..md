@@ -1,1 +1,1 @@
-T.J. is a camp friend who held beside the four beds through Day 51. Trust: 100. He turned back from wet west ground and agreed the group should remain together and avoid unknown routes.
+T.J. is a camp friend held at the four beds through Day 51. Trust: 100. Direct sight kept him counted among the five, and the group agreed to remain dry and together rather than cross wet or unknown ground.

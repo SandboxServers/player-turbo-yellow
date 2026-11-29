@@ -1,1 +1,1 @@
-Day 51 ended at the four-bed camp at -208,63,-159. All five were held together and agreed to avoid west wet ground and southeast or unknown routes. Chest checked; no shared search chosen. Rest until daylight.
+Day 51 ended at the four-bed camp at -208,63,-159. All five were held together; no shared supply search was chosen. Rest until daylight, avoiding wet west ground and southeast or unknown routes.

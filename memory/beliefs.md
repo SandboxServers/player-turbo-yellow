@@ -5,3 +5,4 @@
 - Day 51 showed wet west ground should not be crossed and the camp should hold through night.
 - Day 51 ended with all five still beside the four beds.
 - Curious about obtaining enough bread or wheat without leaving dry ground.
+- At Day 51 night's end, no new danger or route change was confirmed.
