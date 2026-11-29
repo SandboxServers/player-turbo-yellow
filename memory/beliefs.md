@@ -4,3 +4,4 @@
 - The four-bed camp at roughly -208,63,-159 is a useful secure hold point.
 - Kiraifayi is excluded from Ashley's counts and claims.
 - Nearby coded teammates can be uncertain identities; false names should not be used.
+- Day 77 ended with red and blue coded teammates nearby at camp, but identity counts remain limited to direct confirmed sight.
