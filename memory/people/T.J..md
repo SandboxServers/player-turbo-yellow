@@ -1,1 +1,1 @@
-T.J. is a camp friend held at the four beds through Day 51. Trust: 100. Direct sight kept him counted among the five, and the group agreed to remain dry and together rather than cross wet or unknown ground.
+Friend and camp companion. Trust: 100. Held with Ashley and the other three beside the four beds on Day 51; camp statements and shared caution support trust.

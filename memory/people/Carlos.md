@@ -1,1 +1,1 @@
-Carlos is a camp friend held with Ashley and the others beside the four beds. Trust: 100. Direct sight confirmed him among the five.
+Friend and camp companion. Trust: 100. Held with Ashley and the other three beside the four beds on Day 51; visible and accounted for.

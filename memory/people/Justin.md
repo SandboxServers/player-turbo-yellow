@@ -1,1 +1,1 @@
-Justin is a camp friend held at the four beds through Day 51. Trust: 100. Direct sight kept him counted among the five and the group agreed on dry, known routes.
+Friend and camp companion. Trust: 100. Held with Ashley and the other three beside the four beds on Day 51; visible and accounted for.

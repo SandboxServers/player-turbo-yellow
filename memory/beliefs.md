@@ -1,8 +1,1 @@
-- The confirmed five are Ashley, T.J., Justin, Cassie, and Carlos at -208,63,-159 beside four beds.
-- Wet west ground and southeast or unknown routes are unsafe priorities: keep clear of them.
-- Check the chest and nearby supplies before the group chooses a shared route.
-- Clear, shared decisions preserve the group better than solo searches.
-- Day 51 showed wet west ground should not be crossed and the camp should hold through night.
-- Day 51 ended with all five still beside the four beds.
-- Curious about obtaining enough bread or wheat without leaving dry ground.
-- At Day 51 night's end, no new danger or route change was confirmed.
+Confirmed: at the end of Day 51, Ashley, T.J., Justin, Cassie, and Carlos were together beside the four beds at -208,63,-159, directly visible and held through the night. Wet west ground and southeast or unknown routes are not safe choices until the group agrees and finds clear ground. The camp chest and supplies were checked and preserved; no shared supply search was begun. Ashley remains curious about a safe dry route that the whole group can agree to.

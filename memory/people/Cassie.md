@@ -1,1 +1,1 @@
-Cassie is a camp friend who held at the four beds and spoke for safe shelter through rain and night. Trust: 100. She favors keeping the whole group dry and together.
+Friend and camp companion. Trust: 100. Held with Ashley and the other three beside the four beds on Day 51; visible and accounted for.
