@@ -1,1 +1,1 @@
-Trust: 80/100. T.J. remained directly beside the camp and held the four-person count to direct sight.
+T.J. (ag_turbored_01). Trust: 85/100. He checked wheat west of camp, returned to the four beds, and prioritized clear ground while avoiding east/southeast phantom danger.
