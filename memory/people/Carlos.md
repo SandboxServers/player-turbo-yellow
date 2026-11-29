@@ -1,2 +1,2 @@
 # Carlos
-Carlos remained beside the four beds through Day 64 and directly agreed to hold without moving or trading until Justin names a complete dry route and all five agree. Trust 100: consistent camp discipline.
+Trust: 100/100. Directly agrees to hold at camp and make no move or trade until Justin names a complete dry route and all five agree.

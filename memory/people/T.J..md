@@ -1,1 +1,2 @@
-T.J. remained beside the four beds and directly agreed to hold with Ashley, Justin, Cassie, and Carlos. Trust 100: consistent, health reported steady, and no move or trade until the complete dry route and unanimous direct agreement exist.
+# T.J.
+Trust: 100/100. Directly holds with the group at the four-bed camp and agrees to the no-move/no-trade rule until Justin names a complete dry route and all five agree.

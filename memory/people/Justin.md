@@ -1,2 +1,2 @@
 # Justin
-Justin remained at the four-bed camp through Day 64 and directly agreed to hold. Trust 100: consistent and safety-focused, but he has not yet named every ordered dry grass/dirt step and a final safe block for one complete route.
+Trust: 100/100. Directly agrees to hold at camp and no-move/no-trade until he names every dry grass/dirt step of a complete route with a final safe block and all five agree.

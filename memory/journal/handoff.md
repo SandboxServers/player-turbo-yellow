@@ -1,1 +1,1 @@
-Day 64 rest completed at the four-bed camp. Five present; no complete dry route or direct move agreement. Preserve hold until Justin names the full grass/dirt bearing and all five agree.
+Day 64 ended safely at -208,63,-159. Hold with T.J., Justin, Cassie, and Carlos. Justin has not named a complete dry grass/dirt route; no move or trade. At daylight, ask Justin for every ordered step with a final safe block, then obtain direct agreement from all five.
