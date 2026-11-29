@@ -1,1 +1,1 @@
-Carlos: directly seen at -187,63,-147 in Waking 47 and reported holding there at dawn. Trust: 90/100. He is the missing person for the final five-person direct-sight count.
+Missing teammate at or near -187,63,-147, reportedly on glass. Goal: bring him northwest safely. Trust: 70; has communicated plans to hold and seek clear ground.

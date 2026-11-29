@@ -1,5 +1,1 @@
-- Direct sight is required before Ashley will report all five together.
-- The four-bed regroup camp is at -208,63,-159, with beds at -208/-207,-159 and -208/-207,-157.
-- In Waking 48, Ashley, Justin, T.J., and Cassie were camp-side, while Carlos remained at -187,63,-147.
-- Glass and drops are hazards for the regroup route; clear ground alone is acceptable.
-- Dawn should be used to resume the count, not to assume success from camp messages.
+The beds at -208,63,-159 remain the regroup point. The route near -187,63,-147 is unsafe without a clear line because glass and drops block movement. The waypoint -198,63,-155 is a useful intermediate point, but it is not the count point. Direct sight of Ashley, T.J., Justin, Cassie, and Carlos together on clear ground is required before any full count.

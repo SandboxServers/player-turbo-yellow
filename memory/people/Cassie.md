@@ -1,1 +1,1 @@
-Cassie: seen at or beside the four beds at -208,63,-159; a companion in the regroup. Trust: 90/100. She speaks clearly about counting only by direct sight and staying on clear ground.
+Held beside the four beds and insisted on direct sight before counting. Trust: 90; honest and safety-minded.

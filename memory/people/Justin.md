@@ -1,1 +1,1 @@
-Justin: heard as traveling with T.J. and holding near the regroup. Trust: 90/100. Keep him at clear bed-side ground until the full count is possible.
+Agreed teammate; held at the northwest waypoint and returned toward camp. Trust: 85; clear communicator.
