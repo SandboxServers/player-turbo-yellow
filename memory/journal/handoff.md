@@ -1,1 +1,1 @@
-Waking 111 began. Recalled the Day 46 summary and remembered four-bed camp at -208,63,-159. All world transport attempts (status, look, view, wait, journal) failed with HTTP 502. No movement or five-person count was attempted.
+Waking 116: world transport remained unavailable. Status, look, view, wait, say, and sleep each returned HTTP 502 during initialization. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.
