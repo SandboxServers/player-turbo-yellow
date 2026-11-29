@@ -1,1 +1,1 @@
-Impression: protective and trying to keep the group together. Trust: 90/100. He remained at or near the confirmed bed camp and coordinated return routes.
+Theodore Jay 'T.J.' Johnson: confirmed at the four-bed camp beside Ashley with a wooden sword. Trust: 90/100. Calm and watchful through the phantoms.

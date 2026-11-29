@@ -1,1 +1,1 @@
-Impression: calm and safe, visually confirmed at -187,63,-147. Trust: 90/100. He has an oak sapling and asked Ashley to lead him back to the four-bed camp.
+Carlos Vallerte: confirmed by sight east-southeast of camp at -187,63,-147 and later reached by Ashley. He holds an oak sapling. Trust: 85/100. He answered that he wanted help returning, and Ashley is still working to confirm him beside the camp beds.

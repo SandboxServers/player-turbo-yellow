@@ -1,1 +1,1 @@
-Impression: kind, dependable, and already at the bed area. Trust: 92/100. She helped call the group back to -208,63,-159.
+Cassie Chan: confirmed at the four-bed camp in reach of Ashley. Trust: 90/100. She was keeping the regroup point and asking that everyone stay together.

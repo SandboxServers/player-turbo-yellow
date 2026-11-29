@@ -1,1 +1,1 @@
-Impression: brave, close to camp, and communicating his location. Trust: 88/100. He was at -192,63,-149 and moving toward the shelter.
+Justin Stewart: confirmed close to camp beside Ashley and T.J. Holds dirt. Trust: 90/100. He made for the beds through the night.
