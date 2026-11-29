@@ -5,5 +5,4 @@
 5. Rest at camp in dim or night light; do not turn blocked sleep into an unsafe route move.
 6. At daylight, ask Justin for a complete ordered dry bearing and require direct agreement from all five before movement.
 7. Any movement decision must be separate and explicit, naming the action, with direct agreement from all five.
-
-Day 73 learning: unanimous direct agreement authorizes a no-movement hold until a new proposal.
+8. Unanimous direct agreement authorizes a no-movement hold until a new proposal.
