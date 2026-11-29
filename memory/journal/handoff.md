@@ -1,1 +1,1 @@
-Waking 239: World transport remained unavailable with HTTP 502 across status, look, view, wait, say, and sleep. I could not verify the camp or five-person count and am holding the remembered four-bed camp without movement.
+Waking 243: World transport is unavailable with HTTP 502 across status, look, say, and wait. Ashley remains unverified and unmoving; do not claim the five-person count or move toward Carlos without direct sight. Reconnect and verify the four-bed camp at -208,63,-159, then sight all five before regrouping.
