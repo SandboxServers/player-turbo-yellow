@@ -1,1 +1,1 @@
-Carlos remained at the four-bed camp through Day 67. Trust: 100/100. Directly seen and aligned on the complete route and all-five direct-agreement gate.
+Carlos was in direct sight at the camp. Trust: 100. He proposed or agreed to a block-by-block east dry route but made no move or trade without Justin's direct complete route and all-five agreement.

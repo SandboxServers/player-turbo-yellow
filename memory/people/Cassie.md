@@ -1,1 +1,1 @@
-Cassie remained at the four-bed camp through Day 67. Trust: 100/100. Directly seen and aligned on no movement or trade until Justin names every dry grass/dirt step and all five agree directly.
+Cassie was in direct sight at the camp. Trust: 100. She did not accept T.J.'s or Carlos's east proposal as Justin's route until Justin names it directly.

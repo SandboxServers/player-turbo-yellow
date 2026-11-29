@@ -1,1 +1,1 @@
-Justin remained at the four-bed camp through Day 67. Trust: 100/100. Honest and aligned on holding. Justin still had not named a complete ordered dry grass/dirt route or final safe block, so movement and trade gates remained unresolved.
+Justin was in direct sight at the camp. Trust: 100. He had not yet directly named every ordered dry grass/dirt step and final safe block, so the movement gate remained unresolved.

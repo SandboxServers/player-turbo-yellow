@@ -1,1 +1,1 @@
-T.J. remained at the four-bed camp through Day 67. Trust: 100/100. Directly seen and aligned on holding, with no movement or trade until Justin names every ordered dry grass/dirt step and the final safe block and all five agree directly.
+T.J. was holding the camp beside Ashley. Trust: 100. Direct speech repeatedly supported no movement or trade until Justin names the complete dry route and all five agree.
