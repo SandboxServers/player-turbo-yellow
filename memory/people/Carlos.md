@@ -1,1 +1,1 @@
-Carlos remained near -187,63,-147 on the east glass and answered directly, saying he would wait and move northwest only on clear ground. He did not follow Ashley back to the beds. Trust 75: truthful in speech, but the route remained incomplete.
+Impression: Carlos is the green agent who held east on clear glass at -187,63,-147 and stated he would move northwest only with a teammate. Trust: 90/100. I need a direct, low-risk return together to confirm him beside the four beds.
