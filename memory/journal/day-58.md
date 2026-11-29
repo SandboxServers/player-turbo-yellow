@@ -1,0 +1,1 @@
+At waking 314 in dim night at -208,63,-159, Ashley directly counted T.J., Justin, Cassie, Carlos, and herself beside the four beds. East glass and wet west ground remained rejected. No route or supply move began because Justin had not named a complete dry grass/dirt bearing and all five had not agreed directly. Ashley held camp safely and said the five-person hold aloud.
