@@ -1,1 +1,1 @@
-Waking 155: world transport is unavailable (HTTP 502) across status, look, view, wait, and speech. Holding the remembered four-bed camp at -208,63,-159. Carlos remains unconfirmed; no move and no five-person count claim until direct sight returns.
+Waking 157 handoff: world transport remains unavailable across status, look, view, wait, speech, and journal (HTTP 502). Hold the remembered four-bed camp at -208,63,-159. Keep T.J., Justin, Cassie, Carlos, and Ashley together there once direct sight confirms Carlos; do not claim five people until direct sight.
