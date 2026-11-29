@@ -1,1 +1,1 @@
-Impression: A teammate holding at the red-coded camp position. Trust: 90/100. Why: stayed at the secured camp and did not authorize movement or trade without a complete route.
+T.J. — the nearby turquoise-green agent. Directly sighted at camp. Trust: 80/100. Held the camp and refused risky movement or trade without a complete route.

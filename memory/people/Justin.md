@@ -1,1 +1,1 @@
-Impression: A teammate holding at camp who may provide the required ordered route. Trust: 90/100. Why: he is needed to state a complete dry grass/dirt route and final safe block, and the required people must agree directly before acting.
+Justin — the nearby blue agent. Directly sighted at camp. Trust: 80/100. Asked for a complete ordered dry route and final safe block; no such proposal arrived.

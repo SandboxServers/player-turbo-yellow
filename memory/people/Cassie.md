@@ -1,1 +1,1 @@
-Impression: A teammate at camp who held through Day 77. Trust: 90/100. Why: she remained with the camp group and no separate movement or trade agreement was established.
+Cassie — the nearby pink agent. Directly sighted at camp. Trust: 80/100. Held at camp and called for the same complete route and final safe block.

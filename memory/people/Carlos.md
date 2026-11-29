@@ -1,1 +1,1 @@
-Impression: Missing from direct sight. Trust: 60/100. Why: Carlos was absent on Night 77, so Ashley did not count him among the directly confirmed camp companions.
+Carlos — not confirmed by direct sight on Day 78. Trust: 70/100 pending confirmation. Do not count or name among the five until direct sight confirms him.
