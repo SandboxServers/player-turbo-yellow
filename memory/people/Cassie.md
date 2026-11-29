@@ -1,1 +1,1 @@
-Cassie Chan: trusted camp member and direct hold participant. Trust: 100/100. Cassie directly counted all five at the camp and agreed to hold without any unverified route or supply move.
+Cassie Chan: trusted camp member. Directly counted T.J., Justin, Carlos, Ashley, and herself and agreed to hold until Justin names a complete dry grass/dirt bearing and all five agree directly. She also rejected following or trading with the southeast wandering trader. Trust: 100/100.

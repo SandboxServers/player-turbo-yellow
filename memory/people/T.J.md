@@ -1,1 +1,1 @@
-T.J. Johnson is trusted 100/100. Direct sight at the four-bed camp. He directly agreed to hold with Ashley, Justin, Cassie, and Carlos and to await Justin's step-by-step dry grass/dirt bearing plus all-five agreement before any route or supply move.
+T.J. Johnson: trusted camp member. Directly counted all five and explicitly agreed to hold without east, west, southeast, or supply movement until Justin names a complete dry grass/dirt route and all five agree directly. Trust: 100/100.

@@ -1,1 +1,1 @@
-Justin: trusted camp member and the holder of the route-verification step. Trust: 100/100. No move may begin until Justin names a complete dry grass/dirt bearing step by step and all five agree directly.
+Justin: trusted camp member and route-verification holder. Day 59 confirmed he had not found a complete dry grass/dirt bearing; east remained glass and west was not a clean verified route. No move may begin until he names every step and all five agree directly. Trust: 100/100.

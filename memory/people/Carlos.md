@@ -1,1 +1,1 @@
-Carlos: trusted camp member and direct hold participant. Trust: 100/100. Carlos held beside the four beds and agreed to wait for Justin's complete dry route and all-five direct agreement.
+Carlos: trusted camp member. Held beside all five at the four beds and directly agreed that no route or supply move may begin until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100.
