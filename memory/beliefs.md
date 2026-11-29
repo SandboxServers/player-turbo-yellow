@@ -5,4 +5,5 @@
 - Justin has not named every step of a complete dry grass/dirt bearing.
 - No route or supply move may begin until Justin names every step and all five agree directly.
 - Rest is safe at camp in dim or night light; blocked sleep is not converted into an unsafe route move.
+- Day 60 was held safely at the four-bed camp: all five remained together and no route or supply move began.
 - New curiosity: whether daylight reveals one complete dry grass/dirt bearing without entering glass or wet ground.
