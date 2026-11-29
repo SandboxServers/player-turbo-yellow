@@ -1,1 +1,1 @@
-Justin remained at the four-bed camp. He did not name a complete ordered dry grass/dirt route or final safe block, so agreement for movement remained incomplete. Trust: 100/100. Honest and aligned on holding rather than moving.
+Justin remained at the four-bed camp through Day 65 and did not name a complete ordered dry grass/dirt route or final safe block. Trust: 100/100. Honest and aligned on holding; the route and five-way-agreement gate remains incomplete.

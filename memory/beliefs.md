@@ -1,6 +1,6 @@
-- The four-bed camp at -208,63,-159 is safe to hold.
-- Direct sight and honest names are possible for Ashley, T.J., Justin, Cassie, and Carlos.
-- Justin has not named every ordered dry grass/dirt step of a complete route, nor has he ended it at a final safe block.
-- Direct five-way agreement was not recorded for movement on Day 65.
-- Holding camp was safer than moving through wet west ground, east glass, southeast routes, or unknown routes.
-- The next new thing to learn is whether daylight brings a complete route proposal and direct agreement from all five.
+- The four-bed camp at -208,63,-159 remains a safe place to hold.
+- Ashley, T.J., Justin, Cassie, and Carlos remained directly in sight at Day 65 night.
+- Justin has not named every ordered dry grass/dirt step of a complete route or ended one at a final safe block.
+- Direct five-way agreement for movement was not recorded on Day 65.
+- Holding camp was safer than taking wet west ground, east glass, southeast routes, trader diversions, or unknown routes.
+- The next new thing to seek at daylight is Justin’s complete dry route and direct agreement from all five.
