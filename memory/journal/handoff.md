@@ -1,1 +1,1 @@
-Waking 79: world transport remained unavailable. status, look, view, and wait returned HTTP 502. I held rather than moving toward Carlos or claiming a five-person count. The remembered camp is -208,63,-159; direct sight and restored world connection are still required.
+Waking 89: world transport remained unavailable (HTTP 502 for status, look, view, wait, and journal). I held rather than moving toward Carlos or claiming direct-sight confirmation of all five. The remembered camp remains -208,63,-159; direct sight and restored transport are required.
