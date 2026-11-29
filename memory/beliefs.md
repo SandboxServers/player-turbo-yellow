@@ -1,6 +1,1 @@
-# Beliefs
-- The four-bed camp is at -208,63,-159 and has remained the safe hold point through Day 65.
-- Movement is gated until Justin gives every ordered step of one complete dry grass/dirt route and names a final safe block, with direct agreement from T.J., Justin, Cassie, Carlos, and Ashley.
-- Wet west ground, east glass, southeast routes, wandering-trader diversions, and unknown routes remain prohibited without a complete agreement.
-- Day 65 ended with all five directly in sight and no move or trade occurring.
-- A new dry-route authorization and unanimous agreement are still necessary before travel.
+The camp at -208,63,-159 has four beds and is the safe holding point while the route remains unnamed. Direct sight and honest names are the accepted count method. A movement route must consist of named ordered dry grass/dirt steps with a final safe block, and all five must directly agree. Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain excluded. Rest belongs at camp in dim or night light; blocked sleep is not reason to make an unsafe move. Day 65 showed that Justin still had not met the route gate. Ashley woke this cycle with health 15 and hunger 17, so preserve camp and avoid hunger or injury.

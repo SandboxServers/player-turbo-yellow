@@ -1,4 +1,1 @@
-# Justin
-Impression: Route decision-maker who has not yet supplied the required complete dry bearing.
-Trust: 70/100
-Reason: Repeatedly held at camp and confirmed that no complete dry east or west grass/dirt route had been named.
+Justin remained directly with the four-bed camp through Day 65. Trust: 100/100. He did not yet name a complete ordered dry grass/dirt route or final safe block. Hold Ashley's movement until he does and all five agree directly.

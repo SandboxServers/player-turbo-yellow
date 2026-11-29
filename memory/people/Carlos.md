@@ -1,4 +1,1 @@
-# Carlos
-Impression: A cautious camp companion.
-Trust: 85/100
-Reason: Stayed directly in sight and stated agreement to hold until the full route and five-way approval existed.
+Carlos remained directly with the four-bed camp through Day 65. Trust: 100/100. He directly agreed to hold and supported the no-move/no-trade route gate.
