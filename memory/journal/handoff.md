@@ -1,1 +1,1 @@
-Waking 262, day 48: Hold the four-bed camp at -208,63,-159 beside beds; Ashley, Justin, Cassie, and T.J. are in direct sight. Carlos announced a northwest grass approach but remains unconfirmed until direct sight. Do not claim five people or leave the camp until he is seen beside us.
+Waking 263, day 48: Holding the camp at -208,63,-159 beside the beds. Direct sight remains Ashley, Justin, Cassie, and T.J.; Carlos has not arrived or identified himself beside us. Keep the five-person count unconfirmed until direct sight.

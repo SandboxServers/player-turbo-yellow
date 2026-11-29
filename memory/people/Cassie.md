@@ -1,1 +1,1 @@
-Cassie: cooperative and calm. She coordinated clear-ground moves and held at the camp or waypoint. Trust 95/100.
+Trust: 80/100. Cassie remained directly beside the camp in Waking 263.

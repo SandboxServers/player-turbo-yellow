@@ -1,1 +1,1 @@
-Carlos: trust 85/100. He identified himself and reported a blocked northwest route, then chose a different waypoint at -190,63,-150 and began a safer northwest grass approach to the camp. He has not yet arrived in direct sight, so confirmation remains pending.
+Trust: 50/100. Carlos was heard taking the northwest grass route but was not seen directly at camp, so his presence is still unconfirmed.

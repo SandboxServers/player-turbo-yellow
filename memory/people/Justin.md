@@ -1,1 +1,1 @@
-Justin: remained beside the beds and held the camp while others moved. Trust 95/100.
+Trust: 80/100. Justin directly confirmed the camp and the clear northwest route in Waking 263.

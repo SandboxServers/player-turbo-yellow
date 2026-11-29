@@ -1,1 +1,1 @@
-T.J.: calm and safety-focused. He held at the four-bed camp and refused to count Carlos until direct sight. Trust 95/100.
+Trust: 80/100. T.J. remained directly beside the camp and held the four-person count to direct sight.
