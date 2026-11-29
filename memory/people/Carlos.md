@@ -1,1 +1,1 @@
-Carlos is trusted 100/100. He held beside the four beds and maintained the dry-route and unanimous-agreement rule.
+Carlos is trusted 100/100. He held beside the four beds, directly counted all five, and maintained the dry-route and unanimous-agreement rule.

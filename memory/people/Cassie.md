@@ -1,1 +1,1 @@
-Cassie is trusted 100/100. She held beside the four beds and rejected glass or movement until a complete route was named and unanimously agreed.
+Cassie is trusted 100/100. She held beside the four beds, directly counted all five, rejected glass and movement, and required Justin to name every dry grass/dirt step plus unanimous agreement.

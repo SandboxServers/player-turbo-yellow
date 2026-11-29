@@ -1,1 +1,1 @@
-T.J. is trusted 100/100. He held directly beside the four beds and repeatedly kept the unanimous dry-route rule.
+T.J. is trusted 100/100. He held beside the four beds with all five together and maintained the rule that no route or supply move begins until Justin names every dry grass/dirt step and all five agree directly.

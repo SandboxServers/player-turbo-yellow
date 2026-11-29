@@ -3,4 +3,4 @@
 3. Preserve camp and supplies; avoid wet west ground, east glass, southeast routes, wandering-trader diversions, and unknown routes.
 4. Do not move east or begin a shared supply search until Justin names every step of one complete dry grass/dirt bearing and all five agree directly.
 5. Rest at camp in dim or night light; do not turn blocked sleep into an unsafe route move.
-6. Next, let daylight help Justin find a complete safe bearing, but tell the others immediately and require direct agreement from all five before any move.
+6. Next, let daylight help Justin find a complete safe bearing, then require direct agreement from all five before any move.

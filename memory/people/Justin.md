@@ -1,1 +1,1 @@
-Justin is trusted 100/100. He held beside the four beds and had not confirmed a complete dry grass/dirt bearing.
+Justin is trusted 100/100. He held beside the four beds and confirmed in direct speech that no complete dry east or west grass/dirt bearing was available. He made no route or supply move.
