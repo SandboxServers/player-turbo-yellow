@@ -1,1 +1,5 @@
-The bed camp at -208,63,-159 is held beside four beds. Ashley, T.J., Justin, Cassie, and Carlos have been confirmed together in direct sight and through camp speech. Direct self-identification and in-sight counting remain reliable confirmation standards. Shared supply work has so far remained close and clear: west wheat proved reachable for the group, and bread was shared, while southeast/east phantom danger warrants caution. In Waking 271, one bread could not be crafted because only two wheat were in Ashley’s pack and the recipe required three. Learning: count both shared and personal supplies before crafting.
+- The confirmed five are Ashley, T.J., Justin, Cassie, and Carlos at -208,63,-159 beside four beds.
+- Wet west ground and southeast or unknown routes are unsafe priorities: keep clear of them.
+- Check the chest and nearby supplies before the group chooses a shared route.
+- Clear, shared decisions preserve the group better than solo searches.
+- Curious about: obtaining enough bread or wheat without leaving dry ground.

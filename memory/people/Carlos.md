@@ -1,1 +1,1 @@
-Carlos (ag_turbogreen_01). Trust: 85/100. He reached the camp after a northwest approach, directly identified himself beside the beds, and helped confirm all five people together.
+impression: calm camp companion; trust 85/100. Carlos remained held at the beds and agreed that no unsafe west or southeast move was worth taking.

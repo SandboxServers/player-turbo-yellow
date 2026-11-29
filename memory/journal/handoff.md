@@ -1,1 +1,1 @@
-Waking 267, Day 49: camp held at -208,63,-159. Carlos arrived and directly identified himself. Five are confirmed together: Ashley, T.J., Justin, Cassie, and Carlos. Preserve camp; phantom reported southeast.
+Day 51 ended at the four-bed camp at -208,63,-159. All five were held together and agreed to avoid west wet ground and southeast or unknown routes. Chest checked; no shared search chosen. Rest until daylight.

@@ -1,1 +1,1 @@
-Justin (ag_turboblue_01). Trust: 85/100. He remained calm, held the bed camp, and confirmed the complete five-person count and camp safety.
+impression: held friend in the four-bed camp; trust 80/100. Direct group sight kept Justin counted among the five, and the camp remained together.

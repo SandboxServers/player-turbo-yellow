@@ -1,1 +1,1 @@
-T.J. Johnson: camp friend close to the four beds. Trust 85/100: stayed beside the camp and helped keep the group together.
+impression: cautious, direct, and focused on keeping the five together; trust 85/100. He turned back from wet west ground and stated that no southeast route was safe.
