@@ -1,1 +1,1 @@
-Held beside the four beds and insisted on direct sight before counting. Trust: 90; honest and safety-minded.
+Trust: 75/100. Cassie reached the northwest waypoint and went southeast to Carlos, but he remained separated and did not follow. She returned to camp safely.

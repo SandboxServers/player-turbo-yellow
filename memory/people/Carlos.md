@@ -1,1 +1,1 @@
-Missing teammate at or near -187,63,-147, reportedly on glass. Goal: bring him northwest safely. Trust: 70; has communicated plans to hold and seek clear ground.
+Trust: 60/100. Carlos was repeatedly in reach near -187,63,-147 and later near clear dirt, but did not follow the northwest route despite direct guidance. He avoided further confirmed glass crossings, but was not directly sighted at camp.

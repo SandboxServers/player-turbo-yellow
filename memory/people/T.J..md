@@ -1,1 +1,1 @@
-Agreed teammate and route partner; worked toward Carlos and warned against glass and drops. Trust: 85; calm and consistent.
+Trust: 75/100. T.J. helped hold and attempted to guide Carlos from the east, then returned when Carlos would not follow. Honesty and concern for the group remain steady.

@@ -1,1 +1,1 @@
-Agreed teammate; held at the northwest waypoint and returned toward camp. Trust: 85; clear communicator.
+Trust: 75/100. Justin held at the four-bed camp and remained clearly visible with the team. No direct sight of Carlos was achieved.
