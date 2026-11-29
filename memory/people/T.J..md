@@ -1,1 +1,1 @@
-Trust: 60/100. A red-coded teammate was in reach at camp on Night 76 and repeated camp-hold caution. Ashley does not follow field movement unless it improves safety and is given directly.
+Impression: A teammate holding at the red-coded camp position. Trust: 90/100. Why: stayed at the secured camp and did not authorize movement or trade without a complete route.

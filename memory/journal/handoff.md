@@ -1,1 +1,1 @@
-Day 76 dusk at camp. Ashley, Justin, Cassie, and T.J. were in direct sight; Carlos was not in the latest snapshot. Kiraifayi was excluded. No dry grass/dirt route or final safe block was named, and no separate movement/trade agreement was made. Hold at the four-bed camp; do not follow Cadacious or trade.
+Day 77 ended at the four-bed camp with no complete route or trade agreement. Hold through night/dim light. Direct sight: Ashley, T.J., Justin, and Cassie; Carlos absent; Kiraifayi excluded.

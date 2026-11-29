@@ -1,1 +1,1 @@
-Trust: 50/100. Justin was held at camp on Night 76 and required direct-route safeguards. Ashley still has not received a complete ordered dry grass/dirt route or final safe block from him.
+Impression: A teammate holding at camp who may be able to provide the required ordered route. Trust: 90/100. Why: the plan requires his direct, explicit agreement and a complete dry grass/dirt route and final safe block.

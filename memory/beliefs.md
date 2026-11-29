@@ -1,7 +1,6 @@
 # Beliefs
-- Rain and wet ground do not make the camp unsafe; route movement remains unauthorized unless Justin names every dry grass/dirt step and a final safe block directly.
-- A direct invitation or another person's mine order is not enough to authorize movement or trade for Ashley.
-- The four-bed camp at roughly -208,63,-159 is a useful secure hold point.
-- Kiraifayi is excluded from Ashley's counts and claims.
-- Nearby coded teammates can be uncertain identities; false names should not be used.
-- Day 77 ended with red and blue coded teammates nearby at camp, but identity counts remain limited to direct confirmed sight.
+- At night or in dim light, staying at the secured camp is safer than moving without a named route.
+- A trader invitation or another person's mining order is not movement or trade authorization.
+- A safe movement requires an ordered route over dry grass/dirt, a final safe block, and explicit direct agreement from the people involved.
+- Direct sight on Day 77 included Ashley, T.J., Justin, and Cassie at camp; Carlos was not seen in the latest snapshot.
+- Kiraifayi is excluded from counts, claims, routes, and plans.

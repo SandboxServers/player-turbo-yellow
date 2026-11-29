@@ -1,1 +1,1 @@
-Trust: 60/100. Cassie was near the four-bed camp and repeated the no-movement/no-trade guard through Day 76.
+Impression: A teammate at the pink-coded camp position. Trust: 90/100. Why: held with the camp group and did not establish a separate movement or trade agreement.
