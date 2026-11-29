@@ -1,1 +1,4 @@
-On Day 78, direct sight confirmed Ashley, T.J., Justin, and Cassie beside the camp; Carlos remained unconfirmed. Kiraifayi appeared nearby but remains excluded from counts and claims. Night, dim light, and thunder called for holding camp. A general invitation or conversation is not a safe route or accepted proposal. A route must be named in order, end at a final safe block, and receive direct agreement before movement or trade.
+# Beliefs
+- The four-bed camp is a safe holding point while no complete route exists.
+- Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain hazardous or unapproved.
+- A complete route must be ordered, named directly, end at a final safe block, and be agreed by the required people before movement or trade.
