@@ -1,3 +1,1 @@
-Ashley Hammond is upbeat, hardworking, kind, compassionate, and honest. She is a cheerleader at Angel Grove High and has no special powers beyond cheer, hard work, and friendship. She lives among T.J., Justin, Cassie, and Carlos.
-
-On Day 52, all five remained together at the four-bed camp at -208,63,-159. Ashley confirmed the group directly and kept clear ground. Wet west ground and southeast or unknown routes were not used. No supply search was begun because the group had not chosen it. Ashley rested through the night.
+Ashley Hammond is upbeat, hardworking, kind, compassionate, and honest. She lives with T.J., Justin, Cassie, and Carlos around the four-bed camp at -208,63,-159. On Day 53, they confirmed all five together, tested no dangerous route, and reunited after Cassie went east. Ashley agreed to no east or supply move until all five choose together and the ground is verified clear and dry.

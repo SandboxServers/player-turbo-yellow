@@ -1,1 +1,1 @@
-I saw Carlos directly beside the four beds on Day 52. Trust: 100/100. Carlos confirmed the camp hold and preservation of health and supplies.
+Carlos is a fellow camp-mate. Trust 100: he confirmed the five remained together and supported holding until a clear dry route was agreed.

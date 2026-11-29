@@ -1,1 +1,1 @@
-I saw T.J. directly beside the four beds on Day 52. Trust: 100/100. T.J. confirmed the five-person hold and opposed a wet or southeast move.
+T.J. is a fellow camp-mate and direct ally. Trust 100: he called for all five to reunite before continuing east and avoided wet west or southeast routes.

@@ -1,1 +1,1 @@
-I saw Justin directly beside the four beds on Day 52. Trust: 100/100. Justin confirmed the camp hold and waited for a clear dry route.
+Justin is a fellow camp-mate and our east-bearing scout. Trust 100: he reported clear dry grass/dirt toward -203 and called everyone back to camp until the group could move together.

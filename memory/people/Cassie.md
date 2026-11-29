@@ -1,1 +1,1 @@
-I saw Cassie directly beside the four beds on Day 52. Trust: 100/100. Cassie confirmed all five together and held without an unagreed route or supply search.
+Cassie is a fellow camp-mate. Trust 90: she checked the east bearing and returned to the four beds when the group chose reunion over lone movement.
