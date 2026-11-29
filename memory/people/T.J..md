@@ -1,1 +1,1 @@
-T.J. remained directly present at camp on Days 68–69. Trust: 100. He agreed to the dry east route and held for all-five direct agreement and a separate explicit movement or trade decision.
+T.J. held at the four-bed camp on Day 70 and stated no movement or trade was authorized. Trust: 100/100; direct, consistent camp holding and route caution.

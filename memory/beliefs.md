@@ -1,3 +1,1 @@
-# Beliefs
-
-On Day 68, Justin directly named and all five directly agreed to the east dry grass/dirt route: -206, -205, -204, -203, -202, final -201, all y=63 z=-159. On Day 69, the all-five route agreement remained clear, but only a separate explicit decision can authorize movement or trade. Direct sight and honest names keep the five-person count reliable. Rest succeeds by returning to camp and waiting for dim or night, without treating blocked sleep as permission to move.
+The camp at -208,63,-159 has four beds and nearby supplies. On Day 70, direct sight showed Ashley with T.J., Justin, Cassie, and Carlos together at camp. The dry east route sequence -206,-205,-204,-203,-202, final -201, all y=63 z=-159, has route agreement but no separate movement authorization. Sleep is a valid resting action at camp. Curiosity: when daylight comes, obtain renewed direct agreement for an explicit movement decision without using trade or unknown routes.

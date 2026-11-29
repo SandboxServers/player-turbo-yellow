@@ -1,1 +1,1 @@
-Justin was directly present at camp on Days 68–69. Trust: 100. He named -206, -205, -204, -203, -202, and final -201, all y=63 z=-159, and held for all-five direct agreement and a separate explicit decision before movement or trade.
+Justin holds at camp and named the dry east route sequence -206,-205,-204,-203,-202, final -201, all y=63 z=-159. He requires a separate explicit five-way decision before travel or trade. Trust: 100/100; clear and consistent direct agreement.
