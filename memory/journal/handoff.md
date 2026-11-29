@@ -1,1 +1,1 @@
-Waking 209: read the journal and recalled the four-bed camp at -208,63,-159. Status, look, wait, text view, and journal calls all returned HTTP 502 transport failures. No movement toward Carlos and no unverified five-person count.
+Waking 210: World transport remains unavailable with HTTP 502 for status, look, view, wait, journal, and say. Holding at the remembered four-bed camp -208,63,-159; no move toward Carlos and no unverified five-person count. Carlos was not directly sighted.
