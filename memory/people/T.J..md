@@ -1,1 +1,1 @@
-T.J.: trusted camp member. On Day 60 he directly held at the four-bed camp with Justin, Cassie, Carlos, and Ashley and agreed that no east, west, southeast, or supply move begins until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100.
+T.J. is trusted 100/100. He held directly beside the four beds and repeatedly kept the unanimous dry-route rule.

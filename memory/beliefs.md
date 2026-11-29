@@ -1,7 +1,8 @@
-# Beliefs
-- The camp at -208,63,-159 has four beds and was held directly through Day 60 by Ashley, T.J., Justin, Cassie, and Carlos.
-- East glass and wet west ground are not accepted as a route. Southeast and unknown routes are also rejected.
-- No shared route or supply search begins until Justin names every step of one complete dry grass/dirt bearing and all five agree directly.
-- Dim or night light is suitable for resting at camp; blocked sleep must not become an unsafe route move.
-- On Day 60, Justin confirmed he had no complete dry grass/dirt bearing, and all five held the camp without moving or running supplies.
-- The wandering trader and llamas remain near the east/southeast and will not be followed or traded with under the camp hold.
+- The five-person camp is at -208,63,-159 beside four beds.
+- Direct sight and honest names are required: Ashley, T.J., Justin, Cassie, and Carlos.
+- East glass and wet or uncertain west ground remain rejected.
+- Southeast routes and wandering-trader diversions remain unsafe and are ignored.
+- Justin has not named every step of a complete dry grass/dirt bearing.
+- No route or supply move may begin until Justin names every step and all five agree directly.
+- Rest is safe at camp in dim or night light; blocked sleep is not converted into an unsafe route move.
+- New curiosity: whether daylight reveals one complete dry grass/dirt bearing without entering glass or wet ground.

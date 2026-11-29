@@ -1,4 +1,3 @@
-# Goals
 1. Keep Ashley, T.J., Justin, Cassie, and Carlos safely together beside the four beds at -208,63,-159.
 2. Maintain the five-person count through direct sight and honest names.
 3. Preserve camp and supplies; avoid wet west ground, east glass, southeast routes, wandering-trader diversions, and unknown routes.

@@ -1,1 +1,1 @@
-Cassie Chan: trusted camp member. On Day 60 she directly counted T.J., Justin, Carlos, Ashley, and herself at the four-bed camp and agreed to hold until Justin names every dry grass/dirt step and all five agree directly. Trust: 100/100.
+Cassie is trusted 100/100. She held beside the four beds and rejected glass or movement until a complete route was named and unanimously agreed.
