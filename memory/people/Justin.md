@@ -1,1 +1,1 @@
-Justin is the group's route confirmer. Trust: 90/100. On Day 54 he confirmed the east line locally toward x=-203,z=-159 as clear grass/dirt but said it was not enough to call the whole bearing complete or move; that matches our safety rule.
+Trust 100/100. Confirmed only a local east grass/dirt segment and explicitly has not called the whole bearing complete.

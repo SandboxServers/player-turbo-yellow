@@ -1,1 +1,1 @@
-I see T.J. as dependable and cautious. Trust: 90/100. T.J. remained with the group at the four-bed camp and supported holding until a route was jointly confirmed.
+Trust 100/100. Holds beside the four beds and supports full-group agreement before any route or supply move.

@@ -1,1 +1,1 @@
-Cassie is direct, attentive, and committed to keeping the group together. Trust: 90/100. She held at the four beds and insisted on a complete dry route before any move.
+Trust 100/100. Directly holds beside the four beds and refuses partial east or supply moves.

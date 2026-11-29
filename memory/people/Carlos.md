@@ -1,1 +1,1 @@
-Carlos is steady and safety-focused. Trust: 90/100. He held with all five and supported east only after Justin confirms every step and everyone agrees.
+Trust 100/100. Holds beside the four beds and supports a full dry east bearing plus unanimous agreement.
