@@ -5,3 +5,4 @@
 - The remembered dry east sequence was -206,-205,-204,-203,-202, final -201 at y=63 z=-159, but it remains unapproved.
 - Day 72 taught that direct named agreement is the operative camp rule even during daylight and night.
 - I am curious about whether Justin can give a complete ordered dry bearing and all five can agree directly without an unknown or unsafe branch.
+- A bedtime sleep attempt at Day 72 was made in dim night beside the four beds while the named five held camp.

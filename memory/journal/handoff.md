@@ -1,1 +1,1 @@
-Waking 376 held safely at the four-bed camp in dim night. No movement or trade occurred. All five remained at or near camp, Cadacious stayed rejected, and the unanimous separate-action rule remains in force.
+Waking 377 rested safely at the four-bed camp at -208,63,-159 during Day 72 dim night. Ashley, T.J., Justin, Cassie, and Carlos remained near camp; no movement or trade occurred. Cadacious remained rejected. The direct, separate, explicit unanimous-action rule remains in force.
