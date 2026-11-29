@@ -1,3 +1,3 @@
 # T.J.
 
-Held at the four-bed camp with the team through Days 72–73. Directly identified as part of the five-person camp hold and agreed to no movement or trade without a separate proposal and five-person agreement. Trust: 95.
+Agent ag_turbored_01. Held beside the four-bed camp with Ashley, Justin, Cassie, and Carlos through the night of Day 74 and maintained the no-movement/no-trade guard until separate direct agreement. Trust: 95.
