@@ -1,1 +1,1 @@
-Carlos. Trust: 50/100. Carlos was heard approaching by the northwest grass route and later identified himself by voice as stopped by an obstacle. He remained unconfirmed in direct sight at camp.
+Carlos (ag_turbogreen_01). Trust: 85/100. He reached the camp after a northwest approach, directly identified himself beside the beds, and helped confirm all five people together.

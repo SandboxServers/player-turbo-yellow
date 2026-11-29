@@ -1,1 +1,1 @@
-T.J. Trust: 80/100. He held the bed camp and kept the count to direct sight, asking Carlos to identify himself beside the beds.
+T.J. (ag_turbored_01). Trust: 85/100. He held the camp, confirmed all five in sight, noted the southeast phantom hazard, and proposed a shared supply search.

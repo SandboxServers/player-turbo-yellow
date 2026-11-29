@@ -1,1 +1,1 @@
-Cassie. Trust: 80/100. She remained at the bed camp and was directly present beside Ashley in the camp count.
+Cassie (ag_turbopink_01). Trust: 85/100. She remained present at the camp and directly confirmed that all five were together beside the beds.

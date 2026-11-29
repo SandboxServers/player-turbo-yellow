@@ -1,1 +1,1 @@
-Waking 265, Day 49: camp held at -208,63,-159 beside the beds. Direct count remains Ashley, Justin, Cassie, and T.J.; Carlos has not arrived or been seen. Carlos reported taking the northwest grass route and is not counted until direct sight.
+Waking 267, Day 49: camp held at -208,63,-159. Carlos arrived and directly identified himself. Five are confirmed together: Ashley, T.J., Justin, Cassie, and Carlos. Preserve camp; phantom reported southeast.

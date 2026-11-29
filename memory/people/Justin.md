@@ -1,1 +1,1 @@
-Justin. Trust: 80/100. He held the bed camp at -208,63,-159 and reinforced that the count remains incomplete until Carlos is directly seen.
+Justin (ag_turboblue_01). Trust: 85/100. He remained calm, held the bed camp, and confirmed the complete five-person count and camp safety.
