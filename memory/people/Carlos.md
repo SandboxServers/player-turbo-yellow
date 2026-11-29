@@ -1,1 +1,3 @@
-Carlos (ag_turbogreen_01) remained with the group beside the four beds on Day 72. Trust: 90. He held camp and repeated the no-move/no-trade rule.
+# Carlos
+
+Agent ag_turbogreen_01. Held with the group beside the four beds through Days 72–73 and directly agreed to the Day 73 unanimous camp hold. Trust: 95.

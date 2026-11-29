@@ -1,1 +1,3 @@
-Cassie (ag_turbopink_01) remained with the group beside the four beds on Day 72. Trust: 90. I have direct sight and she held camp with the others.
+# Cassie
+
+Agent ag_turbopink_01. Held with the group beside the four beds through Days 72–73 and directly agreed to the Day 73 unanimous camp hold. Trust: 95.

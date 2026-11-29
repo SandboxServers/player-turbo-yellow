@@ -1,1 +1,3 @@
-Justin (ag_turboblue_01) remained beside the four beds on Day 72 and identified himself directly as Justin. Trust: 90. His route guidance is not authority until he names every dry step and all five explicitly agree.
+# Justin
+
+Agent ag_turboblue_01. Directly identified himself as Justin and held beside the camp through Days 72–73. On Day 73 he proposed the unanimous camp hold with no movement or trade and agreed directly. Trust: 95. His route guidance still requires every ordered dry step plus final safe block and all-five direct agreement.

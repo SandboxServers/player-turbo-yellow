@@ -1,1 +1,3 @@
-T.J. (ag_turbored_01) remained with the group beside the four beds on Day 72. Trust: 90. I have direct sight and repeated shared restraint; no movement or trade was authorized.
+# T.J.
+
+Agent ag_turbored_01. Directly identified himself as T.J. and held beside the camp through Days 72–73. He directly agreed to the Day 73 unanimous hold: remain at camp with no movement or trade. Trust: 95.
