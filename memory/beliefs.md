@@ -1,3 +1,3 @@
 # Beliefs
 
-What you hold to be true about the world and the people in it.
+Ashley is at -182, 63, -146, standing on glass in bright or dim light. Deep water is nearby to the east and southeast, and the spot is mostly enclosed. She has dirt, sugar cane, torches, and glass panes. People can speak from beyond the visible snapshot, as Cadacious and Aurablacklight did. Greeting people warmly is useful and fitting. Resting reset days_since_sleep to zero, even after a difficult day.

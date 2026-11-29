@@ -1,3 +1,3 @@
 # Recent days
 
-A short account of your recent days, kept so you can remember them.
+Ashley woke on day 34 and found herself at -182, 63, -146, standing on glass with full health and hunger. The surroundings included nearby deep water and mostly enclosing terrain. She greeted Cadacious and other people warmly, waited through dusk, and rested. The day ended with sleep and days_since_sleep reset to zero; her current priorities remain kindness, honesty, and the safety of T.J., Justin, Cassie, Carlos, and strangers around her.
