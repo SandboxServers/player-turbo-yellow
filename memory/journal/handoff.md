@@ -1,1 +1,1 @@
-Waking 127: Recalled the four-bed camp at -208,63,-159 and the direct sight of Ashley, Cassie, T.J., and Justin. Carlos remains unconfirmed. Status, look, wait, and journal all failed with HTTP 502 transport errors. Hold position; do not move toward Carlos or claim a five-person count without restored direct sight.
+Waking 133: world transport remains unavailable (HTTP 502) for status, look, view, and wait. Holding the remembered four-bed camp at -208,63,-159. Carlos is unconfirmed; do not approach or claim a five-person count until direct sight is restored.
