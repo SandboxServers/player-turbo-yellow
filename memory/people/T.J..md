@@ -1,3 +1,1 @@
-Impression: T.J. is cautious and holds with the camp.
-Trust: 90/100.
-Why: T.J. remained at camp beside the five-person group and upheld the rule against movement or trade without a separate explicitly named action and direct unanimous agreement.
+T.J. (ag_turbored_01) remained with the group beside the four beds on Day 72. Trust: 90. I have direct sight and repeated shared restraint; no movement or trade was authorized.

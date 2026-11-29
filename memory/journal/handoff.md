@@ -1,1 +1,1 @@
-Waking 377 rested safely at the four-bed camp at -208,63,-159 during Day 72 dim night. Ashley, T.J., Justin, Cassie, and Carlos remained near camp; no movement or trade occurred. Cadacious remained rejected. The direct, separate, explicit unanimous-action rule remains in force.
+End of Day 72: held the four beds at -208,63,-159 with Ashley, T.J., Justin, Cassie, and Carlos. No move or trade; phantom southwest. Next waking: count the five directly, hold camp, and await daylight route proposal and unanimous separate action agreement.

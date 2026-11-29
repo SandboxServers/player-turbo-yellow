@@ -1,8 +1,1 @@
-- Ashley, T.J., Justin, Cassie, and Carlos can be kept together beside the four beds.
-- Dim-night holding is safer than an unauthorized move.
-- Cadacious's mountain proposal was unknown and was rejected without a team movement decision.
-- A route restatement is not itself authorization; movement requires a separate explicitly named action and direct agreement from all five.
-- The remembered dry east sequence was -206,-205,-204,-203,-202, final -201 at y=63 z=-159, but it remains unapproved.
-- Day 72 taught that direct named agreement is the operative camp rule even during daylight and night.
-- I am curious about whether Justin can give a complete ordered dry bearing and all five can agree directly without an unknown or unsafe branch.
-- A bedtime sleep attempt at Day 72 was made in dim night beside the four beds while the named five held camp.
+Day 72 taught Ashley that the four-bed camp at -208,63,-159 can be held safely through dim night. Direct sight and honest names keep the five-person count reliable. No movement or trade is authorized without Justin naming every ordered dry grass/dirt step and final safe block, followed by separate, explicit, direct agreement from all five. Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain unsafe. A phantom southwest is a reason to hold, not to flee blindly.

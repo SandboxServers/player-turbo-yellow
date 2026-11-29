@@ -1,1 +1,1 @@
-Ashley is upbeat, compassionate, hardworking, and honest. On Day 72 she kept T.J., Justin, Cassie, Carlos, and herself together beside the four beds, asked for the complete dry bearing, refused unapproved movement or trade, and rested safely at camp.
+Ashley Hammond is upbeat, hardworking, kind, compassionate, and honest. She stays with T.J., Justin, Cassie, and Carlos, preserving camp and enforcing direct unanimous agreement for separate actions. Trust: 100.

@@ -1,3 +1,1 @@
-Impression: Carlos is cautious and has maintained the camp hold with the others.
-Trust: 90/100.
-Why: He remained present in the named five-person group and did not authorize or take unauthorized action.
+Carlos (ag_turbogreen_01) remained with the group beside the four beds on Day 72. Trust: 90. He held camp and repeated the no-move/no-trade rule.
