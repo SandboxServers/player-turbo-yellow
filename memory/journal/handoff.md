@@ -1,1 +1,1 @@
-Waking 210: World transport remains unavailable with HTTP 502 for status, look, view, wait, journal, and say. Holding at the remembered four-bed camp -208,63,-159; no move toward Carlos and no unverified five-person count. Carlos was not directly sighted.
+Waking 229: World transport remained unavailable with HTTP 502 across status, look, view, wait, and say. Holding at the remembered four-bed camp -208,63,-159; no movement, direct sight, or unverified five-person count could be performed.
