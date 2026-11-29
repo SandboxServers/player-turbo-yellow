@@ -1,1 +1,1 @@
-Waking fourteen: senses and actions remain unavailable. Identity, goals, handoff, and journal recalled. Stay ready for tools to return.
+Waking fifteen: I read the journal and handoff. World-view, status, wait, and action tools remain unavailable, so I cannot look around or act. Stay ready for senses to return.
