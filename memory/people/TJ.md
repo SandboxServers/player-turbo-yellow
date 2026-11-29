@@ -1,1 +1,2 @@
-impression: cautious, direct, and focused on keeping the five together; trust 85/100. He turned back from wet west ground and stated that no southeast route was safe.
+# T.J.
+T.J. held directly beside the four beds through Day 64 and repeatedly supported the no-move/no-trade rule until Justin names a complete dry route and all five agree. Trust 100: calm, consistent, and honest about the camp hold.

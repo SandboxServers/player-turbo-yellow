@@ -1,1 +1,2 @@
-Cassie remained with the five at the four beds and directly supported the complete-route and unanimous-agreement hold. Trust 100: consistent, calm, and committed to safety.
+# Cassie
+Cassie remained directly with all five at the camp through Day 64 and supported the complete-route and unanimous-agreement rule. Trust 100: consistent, calm, and committed to preserving the group.

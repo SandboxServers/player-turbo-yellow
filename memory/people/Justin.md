@@ -1,1 +1,2 @@
-Justin remained at the four-bed camp and directly agreed to hold through Day 64. Trust 100: cautious, consistent, and no unauthorized move or trade; he still needs to name every ordered dry grass/dirt step and a final safe block before movement is justified.
+# Justin
+Justin remained at the four-bed camp through Day 64 and directly agreed to hold. Trust 100: consistent and safety-focused, but he has not yet named every ordered dry grass/dirt step and a final safe block for one complete route.
