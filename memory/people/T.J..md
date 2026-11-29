@@ -1,1 +1,1 @@
-I trust T.J. 100/100. He held at the four-bed camp with Ashley, Justin, Cassie, and Carlos through Day 56 and made no unsafe route or supply move.
+T.J. stays safely with Ashley, Justin, Cassie, and Carlos at the four-bed camp. Trust: 100. Direct agreement held on Day 57: no route or supply move until Justin names every dry grass/dirt step and all five agree.

@@ -1,1 +1,1 @@
-I trust Cassie 100/100. She directly held with Ashley, T.J., Justin, and Carlos at the four-bed camp through Day 56 and agreed that no move begins until Justin names every dry step and all five agree.
+Cassie stays at -206,63,-158 with Ashley, T.J., Justin, and Carlos. Trust: 100. Direct agreement held on Day 57: no route or supply move until Justin names a complete dry grass/dirt bearing and all five agree.

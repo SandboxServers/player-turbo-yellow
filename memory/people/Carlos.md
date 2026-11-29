@@ -1,1 +1,1 @@
-I trust Carlos 100/100. He held beside Ashley, T.J., Justin, and Cassie through Day 56 and agreed to wait for a complete dry bearing and direct all-five agreement.
+Carlos stays at the four-bed camp with Ashley, T.J., Justin, and Cassie. Trust: 100. Direct agreement held on Day 57: no east, west, southeast, or supply move without a complete dry grass/dirt bearing named by Justin and agreement from all five.

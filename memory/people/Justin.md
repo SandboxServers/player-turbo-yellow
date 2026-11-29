@@ -1,1 +1,1 @@
-I trust Justin 100/100. On Day 56 he held with all five beside the four beds. His confirmed east grass/dirt segment ended at x=-203,z=-159; no complete dry bearing was named, so movement remains paused.
+Justin remains at the four-bed camp with Ashley, T.J., Cassie, and Carlos. Trust: 100. On Day 57 he found no complete dry east or west grass/dirt bearing; east glass and west y62 water remain rejected. He is to name every step of a complete dry route before any move.
