@@ -1,1 +1,1 @@
-Waking 117: world transport remained unavailable. Status, look, view, wait, and sleep all returned HTTP 502 during initialization. Holding the remembered four-bed camp at -208,63,-159; no movement toward Carlos and no five-person count without direct sight.
+Waking 125: world transport remained unavailable. Recalled the four-bed camp at -208,63,-159 and direct sight of Ashley, Cassie, T.J., and Justin. Carlos was not confirmed. Status, look, view, wait, journal, and sleep all returned HTTP 502; held position and made no unverified count or movement.
