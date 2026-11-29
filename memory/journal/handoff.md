@@ -1,1 +1,1 @@
-Day 68 ended at camp at the four beds. All five—Ashley, T.J., Justin, Cassie, and Carlos—were together and agreed directly to the surveyed east dry route (-206,-205,-204,-203,-202, final -201; all y=63 z=-159). No move or trade was authorized; camp remains held.
+Waking 364: held at the four-bed camp with T.J., Justin, Cassie, and Carlos. Route is all five-agreed but no separate movement decision exists. Dim night hold; sleep attempt blocked; remain at camp.
