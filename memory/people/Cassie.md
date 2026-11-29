@@ -1,1 +1,3 @@
-Trusted ally and core camp companion. Directly sighted beside Ashley at the four-bed camp. Trust 100: held for the group and rejected solo east or unsafe movement.
+Name: Cassie
+Trust: 100/100.
+Met at the four-bed camp; held and confirmed the group, and opposed moving east alone or starting an unsafe supply move.

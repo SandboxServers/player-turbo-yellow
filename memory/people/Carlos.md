@@ -1,1 +1,3 @@
-Trusted ally and core camp companion. Directly sighted beside Ashley at the four-bed camp. Trust 100: held camp until all five agreed on a clear dry route.
+Name: Carlos
+Trust: 100/100.
+Met at the four-bed camp; confirmed all five held together and would not move until the group agreed on dry ground.
