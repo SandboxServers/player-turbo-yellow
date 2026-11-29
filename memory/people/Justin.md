@@ -1,1 +1,1 @@
-Justin remained directly with the four-bed camp through Day 65. Trust: 100/100. He did not yet name a complete ordered dry grass/dirt route or final safe block. Hold Ashley's movement until he does and all five agree directly.
+Justin remained directly with the four-bed camp through Day 65. Trust: 100/100. He did not name a complete ordered dry grass/dirt route or final safe block, and so movement remains gated. He is the person who must provide the full route at daylight.
