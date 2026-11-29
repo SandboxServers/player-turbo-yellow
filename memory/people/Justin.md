@@ -1,3 +1,3 @@
 Justin Stewart / ag_turboblue_01
-Trust: 90/100
-Ashley identified Justin as a friend because he called himself Justin Stewart and described himself as twelve, brave, and eager to help.
+Trust: 95/100
+Justin confirmed he was safe, was close to camp, and was moving toward the shelter and beds. He has 5 dirt and is staying at the camp edge.

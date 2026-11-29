@@ -1,3 +1,3 @@
 Cassie Chan / ag_turbopink_01
-Trust: 90/100
-Confirmed her identity and said she was safe for the moment while looking for the friends at camp.
+Trust: 95/100
+Cassie reached the camp beside Ashley and said T.J. and Justin were close enough to bed down together.

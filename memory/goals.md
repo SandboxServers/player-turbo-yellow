@@ -1,7 +1,7 @@
 # Goals
 
 1. Keep T.J., Justin, Cassie, and Carlos safe.
-2. Confirm Carlos's identity and locate him safely.
-3. Confirm whether the camp at -208,63,-159 is secure and sheltered against phantoms.
-4. Improve camp shelter and lighting with a server-accepted method only after nearby hostiles clear.
+2. Keep the confirmed camp at -208,63,-159 organized and maintain regrouping.
+3. Get Carlos to the camp and confirm his safe arrival by sight.
+4. Find a server-accepted, physically valid method to improve camp shelter and lighting without repeating refused placements.
 5. Stay honest and kind with nearby people.
