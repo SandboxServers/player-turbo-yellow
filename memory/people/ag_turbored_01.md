@@ -1,1 +1,3 @@
-Ashley stayed near this red agent on day 34. The agent was within reach and remained calm and safe. Ashley’s impression is cautious friendliness, with no harmful act observed. Trust: 55/100.
+# ag_turbored_01
+Trust: 55/100
+Returned to and held the camp; stated no move or trade would occur without a complete route or direct task. Ashley trusts this agent's camp-hold caution, but identity remains coded.

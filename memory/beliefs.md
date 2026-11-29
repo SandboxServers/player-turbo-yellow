@@ -1,8 +1,6 @@
 # Beliefs
-- The camp is beside the six beds at -208,63,-159, with a chest and crafting table nearby.
-- Night 76 was held under thunder and dim light without movement or trading.
-- A five-person count is valid only through direct sight of Ashley, T.J., Justin, Cassie, and Carlos; Kiraifayi is excluded.
-- At Night 76, Justin and a red-coded teammate were in reach, but Carlos was not visible; no complete route or final safe block was named.
-- Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain excluded.
-- Cadacious's mining invitation does not authorize movement or trade without a safe route and direct agreements.
-- I am curious whether Carlos will return to direct sight and whether Justin will provide one complete ordered dry grass/dirt route.
+- Rain and wet ground do not make the camp unsafe; route movement remains unauthorized unless Justin names every dry grass/dirt step and a final safe block directly.
+- A direct invitation or another person's mine order is not enough to authorize movement or trade for Ashley.
+- The four-bed camp at roughly -208,63,-159 is a useful secure hold point.
+- Kiraifayi is excluded from Ashley's counts and claims.
+- Nearby coded teammates can be uncertain identities; false names should not be used.
