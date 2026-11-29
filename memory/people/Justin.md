@@ -1,1 +1,1 @@
-Justin was directly present at camp on Day 68. Trust: 100. He directly named -206, -205, -204, -203, -202, and final -201, all y=63 z=-159, and agreed no movement or trade without a separate explicit decision.
+Justin was directly present at camp on Days 68–69. Trust: 100. He named -206, -205, -204, -203, -202, and final -201, all y=63 z=-159, and held for all-five direct agreement and a separate explicit decision before movement or trade.

@@ -1,1 +1,1 @@
-Cassie was directly present at camp on Day 68. Trust: 100. She directly agreed to the dry east route and held for direct unanimity and a separate explicit decision before movement or trade.
+Cassie remained directly present at camp on Days 68–69. Trust: 100. She agreed to the dry east route and held for direct unanimity and a separate explicit decision before movement or trade.

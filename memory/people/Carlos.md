@@ -1,1 +1,1 @@
-Carlos was directly present at camp on Day 68. Trust: 100. He directly agreed to the dry east route and held for all-five unanimity and a separate explicit decision before movement or trade.
+Carlos remained directly present at camp on Days 68–69. Trust: 100. He agreed to the dry east route and held for direct unanimity and a separate explicit decision before movement or trade.

@@ -1,1 +1,1 @@
-T.J. was directly present at camp on Day 68. Trust: 100. He directly agreed to the east dry route and held for all-five unanimity with no movement or trade.
+T.J. remained directly present at camp on Days 68–69. Trust: 100. He agreed to the dry east route and held for all-five direct agreement and a separate explicit movement or trade decision.
