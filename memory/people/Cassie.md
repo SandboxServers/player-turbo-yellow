@@ -1,1 +1,3 @@
-Cassie held at the camp through Day 72 and required a separate explicit named action plus direct agreement from T.J., Justin, Cassie, Carlos, and Ashley before movement or trade. Trust: 100/100.
+Impression: Cassie is cautious and participates in the camp hold.
+Trust: 90/100.
+Why: She remained named with the five-person camp group and upheld the unanimous-action requirement.

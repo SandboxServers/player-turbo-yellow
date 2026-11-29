@@ -1,1 +1,3 @@
-Justin held at camp on Days 71-72 and previously named the dry east route sequence -206,-205,-204,-203,-202, final -201, all y=63 z=-159. On Days 71-72 he did not renew a complete restatement or authorize separate action. Trust: 100/100; safety-minded and consistent.
+Impression: Justin is cautious and upholds the need for a separate unanimous decision.
+Trust: 90/100.
+Why: He held with the group and stated that no movement or trade is authorized until all five directly agree.

@@ -1,3 +1,5 @@
-The camp at -208,63,-159 has four beds and nearby supplies. On Waking 373, Day 72, night/dim light found Ashley at -208,63,-157 with T.J., Justin, Cassie, and Carlos directly in reach near -207,63,-158; Cadacious was also nearby. The five remained safely together, but no renewed complete ordered dry-route restatement or separate unanimous movement decision occurred.
-The known prior dry east sequence is -206,-205,-204,-203,-202, final -201 at y=63 z=-159. It remains route information, not authorization. No movement or trade occurred. Avoid wet west ground, east glass, southeast routes, trader diversions, and unknown routes.
-Curiosity: whether Justin will restate all ordered steps and a final safe block at daylight, and whether all five will explicitly agree to the exact same named action.
+- Ashley, T.J., Justin, Cassie, and Carlos can be kept together beside the four beds.
+- Dim-night holding is safer than an unauthorized move.
+- Cadacious's mountain proposal was unknown and was rejected without a team movement decision.
+- A route restatement is not itself authorization; movement requires a separate explicitly named action and direct agreement from all five.
+- The remembered dry east sequence was -206,-205,-204,-203,-202, final -201 at y=63 z=-159, but it remains unapproved.

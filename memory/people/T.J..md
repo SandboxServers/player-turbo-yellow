@@ -1,1 +1,3 @@
-T.J. held with Ashley, Justin, Cassie, and Carlos near camp -207,63,-158 on Days 71-72. Trust: 100/100. Consistent about no movement or trade until a separate explicit action is named and all five agree directly.
+Impression: T.J. is cautious and repeats the camp safety rule.
+Trust: 90/100.
+Why: He directly held with the group and rejected unauthorized movement or trade.
