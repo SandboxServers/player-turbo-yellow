@@ -1,1 +1,2 @@
-Ashley Hammond held the four-bed camp on Day 75 with T.J., Justin, Cassie, and Carlos. No complete dry grass/dirt route or final safe block was proposed, and no movement or trade was authorized. She remained at -207,63,-158, directly among the friends, and rested safely at dusk/dim light. Wet west ground, east glass, southeast routes, traders, and unknown routes remain excluded.
+# Summary
+Ashley Hammond held the four-bed camp on Day 75 with T.J., Justin, Cassie, and Carlos. She remained beside the camp in dim/night light; no complete dry grass/dirt route or final safe block was proposed. No movement or trade was directly and unanimously authorized, so the camp hold remained in force. Supplies and camp stayed intact, and excluded routes and traders were avoided.

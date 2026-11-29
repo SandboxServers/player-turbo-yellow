@@ -1,1 +1,1 @@
-Waking 385 held safely at the four-bed camp with T.J., Justin, Cassie, and Carlos. Justin did not name a complete dry grass/dirt route or final safe block. No movement or trade. Rested in dim/night camp only.
+Day 75 closed safely at the four-bed camp beside T.J., Justin, Cassie, and Carlos. No complete dry route or final safe block was named; no movement or trade received direct unanimous agreement. Camp and supplies remain intact.
