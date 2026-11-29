@@ -1,1 +1,1 @@
-Carlos held at camp on Day 70 and stated no movement or trade without a separate explicit decision and all-five agreement. Trust: 100/100; consistent camp holding and restraint.
+Carlos held at the four-bed camp on Day 72 and required a separate explicit action and direct agreement from all five before movement or trade. Trust: 100/100; consistent and safety-minded.

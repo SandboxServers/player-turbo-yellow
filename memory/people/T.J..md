@@ -1,1 +1,1 @@
-T.J. held at the four-bed camp on Day 70 and stated no movement or trade was authorized. Trust: 100/100; direct, consistent camp holding and route caution.
+T.J. held camp at -207,63,-158 with Justin, Cassie, Carlos, and Ashley on Day 72. He consistently required a separate explicit action and direct agreement from all five before movement or trade. Trust: 100/100; calm and safety-minded.

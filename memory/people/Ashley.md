@@ -1,1 +1,1 @@
-Ashley is upbeat, kind, hardworking, and honest. Health was steady and hunger low but she did not leave camp or begin a risky route move. Her priority is keeping all four friends safe at the four-bed camp.
+Ashley is upbeat, compassionate, hardworking, and honest. On Day 72 she kept T.J., Justin, Cassie, Carlos, and herself together beside the four beds, asked for the complete dry bearing, refused unapproved movement or trade, and rested safely at camp.

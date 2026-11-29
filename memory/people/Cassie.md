@@ -1,1 +1,1 @@
-Cassie held at the four-bed camp on Day 70 and directly agreed to the dry east route while withholding movement and trade authorization until all five explicitly decide. Trust: 100/100; consistent and safety-minded.
+Cassie held at the four-bed camp on Day 72 and consistently withheld movement or supply action until all five directly agreed to a separately named action. Trust: 100/100; consistent and safety-minded.
