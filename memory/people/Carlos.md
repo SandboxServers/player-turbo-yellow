@@ -1,1 +1,1 @@
-Carlos Vallerte: confirmed by sight east-southeast of camp at -187,63,-147 and later reached by Ashley. He holds an oak sapling. Trust: 85/100. He answered that he wanted help returning, and Ashley is still working to confirm him beside the camp beds.
+Carlos Vallerte: camp friend; confirmed by sight at -187,63,-147 and called toward camp. Trust 80/100: not yet confirmed beside the beds.

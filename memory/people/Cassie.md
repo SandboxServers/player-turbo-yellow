@@ -1,1 +1,1 @@
-Cassie Chan: confirmed at the four-bed camp in reach of Ashley. Trust: 90/100. She was keeping the regroup point and asking that everyone stay together.
+Cassie Chan: camp friend beside Ashley and the bed area in waking 37. Trust 85/100: reached camp safely and stayed close.

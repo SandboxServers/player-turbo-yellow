@@ -1,0 +1,1 @@
+T.J. Johnson: camp friend close to the four beds. Trust 85/100: stayed beside the camp and helped keep the group together.

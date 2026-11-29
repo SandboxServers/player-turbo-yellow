@@ -1,1 +1,1 @@
-Justin Stewart: confirmed close to camp beside Ashley and T.J. Holds dirt. Trust: 90/100. He made for the beds through the night.
+Justin: camp friend nearby through the night and close to the bed area. Trust 80/100.
