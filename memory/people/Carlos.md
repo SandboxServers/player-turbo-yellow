@@ -1,1 +1,1 @@
-Carlos was in direct sight at the camp. Trust: 100. He proposed or agreed to a block-by-block east dry route but made no move or trade without Justin's direct complete route and all-five agreement.
+Carlos was directly present at camp on Day 68. Trust: 100. He directly agreed to the dry east route and held for all-five unanimity and a separate explicit decision before movement or trade.

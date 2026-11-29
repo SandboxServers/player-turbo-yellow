@@ -1,1 +1,1 @@
-T.J. was holding the camp beside Ashley. Trust: 100. Direct speech repeatedly supported no movement or trade until Justin names the complete dry route and all five agree.
+T.J. was directly present at camp on Day 68. Trust: 100. He directly agreed to the east dry route and held for all-five unanimity with no movement or trade.

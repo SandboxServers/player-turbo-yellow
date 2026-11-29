@@ -1,1 +1,1 @@
-Cassie was in direct sight at the camp. Trust: 100. She did not accept T.J.'s or Carlos's east proposal as Justin's route until Justin names it directly.
+Cassie was directly present at camp on Day 68. Trust: 100. She directly agreed to the dry east route and held for direct unanimity and a separate explicit decision before movement or trade.

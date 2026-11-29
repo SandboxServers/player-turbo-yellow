@@ -1,1 +1,1 @@
-Justin was in direct sight at the camp. Trust: 100. He had not yet directly named every ordered dry grass/dirt step and final safe block, so the movement gate remained unresolved.
+Justin was directly present at camp on Day 68. Trust: 100. He directly named -206, -205, -204, -203, -202, and final -201, all y=63 z=-159, and agreed no movement or trade without a separate explicit decision.

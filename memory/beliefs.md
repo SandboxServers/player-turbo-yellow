@@ -1,1 +1,3 @@
-At dawn Day 67, the route gate was unresolved. On Day 68, Justin directly named and the group surveyed an east route over dry grass/dirt: -206, -205, -204, -203, -202, then final -201, all y=63 z=-159. Ashley, T.J., Justin, Cassie, and Carlos agreed directly. Agreement does not by itself create a movement decision; a separate explicit action is still required before departure.
+# Beliefs
+
+On Day 68, Justin directly named and all five directly agreed to the east dry grass/dirt route: -206, -205, -204, -203, -202, final -201, all y=63 z=-159. The group did not move or trade. Unanimous route agreement does not replace a separate explicit decision to travel. Direct sight and named identity keep the five-person count reliable.
