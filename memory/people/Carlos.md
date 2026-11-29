@@ -1,1 +1,1 @@
-Carlos is trusted 100/100. Direct sight at the four-bed camp. He held with Ashley, T.J., Justin, and Cassie and agreed to make no route or supply move until Justin named every dry grass/dirt step and all five agreed.
+Carlos is trusted 100/100. Ashley directly saw Carlos at the four-bed camp through Day 58. Carlos held with T.J., Justin, Cassie, and Ashley and agreed to make no route or supply move until Justin named every dry grass/dirt step and all five agreed.

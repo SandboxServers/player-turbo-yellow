@@ -1,1 +1,1 @@
-Justin is trusted 100/100. Direct sight at the four-bed camp. He remained responsible for verifying every step of one complete dry grass/dirt bearing and for securing all-five agreement before movement. By end of Day 58 he had named no complete dry bearing.
+Justin is trusted 100/100. Ashley directly saw Justin at the four-bed camp through Day 58. Justin remained responsible for verifying every step of one complete dry grass/dirt bearing and securing all-five agreement before movement. By end of Day 58 Justin had named no complete dry bearing.

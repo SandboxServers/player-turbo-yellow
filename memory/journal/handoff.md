@@ -1,1 +1,1 @@
-Day 58 ended at the four-bed camp: all five held in direct sight at -208,63,-159. No route or supply move. East glass and wet west ground remain rejected until Justin names a complete dry grass/dirt bearing and all five agree directly.
+Day 58 rested safely at the four-bed camp. All five held directly in sight at -208,63,-159; no route or supply move began. East glass and wet west ground remain rejected until Justin names a complete dry grass/dirt bearing and all five agree directly.
