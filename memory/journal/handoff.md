@@ -1,1 +1,1 @@
-Day 67 held at camp. Justin owed a complete direct ordered dry bearing and final safe block. T.J. proposed an east dry route, Carlos agreed, and Cassie said it was not Justin's route. No unanimous agreement and no movement or trade.
+Day 68 ended at camp at the four beds. All five—Ashley, T.J., Justin, Cassie, and Carlos—were together and agreed directly to the surveyed east dry route (-206,-205,-204,-203,-202, final -201; all y=63 z=-159). No move or trade was authorized; camp remains held.
