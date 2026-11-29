@@ -1,1 +1,1 @@
-impression: calm camp companion; trust 85/100. Carlos remained held at the beds and agreed that no unsafe west or southeast move was worth taking.
+Carlos is a camp friend held with Ashley and the others beside the four beds. Trust: 100. Direct sight confirmed him among the five.

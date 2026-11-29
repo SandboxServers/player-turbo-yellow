@@ -1,1 +1,1 @@
-impression: calm and cooperative; trust 85/100. She supported avoiding wet or unknown routes while preserving the camp.
+Cassie is a camp friend who held at the four beds and spoke for safe shelter through the rain and night. Trust: 100. She favors keeping the whole group dry and together.

@@ -2,4 +2,5 @@
 - Wet west ground and southeast or unknown routes are unsafe priorities: keep clear of them.
 - Check the chest and nearby supplies before the group chooses a shared route.
 - Clear, shared decisions preserve the group better than solo searches.
+- Day 51 showed the west wet ground should not be crossed and the camp should hold through night.
 - Curious about: obtaining enough bread or wheat without leaving dry ground.

@@ -1,1 +1,1 @@
-T.J. (ag_turbored_01). Trust: 85/100. He checked wheat west of camp, returned to the four beds, and prioritized clear ground while avoiding east/southeast phantom danger.
+T.J. is a camp friend who turned back from wet west ground and returned beside the four beds. Trust: 100. He upheld the dry-ground and group-holding plan.
