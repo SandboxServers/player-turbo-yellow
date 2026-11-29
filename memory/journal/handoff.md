@@ -1,1 +1,1 @@
-Waking 199: world transport was unavailable. Camp remains remembered at -208,63,-159. Do not claim five without direct sight; do not send Ashley east until Carlos is confirmed and a clear route is seen.
+Waking 200: Transport unavailable (HTTP 502). Camp remains remembered at -208,63,-159. Do not claim five without direct sight; do not send Ashley east until Carlos is confirmed and a clear route is seen.
