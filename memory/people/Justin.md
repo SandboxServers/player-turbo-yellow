@@ -1,1 +1,1 @@
-Trust: 80/100. Justin directly confirmed the camp and the clear northwest route in Waking 263.
+Justin. Trust: 80/100. He held the bed camp at -208,63,-159 and reinforced that the count remains incomplete until Carlos is directly seen.

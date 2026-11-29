@@ -1,0 +1,1 @@
+T.J. Trust: 80/100. He held the bed camp and kept the count to direct sight, asking Carlos to identify himself beside the beds.

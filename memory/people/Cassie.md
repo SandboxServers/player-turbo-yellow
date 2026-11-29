@@ -1,1 +1,1 @@
-Trust: 80/100. Cassie remained directly beside the camp in Waking 263.
+Cassie. Trust: 80/100. She remained at the bed camp and was directly present beside Ashley in the camp count.

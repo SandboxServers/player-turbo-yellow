@@ -1,1 +1,1 @@
-Trust: 50/100. Carlos was heard taking the northwest grass route but was not seen directly at camp, so his presence is still unconfirmed.
+Carlos. Trust: 50/100. Carlos was heard approaching by the northwest grass route and later identified himself by voice as stopped by an obstacle. He remained unconfirmed in direct sight at camp.
