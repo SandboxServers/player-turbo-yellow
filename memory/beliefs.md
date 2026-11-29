@@ -1,4 +1,7 @@
-- Direct sight confirms all five at the four-bed camp: Ashley, T.J., Justin, Cassie, and Carlos.
-- The east bearing toward -203,62,-159 was described as clear grass/dirt through its checked distance; it does not authorize movement until all five agree and Justin confirms the whole bearing is clear dry ground.
-- Wet west ground and southeast or unknown routes remain unsafe choices.
-- Goodnight, Ashley. Curiosity: what the east bearing looks like in daylight, and whether it truly stays dry.
+# Beliefs
+- The camp at -208,63,-159 has four beds and is confirmed held together by Ashley, T.J., Justin, Cassie, and Carlos.
+- Direct sight is the basis for the five-person count.
+- East grass/dirt toward -203,62,-159 is proposed, but the whole group and Justin must confirm it remains clear dry ground before moving.
+- Wet west ground and southeast or unknown routes are not to be used.
+- No shared supply search should begin until all five agree.
+- New waking: dim night, clear weather, and at least one phantom near; the camp itself remained together.

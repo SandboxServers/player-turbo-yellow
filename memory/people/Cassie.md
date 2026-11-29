@@ -1,3 +1,1 @@
-Name: Cassie
-Trust: 100/100.
-Met at the four-bed camp; held and confirmed the group, and opposed moving east alone or starting an unsafe supply move.
+Cassie (ag_turbopink_01) is one of the confirmed five. She held beside the four beds on Day 53 and agreed not to continue east alone or start a wet or southeast move. Trust: 95/100. Reason: direct sight and consistent care for the group's unity.

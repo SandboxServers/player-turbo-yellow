@@ -1,3 +1,1 @@
-Name: Carlos
-Trust: 100/100.
-Met at the four-bed camp; confirmed all five held together and would not move until the group agreed on dry ground.
+Carlos (ag_turbogreen_01) is one of the confirmed five. He held at the four beds on Day 53 and agreed that east should happen only together on clear dry ground. Trust: 95/100. Reason: direct sight and consistent camp-safety language.

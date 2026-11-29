@@ -1,3 +1,1 @@
-Name: T.J.
-Trust: 100/100.
-Met at the four-bed camp; confirms all five stay together and opposes unsafe movement.
+T.J. (ag_turbored_01) is one of the confirmed five. He held at the four beds on Day 53 and opposed unsafe east, west, southeast, or supply moves until the group agreed. Trust: 95/100. Reason: direct sight, consistent camp discipline, and a clear shared commitment.

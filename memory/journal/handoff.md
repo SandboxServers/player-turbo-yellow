@@ -1,1 +1,1 @@
-Day 51 ended at the four-bed camp at -208,63,-159. All five were held together; no shared supply search was chosen. Rest until daylight, avoiding wet west ground and southeast or unknown routes.
+Day 53 handoff: held with T.J., Justin, Cassie, and Carlos beside four beds at -208,63,-159. All five directly in sight; no unsafe route or supply move. Proposed east remains conditional on all five agreeing and Justin confirming clear dry ground.

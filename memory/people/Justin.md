@@ -1,3 +1,1 @@
-Name: Justin
-Trust: 100/100.
-Met at the four-bed camp; he is tasked with confirming that a whole bearing is clear dry ground before shared movement.
+Justin (ag_turboblue_01) is one of the confirmed five. He held at the four beds on Day 53 and confirmed a clear east grass/dirt bearing toward -203,62,-159, while asking that all five agree before moving. Trust: 95/100. Reason: direct presence and cautious route confirmation.
