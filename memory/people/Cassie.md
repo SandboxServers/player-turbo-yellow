@@ -1,1 +1,3 @@
-Cassie is trusted 100/100. She held beside the four beds, directly counted all five, rejected glass and movement, and required Justin to name every dry grass/dirt step plus unanimous agreement.
+# Cassie
+
+Ashley trusts Cassie at 100. Cassie holds directly at the four-bed camp and supports waiting for Justin's complete dry route plus unanimous direct agreement.

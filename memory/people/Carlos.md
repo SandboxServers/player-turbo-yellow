@@ -1,1 +1,3 @@
-Carlos is trusted 100/100. He held beside the four beds, directly counted all five, and maintained the dry-route and unanimous-agreement rule.
+# Carlos
+
+Ashley trusts Carlos at 100. Carlos holds directly at the four-bed camp and supports waiting for Justin's complete dry route plus unanimous direct agreement.

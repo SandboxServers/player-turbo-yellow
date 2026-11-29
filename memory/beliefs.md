@@ -1,9 +1,7 @@
-- The five-person camp is at -208,63,-159 beside four beds.
-- Direct sight and honest names are required: Ashley, T.J., Justin, Cassie, and Carlos.
-- East glass and wet or uncertain west ground remain rejected.
-- Southeast routes and wandering-trader diversions remain unsafe and are ignored.
-- Justin has not named every step of a complete dry grass/dirt bearing.
-- No route or supply move may begin until Justin names every step and all five agree directly.
-- Rest is safe at camp in dim or night light; blocked sleep is not converted into an unsafe route move.
-- Day 60 ended safely at the four-bed camp: all five remained together and no route or supply move began.
-- New curiosity: whether daylight reveals one complete dry grass/dirt bearing without entering glass or wet ground.
+# Beliefs
+
+- The four-bed camp is at -208,63,-159. It is currently safer for the group to hold there than to move on unknown routes.
+- East approaches include glass, so Ashley rejects east movement.
+- West ground has been wet and is rejected for travel.
+- Justin has not yet named a complete dry grass/dirt bearing. No route or supply move begins without every step and direct unanimous agreement from Ashley, T.J., Justin, Cassie, and Carlos.
+- Southeast routes and wandering-trader diversions are rejected.

@@ -1,1 +1,3 @@
-T.J. is trusted 100/100. He held beside the four beds with all five together and maintained the rule that no route or supply move begins until Justin names every dry grass/dirt step and all five agree directly.
+# T.J.
+
+Ashley trusts T.J. at 100. T.J. remains directly with the group at the four-bed camp and follows the hold rule: no route or supply move until Justin names every dry grass/dirt step and all five agree directly.
