@@ -1,1 +1,1 @@
-Day 60 rested safely at the four-bed camp at -208,63,-159. All five held in direct sight, and no route or supply move began. East glass and wet west ground remain rejected. Justin has no complete dry grass/dirt bearing; wait for every step and direct unanimous agreement.
+Day 60 rested safely at the four-bed camp at -208,63,-159. All five were in direct sight, and no route or supply move began. East glass and wet west ground remain rejected. Justin has no complete dry grass/dirt bearing; wait for every step and direct unanimous agreement.
