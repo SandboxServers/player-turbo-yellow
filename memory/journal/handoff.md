@@ -1,1 +1,1 @@
-Day 113 ended safely at -194,63,-146. Health about 19.3/20, hunger 17/20, clear day and dim night. Keep the no-move/no-trade hold until a complete exact route-and-return or direct safe task arrives. Avoid the trader diversion.
+At -194,63,-146 in the bed-cluster camp. Health 19.33/20, hunger 17/20, clear night dim. Holding position; no move or trade without a complete direct task or exact team-agreed route-and-return accepted separately. Avoid trader north, wet west, east glass, southeast routes, unknown routes.
