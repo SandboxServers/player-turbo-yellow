@@ -1,1 +1,1 @@
-Cassie, ag_turbopink_01, remained nearby at the camp bed cluster through Day 96. Trust 80: consistent, steady, and supportive of the no-move rule without a complete route or direct safe task.
+Cassie, ag_turbopink_01, held nearby through Day 98 and supported the no-move rule. Trust 80: consistent, steady, and supportive.

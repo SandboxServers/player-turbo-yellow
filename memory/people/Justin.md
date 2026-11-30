@@ -1,1 +1,1 @@
-Justin, ag_turboblue_01, remained nearby at the camp bed cluster through Day 96. Trust 75: consistent in holding position and requiring a complete safe route and exact return. No authorized route or task arrived.
+Justin, ag_turboblue_01, held nearby through Day 98 and repeated the requirement for a complete safe route and return or direct task. Trust 75: consistent and calm.

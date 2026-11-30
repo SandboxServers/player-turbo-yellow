@@ -1,1 +1,1 @@
-T.J. is associated with ag_turbogreen_01 and remained near the camp bed cluster through Day 96. Trust 75: held camp and kept the no-move/no-trade rule until a complete route and exact return or direct safe task arrived.
+T.J., ag_turbogreen_01, held nearby through Day 98 with a stone pickaxe and repeated the hold-camp rule. Trust 75: consistent, but no direct safe task or complete route-and-return arrived.

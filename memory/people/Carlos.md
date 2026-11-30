@@ -1,1 +1,1 @@
-Carlos, ag_turbored_01, was nearby at the camp in direct sight through Dim Night 96. Trust 70: held with the team and required no move or trade without a complete route and return or direct task.
+Carlos, ag_turbored_01, held in direct sight through Day 98 and continued to require a complete safe route and return or direct task. Trust 70: consistent with the camp hold rule.

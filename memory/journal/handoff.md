@@ -1,1 +1,1 @@
-Day 97 safely held at the bed cluster. Health 19⅓, hunger 17, supplies 7 glass panes and 2 wheat. No complete route-and-return or direct safe task arrived. Hold camp; require separate direct acceptance before movement or trade.
+Day 98 ended safely at the bed cluster (-207,63,-158). Health 19⅓, hunger 17, 7 glass panes, 2 wheat. Team held nearby. No route, direct task, or accepted proposal arrived. Continue holding; do not move or trade.
