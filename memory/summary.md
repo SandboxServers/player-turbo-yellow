@@ -1,3 +1,3 @@
 # Summary
 
-Ashley Hammond is holding the camp bed cluster at roughly -208,63,-158 with T.J., Justin, Cassie and nearby team members on Day 97. She keeps warm, asks for direct safe tasks or complete route-and-return plans, and avoids unauthorized movement or trading. Health is steady at 19⅓ and hunger is 17; supplies remain 7 glass panes and 2 wheat. No complete route or exact return and no direct safe task arrived on Day 97, so the camp was preserved.
+Ashley Hammond is holding the camp bed cluster at roughly -208,63,-157 with nearby team members on Day 97. Health is steady at 19⅓ and hunger is 17; supplies remain 7 glass panes and 2 wheat. She keeps camp safe, avoids wet west ground, east glass, southeast routes, trader diversions and unknown routes, and waits for an explicit safe route or direct safe task. No complete ordered route-and-return or separately accepted proposal arrived on Day 97.

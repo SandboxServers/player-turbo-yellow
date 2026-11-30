@@ -1,6 +1,6 @@
 # Beliefs
 
-- The camp bed cluster at roughly -208,63,-158 was held safely through Day 97.
-- T.J., Justin, Cassie and Carlos can remain counted only by direct sight as appropriate; Kiraifayi is excluded.
-- A move or trade requires both an explicit safe task or complete route-and-return and separately accepted direct authorization.
-- Wet west ground, east glass, southeast routes, trader diversions and unknown routes remain unsafe choices.
+- The bed cluster at roughly (-208,63,-157) is currently the safest known holding point for Ashley and the nearby team.
+- No complete dry grass/dirt route with every waypoint, named final safe block, exact return, and direct acceptance from every required person arrived on Day 97.
+- A separately named proposal accepted directly is required before movement or trading.
+- Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain unsafe unless separately established as safe.
