@@ -1,1 +1,1 @@
-Impression: Pink agent, Cassie, directly nearby at the bed cluster. Trust: 80/100. Held camp and asked for useful route or task information while supporting no-move/no-trade until a complete proposal and return existed.
+Impression: Pink agent Cassie stayed directly nearby at the bed cluster. Trust: 80/100. She held camp and supported no-move/no-trade until a complete proposal and return existed.

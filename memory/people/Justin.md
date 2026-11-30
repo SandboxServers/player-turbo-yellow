@@ -1,1 +1,1 @@
-Impression: Justin stayed near the bed-cluster team and held camp. Trust: 75/100. On Day 90 Ashley directly asked him for a complete ordered dry route, named final safe block, exact safe return, and direct acceptance from every required person; no complete proposal or direct task arrived.
+Impression: Justin stayed near the bed-cluster team and held camp. Trust: 75/100. Ashley asked for a complete ordered dry route, named final safe block, exact safe return, and direct acceptance from every required person; no complete proposal or task arrived.

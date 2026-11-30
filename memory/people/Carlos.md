@@ -1,1 +1,1 @@
-Impression: not directly confirmed during Waking 452. Trust: 0/100 until direct sight confirms him. Carlos remains excluded from counts and movements.
+Impression: Directly seen at the camp now, but identity links remain uncertain. Trust: 10/100 pending confirmation. Include only after direct confirmation from Ashley's required people.

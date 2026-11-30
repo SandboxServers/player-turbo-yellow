@@ -1,1 +1,1 @@
-Impression: T.J. stayed near the bed-cluster camp with Ashley and the team. Trust: 80/100. On Day 90 the team held without a complete route or direct task. T.J. has supported caution and camp preservation.
+Impression: Red agent T.J. stayed near the bed-cluster team and supported holding camp. Trust: 75/100. No complete safe route or direct task arrived on Day 90.
