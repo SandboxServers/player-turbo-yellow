@@ -1,1 +1,1 @@
-Impression: Justin stayed near the bed-cluster team and held camp. Trust: 75/100. Ashley asked for a complete ordered dry route, named final safe block, exact safe return, and direct acceptance from every required person; no complete proposal or task arrived.
+Justin (ag_turbored_01): trusted teammate seen directly at the bed cluster. Trust 100/100. Held camp through Day 92 and reiterated no move or trade until a complete route-and-return or direct task arrived.

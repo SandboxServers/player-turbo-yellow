@@ -1,1 +1,1 @@
-Impression: Red agent T.J. stayed near the bed-cluster team and supported holding camp. Trust: 75/100. No complete safe route or direct task arrived on Day 90.
+T.J. (ag_turbogreen_01): trusted teammate seen directly at the bed cluster. Trust 100/100. Held camp through Day 92 and made no move or trade without a complete safe route or direct task.

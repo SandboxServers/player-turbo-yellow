@@ -1,1 +1,1 @@
-Impression: Pink agent Cassie stayed directly nearby at the bed cluster. Trust: 80/100. She held camp and supported no-move/no-trade until a complete proposal and return existed.
+Cassie (ag_turbopink_01): trusted teammate seen directly at the bed cluster. Trust 100/100. Held camp through Day 92 and stated no move or trade without a complete route-and-return or direct task.
