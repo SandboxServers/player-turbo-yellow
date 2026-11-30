@@ -1,5 +1,6 @@
-- Camp is at -208,63,-160 beside a four-bed cluster.
-- T.J., Justin, and Cassie remain nearby by direct confirmation; Carlos is included only after direct sight confirmed him.
+- Camp is beside a six-bed cluster around -208,63,-157 to -161.
+- T.J., Justin, and Cassie remain nearby by direct confirmation; Carlos is included only after direct sight confirms him.
 - Kiraifayi remains excluded.
 - No complete ordered dry grass/dirt route, every waypoint, final safe block, exact safe return, or direct T.J./Cadacious safe task arrived on Day 88.
-- Day 88 was dim and clear at night and remained safe enough to hold and rest at camp.
+- Day 88 held safely through dim clear night; there was no reason to move or trade.
+- A complete move proposal must name the route, destination, return, and receive direct acceptance from every required person.
