@@ -1,3 +1,3 @@
 # Summary
 
-Ashley Hammond held the bed cluster through Day 95 and dim Night 95. Justin, Cassie, T.J., and Carlos were nearby at various points, while Ashley kept the camp beds together. She preserved 7 glass panes and 2 wheat and made no move or trade. No complete ordered dry route, named final safe block, safe return, direct task, or separately accepted proposal arrived. The camp hold remains active: no movement or trading unless the full safe conditions arrive.
+Ashley Hammond held the bed cluster through Day 95 and dim Night 95. Nearby agents stayed around the beds, while a wandering trader and llamas remained west/northwest. Ashley kept health steady and hunger at 17, preserved 7 glass panes and 2 wheat, and made no move or trade. No complete ordered dry route, final safe block, exact safe return, direct task, or separately accepted proposal arrived. The camp hold remains active.

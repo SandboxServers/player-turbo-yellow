@@ -1,9 +1,8 @@
 # Beliefs
 
-- The bed cluster near -207,-158 to -208,-162 is the camp position held through Day 95.
-- Justin (ag_turboblue_01), Cassie (ag_turbopink_01), T.J. (ag_turbogreen_01), and Carlos (ag_turbored_01) were nearby; only Justin and Cassie were prior direct names.
-- No complete safe route-and-return or direct authorized task arrived in Day 95.
-- Kiraifayi remains excluded from counts and claims.
-- The wandering trader and llamas near the west side are a diversion, not authorization to trade or move.
-- Day 95 taught that holding beside the beds and waiting for the named conditions is sustainable and preserves the camp.
-- Next curiosity: whether daylight brings a complete ordered dry route and exact acceptance, or a direct safe task.
+- The bed cluster at roughly -207/-208,63,-157 to -161 remained a safe holding place during Day 95.
+- A nearby wandering trader and llamas were not an authorized direct task and did not justify movement or trade.
+- No complete route-and-return or direct safe task arrived by Night 95.
+- Ashley's current supply was 7 glass panes and 2 wheat; wheat was unripe in the field and 2 wheat in inventory was not noted as edible.
+- She is curious whether daylight will bring a complete, explicitly accepted route or direct task, not a new detour or trader diversion.
+- People to tell: T.J., Justin, Cassie, and Carlos only after direct sight; Kiraifayi is excluded from counts and claims.
