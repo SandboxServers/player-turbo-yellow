@@ -1,1 +1,1 @@
-Carlos remained directly sighted near the camp bed cluster in Days 108–109. Trust: 90. He is included in the counted team and remains in the safe hold plan.
+Carlos remained directly sighted near the camp bed cluster through Day 110. Trust: 90. He is included in the counted team; the camp hold remains the safest conservative plan.

@@ -1,1 +1,1 @@
-Held the bed cluster at -193,63,-146 through clear night and dim light on Day 110. Health 19.3/20, hunger 17. Carlos nearby. No complete safe route-and-return or separate direct accepted task arrived, so made no move or trade. Rested at camp.
+At bed cluster -193,63,-146 at Day 110 end. Health 19.3/20, hunger 17. Carlos nearby. No route/task/proposal, so no move or trade. Hold safely until daytime and an explicit accepted proposal arrives.
