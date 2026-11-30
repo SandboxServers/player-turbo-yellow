@@ -1,6 +1,1 @@
-- Camp remains beside the six-bed cluster around -208,63,-157 to -161.
-- T.J., Justin, and Cassie are confirmed nearby; Carlos remains unconfirmed until directly seen.
-- Kiraifayi is excluded from all counts and claims.
-- No complete ordered dry grass/dirt route, exact final safe block, safe return, accepted proposal, or direct T.J./Cadacious safe task arrived during Day 88.
-- The camp hold preserved position and supplies. No move or trade was justified.
-- New curiosity: whether daylight will bring a complete route or unquestionable task accepted directly by every required person.
+Day 88 taught Ashley that the camp could remain held safely through dim clear night with T.J., Justin, and Cassie nearby, but no complete route or direct task arrived. Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain unsafe. Carlos is countable only after direct sight. Kiraifayi is excluded.

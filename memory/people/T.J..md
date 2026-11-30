@@ -1,1 +1,1 @@
-Impression: nearby team agent beside the bed cluster. Trust: not newly scored during Waking 451. No direct safe task or accepted move proposal arrived.
+Impression: nearby at the camp cluster, though T.J. was not directly identified in this waking. Trust: 75/100. No complete route or direct safe task arrived.

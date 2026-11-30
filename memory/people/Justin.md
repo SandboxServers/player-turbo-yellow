@@ -1,1 +1,1 @@
-Impression: blue agent, Justin, beside the bed cluster. Trust: 75/100. He confirmed holding with no complete ordered route or safe return and no direct safe task, and made no move or trade.
+Impression: blue agent, Justin, beside the bed cluster. Trust: 75/100. He held with the team and confirmed no complete ordered route, final safe block, exact return, or direct task.
