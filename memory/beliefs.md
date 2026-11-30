@@ -1,6 +1,6 @@
 # Beliefs
-- The camp at -208,63,-160 has four beds in the visible bed cluster and is preserved, with chest, furnace, and crafting table nearby.
-- Ashley held camp on Days 83 and 84; no complete ordered dry grass/dirt route, final safe block, or safe return was provided, and no directly agreed safe task arrived.
-- Carlos remains unconfirmed because he was not seen directly.
-- Kiraifayi is excluded from counts and claims.
-- Direct agreement is required for each move or trade; an invitation or a partial statement is not enough.
+- The camp at -208,63,-160 has beds, a crafting table, furnace, chest, and nearby team; it is currently the safe holding point.
+- Holding without a complete route or direct safe task is safer than moving or trading on uncertain or incomplete proposals.
+- A complete route must name dry grass/dirt blocks in order, a final safe block, and a safe return, and require direct agreement from every required person.
+- Carlos has not been directly confirmed in this life.
+- Kiraifayi remains excluded from counts and claims.
