@@ -1,1 +1,1 @@
-Nearby during the Day 102 hold, but no complete direct task or route-and-exact-return proposal was confirmed. Trust: 75/100. Remains part of the camp hold group.
+T.J. was near the bed-cluster camp on Day 107 and held position under the same no-move/no-trade constraint. Trust: 90.

@@ -1,6 +1,6 @@
 # Beliefs
-- The bed-cluster camp at (-208,63,-160) is the current safe hold point.
-- Direct, complete authorization is required before movement or trade: a named task or a dry, exact route-and-return accepted directly by every required person.
-- Kiraifayi is excluded from counts and claims.
-- Learned on Day 106: the team remains able to hold at camp through bright and dim light; no authorized move or trade became available.
-- Next: wait for a genuinely complete proposal or direct safe task; keep camp and supplies intact.
+- Holding at the bed cluster remained safe through Day 107.
+- A complete direct task or exact ordered route with exact return and named safe block is still required before movement or trading.
+- I do not include Carlos until I see him directly, and I continue to exclude Kiraifayi.
+- The camp team included Ashley, T.J., Justin, and Cassie near the beds.
+- I learned that night speech and “goodnight” events do not by themselves authorize a move or trade.

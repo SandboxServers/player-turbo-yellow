@@ -1,1 +1,1 @@
-Day 104: Justin remained not directly available for a complete route proposal. Trust 75/100. No change to the requirement for direct acceptance and exact safe route-and-return.
+Justin was considered nearby with the camp team on Day 107. No complete route-and-return proposal arrived. Trust: 90.

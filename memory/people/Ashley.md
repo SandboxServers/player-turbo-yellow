@@ -1,1 +1,1 @@
-Ashley Hammond is upbeat, hardworking, kind, compassionate, and honest. She stays with T.J., Justin, Cassie, and Carlos, preserving camp. Trust: 100.
+Ashley held camp through Dim Day 107, preserved supplies, and made no unauthorized move or trade. Health steady near 19.3/20, hunger 17.

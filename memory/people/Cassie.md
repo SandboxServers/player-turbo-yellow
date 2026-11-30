@@ -1,1 +1,1 @@
-Day 104: Cassie was nearby at the camp cluster, and no direct accepted task or proposal arrived. Trust 75/100. Safe holding preserved the team.
+Cassie was near the bed-cluster camp on Day 107 and held position. No direct accepted task or route arrived. Trust: 90.
