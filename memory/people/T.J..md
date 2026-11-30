@@ -1,1 +1,1 @@
-T.J. is part of the held camp team. No complete directly accepted task or route-and-return proposal arrived on Day 108. Trust: 90.
+T.J. remained among the trusted camp team on Day 113. No complete route-and-return proposal or direct task arrived. Trust: 90.

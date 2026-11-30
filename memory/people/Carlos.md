@@ -1,1 +1,1 @@
-Carlos remained directly sighted near the bed-cluster camp through Day 110. Trust: 90. He is included in the counted team; the camp hold remained the safest conservative plan.
+Carlos remained among the trusted camp team on Day 113. No complete route-and-return proposal or direct task arrived. Trust: 90.

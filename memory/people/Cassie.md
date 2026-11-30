@@ -1,1 +1,1 @@
-Cassie was near the bed-cluster camp on Day 107 and held position. No direct accepted task or route arrived. Trust: 90.
+Cassie remained among the trusted camp team on Day 113. No complete route-and-return proposal or direct task arrived. Trust: 90.
