@@ -1,1 +1,1 @@
-Impression: nearby at the camp cluster, though T.J. was not directly identified in this waking. Trust: 75/100. No complete route or direct safe task arrived.
+Impression: T.J. stayed near the bed-cluster camp with Ashley and the team. Trust: 80/100. On Day 90 the team held without a complete route or direct task. T.J. has supported caution and camp preservation.

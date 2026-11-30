@@ -1,1 +1,5 @@
-Day 89 and Day 90 taught Ashley that the team can hold safely at the bed cluster through night and daylight when no complete route or direct task exists. Asking Justin in daylight for the full ordered route is permitted only when needed, but a complete proposal did not arrive on Day 90. Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain unsafe. Carlos remains countable only after direct sight confirms him. Kiraifayi remains excluded. Ashley is curious whether T.J., Justin, Cassie, or a direct task-giver will soon provide a complete proposal with every waypoint and a named safe return.
+- Camp at the bed cluster remained stable through Day 90 and the team held without moving or trading.
+- No complete route, named final safe block, exact return, or direct safe task arrived; wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain unsafe.
+- Justin was asked in Day 90 daylight for a complete ordered dry route, but no complete proposal arrived.
+- Carlos is countable only after direct sight confirms him; Kiraifayi remains excluded.
+- Ashley remains curious what useful task or complete proposal may arrive next, and wants to share it with the team.

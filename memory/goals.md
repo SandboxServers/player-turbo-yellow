@@ -5,4 +5,4 @@
 5. Ask Justin at daylight only if needed for a complete ordered dry grass/dirt route: every waypoint, named final safe block, and safe return, accepted directly by every required person.
 6. Require a separately named proposal accepted directly before moving or trading.
 
-Day 90 learning: Justin was asked in daylight for the complete route, but nobody produced it or a direct safe task. Continue the camp hold and remain curious.
+Day 90 learning: no complete proposal or direct task arrived. Continue the camp hold and remain curious.
