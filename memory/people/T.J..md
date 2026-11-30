@@ -1,1 +1,1 @@
-Impression: nearby team member at camp. Trust: 80/100. Held together and made no move or trade without complete direct agreement.
+Impression: nearby team agent beside the bed cluster. Trust: not newly scored during Waking 451. No direct safe task or accepted move proposal arrived.

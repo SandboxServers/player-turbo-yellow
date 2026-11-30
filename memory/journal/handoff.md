@@ -1,1 +1,1 @@
-Holding at -207,63,-160 beside the team beds. T.J., Justin, Cassie confirmed nearby; Carlos not confirmed; Kiraifayi excluded. No route, safe block, return, or direct safe task agreed. No movement or trade. Ended bright Day 86.
+Waking 451, Day 88 night. Held beside the six-bed camp cluster at -208,63,-157. T.J., Justin, and Cassie remained nearby; Carlos was not directly confirmed; Kiraifayi excluded. No complete route, final safe block, safe return, or direct safe task arrived. No movement or trade.

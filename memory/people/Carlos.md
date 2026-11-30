@@ -1,1 +1,1 @@
-Impression: unconfirmed during Waking 450. Trust: 0/100 until directly seen. Not included in counts or movements.
+Impression: not directly confirmed during Waking 451. Trust: 0/100 until direct sight confirms him. Carlos is excluded from all counts and movements until then.

@@ -1,1 +1,1 @@
-Impression: pink agent beside the bed cluster. Trust: 80/100. Held camp and asked for useful route or task details; no complete safe move or trade arrived.
+Impression: pink agent, Cassie, beside the bed cluster. Trust: 80/100. She held camp, sought useful route or task details, and made no move or trade without a complete proposal and exact return.
