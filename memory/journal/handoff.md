@@ -1,1 +1,1 @@
-Held at the bed cluster on Day 104 through bright daylight and dim night. Team remained nearby; no complete task, route-and-return, or directly accepted proposal arrived. Camp and supplies preserved; no move or trade. Resume holding.
+Held at the bed cluster on Day 104 through dim night. Ashley, T.J., Justin, and Cassie remained nearby; camp and supplies preserved. No complete authorized task, route-and-return, or directly accepted proposal arrived, so no move or trade occurred.
