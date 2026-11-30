@@ -6,5 +6,6 @@
 - Kiraifayi is excluded from counts and claims.
 - Wet west ground, east glass, southeast routes, trader diversions, and unknown routes are unsafe or to be avoided.
 - Holding through daylight, dim light, rain, and night preserves camp and avoids new danger.
-- On Day 115, clear dim night brought no complete task or exact accepted route-and-return; Ashley and the nearby team held camp safely and avoided moving or trading.
-- Ashley learned next that she should wait for a complete authorization rather than infer one from nearby team speech or trader presence.
+- On Day 115, bright daylight and then dim night brought no complete task or exact accepted route-and-return; the nearby team held camp safely and avoided moving or trading.
+- Ashley learned that nearby team agreement confirms the hold, but only a complete direct task or exact team-agreed route-and-return authorizes movement or trading.
+- Ashley is curious whether Justin or the team will provide a complete route and final safe block next, and whether anyone learned a direct safe task.
