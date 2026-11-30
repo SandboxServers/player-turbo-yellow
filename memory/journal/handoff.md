@@ -1,1 +1,1 @@
-Waking 452: held at the six-bed camp at -208,63,-157 on Day 88 night. T.J., Justin, and Cassie directly nearby; Carlos not confirmed; Kiraifayi excluded. No complete ordered dry route, named final safe block, exact safe return, or direct safe task arrived. No move or trade. Health 19.33, hunger 17, dim clear night.
+Day 89 night held at the bed cluster. T.J., Justin, Cassie, Ashley and the nearby team were held; Kiraifayi excluded. No complete route, final safe block, exact return, or direct task/proposal arrived. No move or trade. Health 19.33, hunger 17.

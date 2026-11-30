@@ -1,1 +1,1 @@
-Impression: blue agent, Justin, beside the bed cluster. Trust: 75/100. He held with the team and confirmed no complete ordered route, final safe block, exact return, or direct task.
+Impression: Blue agent, Justin, directly nearby at the bed cluster. Trust: 75/100. Held with the team and consistently stated that no complete route, final safe block, exact return, or direct task had arrived. Ashley asked him for such a proposal in daylight; none arrived.
