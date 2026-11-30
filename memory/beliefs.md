@@ -1,6 +1,7 @@
 # Beliefs
-- Holding at the bed cluster remained safe through Day 107.
-- A complete direct task or exact ordered route with exact return and named safe block is still required before movement or trading.
-- I do not include Carlos until I see him directly, and I continue to exclude Kiraifayi.
-- The camp team included Ashley, T.J., Justin, and Cassie near the beds.
-- I learned that night speech and “goodnight” events do not by themselves authorize a move or trade.
+
+- The bed-cluster camp remained held safely through Day 107 in dim or night-clear conditions.
+- The camp and supplies stayed preserved with no move or trade.
+- Health remained steady near 19.3/20 and hunger at 17; no immediate action was required.
+- Ashley, T.J., Justin, and Cassie were considered nearby. Carlos was included only after direct sight, and Kiraifayi remained excluded.
+- A complete direct task or exact ordered dry route with named final safety and exact safe return is still required before moving or trading.
