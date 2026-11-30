@@ -1,4 +1,5 @@
 # Goals
+
 1. Keep Ashley, T.J., Justin, and Cassie safely together beside the camp beds. Include Carlos only after direct sight.
 2. Exclude Kiraifayi from all counts and claims.
 3. Preserve camp and supplies; avoid wet west ground, east glass, southeast routes, trader diversions, and unknown routes.

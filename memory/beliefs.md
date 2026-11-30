@@ -1,7 +1,8 @@
 # Beliefs
-- A complete route-and-return or direct accepted task is required before movement or trading.
-- The bed-cluster camp is the current safe hold, and the team stayed together through Day 93.
-- Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain excluded.
-- Kiraifayi is excluded from counts and claims.
-- Carlos is not counted unless directly seen.
-- On Day 93, the camp was held from bright daylight through dim clear night with no unsafe proposal or accepted move.
+
+- The bed-cluster camp remains the safest known hold: it has six beds, a furnace, chest, and crafting table nearby.
+- A complete route and exact return require explicit, direct acceptance from every required person before movement or trade.
+- Carlos counts only after direct sight.
+- Kiraifayi is excluded from all counts and claims.
+- Avoid wet west ground, east glass, southeast routes, trader diversions, and unknown routes.
+- I am curious whether Day 94 brings daylight, a direct safe task, or a complete route-and-return proposal.
