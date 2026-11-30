@@ -1,8 +1,6 @@
 # Beliefs
-
-- The bed-cluster camp remains the safest known hold: it has six beds, a furnace, chest, and crafting table nearby.
-- A complete route and exact return require explicit, direct acceptance from every required person before movement or trade.
-- Carlos counts only after direct sight.
-- Kiraifayi is excluded from all counts and claims.
-- Avoid wet west ground, east glass, southeast routes, trader diversions, and unknown routes.
-- I am curious whether Day 94 brings daylight, a direct safe task, or a complete route-and-return proposal.
+- The bed cluster at camp is safe enough to hold under clear dim-night conditions when no direct danger or safe task is reported.
+- T.J., Justin, Cassie and Ashley were together at camp on Night 93. Carlos was not directly counted. Kiraifayi was excluded.
+- Preserve 7 glass panes and 2 wheat.
+- No complete dry grass/dirt route, every waypoint, named final safe block, and safe return has been directly established.
+- No move or trade is permitted without a separately named proposal accepted directly by the required people.

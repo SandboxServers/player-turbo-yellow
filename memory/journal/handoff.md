@@ -1,1 +1,1 @@
-Camp held through Night 93 at the bed cluster. T.J., Justin, Cassie and Ashley remained together; Carlos not directly counted; Kiraifayi excluded. No move or trade. Preserve 7 glass panes and 2 wheat. Stop at camp until an explicit safe route or direct accepted task arrives.
+Held Night 93 at camp. No move or trade; preserved supplies; no current accepted proposal or explicit safe route.
