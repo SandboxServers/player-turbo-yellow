@@ -1,1 +1,1 @@
-Waking 502 ended Day 102 at the camp bed cluster around (-208,63,-161). No complete route or accepted direct task arrived; hold and preserve remains in force. New day is beginning.
+Day 103 ended with Ashley holding at (-207,63,-158). Camp and supplies remain; no move or trade was authorized. Resume holding until direct acceptance and a complete safe route/return or safe task arrive.
