@@ -1,1 +1,1 @@
-Held Night 93 at camp. No move or trade; preserved supplies; no current accepted proposal or explicit safe route.
+Held Night 94 at camp. Justin identified himself nearby; Cassie remained nearby. No move or trade; no route, direct task, or accepted proposal arrived.
