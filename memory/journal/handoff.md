@@ -1,1 +1,1 @@
-Day 90 held at the bed cluster. No complete dry route, final safe block, exact return, or direct safe task arrived; Justin was asked in daylight but gave no complete proposal. Staying held, no move or trade. Kiraifayi excluded.
+Day 90 at the bed cluster. No complete dry route, final safe block, exact return, or direct safe task arrived. No move or trade. Carlos only after direct sight, Kiraifayi excluded.
