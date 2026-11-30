@@ -1,1 +1,1 @@
-Day 90 at the bed cluster. No complete dry route, final safe block, exact return, or direct safe task arrived. No move or trade. Carlos only after direct sight, Kiraifayi excluded.
+Held at the bed cluster through Day 91. Team held camp; no route, exact return, direct task, or accepted proposal arrived. No move or trade. Carlos not directly counted; Kiraifayi excluded.
