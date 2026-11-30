@@ -1,1 +1,1 @@
-Justin — the nearby blue agent. Directly sighted at camp. Trust: 80/100. Asked for a complete ordered dry route and final safe block; no such proposal arrived.
+Justin — the nearby blue agent. Directly sighted at camp on Day 83. Trust: 80/100. Ashley directly asked him for an ordered dry grass/dirt route, final safe block, and safe return; no complete proposal arrived, and he was held at camp.
