@@ -1,1 +1,1 @@
-Ashley held safely at the bed cluster through Night 95. Do not move or trade unless a complete dry route and exact safe return or direct safe task arrives, with separately named direct acceptance.
+Day 96 held bright and then dim through Night 96. Ashley remained at the bed cluster with nearby team; health steady, hunger 17. No complete dry route, exact safe return, direct safe task, or separately accepted proposal arrived. Rested; days_since_sleep 0. Supplies remain 7 glass panes and 2 wheat.
