@@ -1,1 +1,1 @@
-Waking 495, Day 101 night: held the bed cluster around (-206,63,-157) with nearby team. Health 19⅓, hunger 17, 7 glass panes, 2 wheat. No complete safe route and exact return or direct accepted task; no move or trade. Day 101 held safely.
+Waking 502 ended Day 102 at the camp bed cluster around (-208,63,-161). No complete route or accepted direct task arrived; hold and preserve remains in force. New day is beginning.
