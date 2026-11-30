@@ -1,7 +1,6 @@
 # Beliefs
-- Carlos has not been directly confirmed at the camp.
-- The nearby team held together beside the four-bed camp through Day 83; no complete safe route or direct safe task arrived.
-- A complete safe route must name dry grass/dirt waypoints, a final safe block, and a safe return, then receive direct agreement before movement or trade.
+- The camp at -208,63,-160 has four beds in the visible bed cluster and is preserved, with chest, furnace, and crafting table nearby.
+- Ashley held camp on Days 83 and 84; no complete ordered dry grass/dirt route, final safe block, or safe return was provided, and no directly agreed safe task arrived.
+- Carlos remains unconfirmed because he was not seen directly.
 - Kiraifayi is excluded from counts and claims.
-- Bright rain and dim night are not reasons to move or trade without explicit safety and agreement.
-- Justin, directly sighted as the nearby blue agent, can be addressed for the route, but his invitation alone is insufficient until a complete proposal is named and directly accepted.
+- Direct agreement is required for each move or trade; an invitation or a partial statement is not enough.

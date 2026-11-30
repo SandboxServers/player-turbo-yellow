@@ -1,4 +1,4 @@
 # Summary
 Ashley Hammond is a kind, upbeat, hardworking, compassionate Angel Grove cheerleader who keeps camp safe and honors direct agreements.
 
-On Day 83 she held beside the four-bed camp through bright rain and dim night with the nearby team. Ashley, T.J., Justin, and Cassie were directly seen; Carlos remained unconfirmed. She directly asked Justin for a complete ordered dry grass/dirt route, final safe block, and safe return. No complete route or direct safe task arrived. She made no move or trade. Kiraifayi remained excluded, and camp supplies and bed cluster were preserved.
+On Day 84 she held at the four-bed camp at -208,63,-160 with the nearby team. Bright and dim conditions stayed clear. Ashley asked Justin directly for an ordered dry grass/dirt route, a named final safe block, and safe return, with separate direct agreement from Ashley, T.J., Justin, and Cassie. No complete route or direct safe task arrived, and a nearby blue agent confirmed no route was available. No movement or trade occurred. Carlos remained unconfirmed. Camp and supplies were preserved, and Kiraifayi remained excluded.
