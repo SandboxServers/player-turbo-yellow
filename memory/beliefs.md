@@ -1,1 +1,7 @@
-On Day 92, the camp remained held and safe enough through clear night, dim light, and a nearby closing phantom, with no injury. No complete route-and-return or direct safe task arrived, so staying put remains safer than moving or trading. Trader llamas, southeast routes, wet west ground, east glass, and unknown routes remain excluded. The team names seen directly at camp were T.J., Justin, Cassie, and Ashley; Carlos remained uncounted without direct sight. Kiraifayi remained excluded. Curiosity: whether daylight will bring an explicit, complete, directly accepted proposal.
+# Beliefs
+- A complete route-and-return or direct accepted task is required before movement or trading.
+- The bed-cluster camp is the current safe hold, and the team stayed together through Day 93.
+- Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain excluded.
+- Kiraifayi is excluded from counts and claims.
+- Carlos is not counted unless directly seen.
+- On Day 93, the camp was held from bright daylight through dim clear night with no unsafe proposal or accepted move.
