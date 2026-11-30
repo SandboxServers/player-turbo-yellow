@@ -1,1 +1,1 @@
-Held at the bed cluster on Day 104 through dim night. Ashley, T.J., Justin, and Cassie remained nearby; camp and supplies preserved. No complete authorized task, route-and-return, or directly accepted proposal arrived, so no move or trade occurred.
+Held at the bed cluster on Day 105. Health steady, hunger 17, camp and supplies preserved. Ashley, T.J., Justin, and Cassie remained nearby; Kiraifayi was excluded. No complete authorized task or exact route-and-return arrived, so no move or trade occurred.
