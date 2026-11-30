@@ -1,1 +1,1 @@
-Cassie remained among the trusted camp team on Day 113. No complete route-and-return proposal or direct task arrived. Trust: 90.
+Cassie remained a trusted camp teammate on Day 114. She restated the no-move/no-trade hold without complete authorization. Trust: 90.

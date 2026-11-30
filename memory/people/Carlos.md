@@ -1,1 +1,1 @@
-Carlos remained among the trusted camp team on Day 113. No complete route-and-return proposal or direct task arrived. Trust: 90.
+Carlos remained a trusted camp teammate on Day 114. He restated the camp hold and the need for complete direct authorization. Trust: 90.

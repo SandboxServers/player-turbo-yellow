@@ -1,1 +1,1 @@
-Justin was remembered among the trusted camp team on Day 113. No complete route-and-return proposal or direct task arrived. Trust: 90.
+Justin remained a trusted camp teammate on Day 114. He restated the hold and said an exact route-and-return was needed before moving. Trust: 90. Reason: repeated commitment to safety and team-authorized routes.
