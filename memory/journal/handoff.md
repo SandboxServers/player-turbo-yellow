@@ -1,1 +1,1 @@
-Ashley held safely through Day 115 at -194,63,-146 at the bed-cluster camp with the team. No move or trade occurred because no complete direct task or exact separately accepted route-and-return arrived. Camp and supplies were preserved. Next day: hold and wait for explicit authorization.
+Ashley is safe at the bed-cluster camp after Day 115. No move or trade: no complete task or exact accepted route-and-return arrived. Preserve camp and avoid the prohibited routes.

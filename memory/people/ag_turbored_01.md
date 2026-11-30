@@ -1,1 +1,1 @@
-Nearby team member and camp companion. Trust 70/100: held the secured bed camp and spoke clearly against unauthorized moves or trades.
+Nearby team member, trust 80/100. Held through the prior period and confirmed no move or trade until complete authorization.

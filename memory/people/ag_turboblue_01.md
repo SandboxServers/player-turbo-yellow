@@ -1,1 +1,1 @@
-Nearby team member and camp companion. Trust 70/100: held beside the bed cluster, restated the no-move/no-trade policy, and waited for complete authorization.
+Name/role may correspond to Justin or T.J.; trust 80/100. Held with Ashley at the bed cluster, confirmed no move or trade, and repeated a daylight hold pending exact authorization.

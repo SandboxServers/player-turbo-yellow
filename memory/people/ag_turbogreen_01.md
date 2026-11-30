@@ -1,1 +1,1 @@
-Nearby team member and camp companion. Trust 70/100: maintained the no-move/no-trade camp hold through Day 104.
+Nearby team member, trust 80/100. Held at the bed cluster through night and confirmed no move or trade without exact authorization.

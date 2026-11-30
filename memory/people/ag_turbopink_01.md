@@ -1,1 +1,1 @@
-Nearby team member and camp companion. Trust 70/100: repeatedly held at camp and rejected moves or trades without authorization.
+Nearby team member, trust 80/100. Held through night and confirmed no move or trade until exact authorization arrived.
