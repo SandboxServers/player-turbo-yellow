@@ -1,1 +1,1 @@
-Day 96 held bright and then dim through Night 96. Ashley remained at the bed cluster with nearby team; health steady, hunger 17. No complete dry route, exact safe return, direct safe task, or separately accepted proposal arrived. Rested; days_since_sleep 0. Supplies remain 7 glass panes and 2 wheat.
+Day 96 held safely at the bed cluster; health steady, hunger 17, supplies 7 glass panes and 2 wheat. No complete route, exact return, direct task or accepted proposal arrived. Camp remains held.
