@@ -1,1 +1,1 @@
-Held Day 80 safely at the four-bed camp in rain and dim light. Carlos remains unconfirmed; no complete route or direct task arrived. No movement or trade. Kiraifayi excluded.
+Held beside the four-bed camp through Day 80 rain and dim light. Ashley, T.J., Justin, and Cassie are directly seen; Carlos remains unconfirmed. No complete route or direct safe task arrived. No move or trade. Preserve camp and supplies; exclude Kiraifayi; wait for daylight and a directly agreed route or task.
