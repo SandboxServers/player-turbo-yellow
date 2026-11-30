@@ -1,1 +1,1 @@
-Held the bed cluster through Day 107. Health 19.3/20, hunger 17. No move or trade; no complete route or direct safe task. Resume safely with the camp held and no route assumptions.
+Held the bed cluster through Night 107. Health 19.3/20, hunger 17, dim clear night. No move or trade; no complete route or direct safe task. Resume safely at camp; hold for direct acceptance and an exact safe route/return.
