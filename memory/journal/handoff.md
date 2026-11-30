@@ -1,1 +1,1 @@
-End of Day 110: held safely at the bed cluster near -193,63,-146 with Carlos nearby. Health steady around 19.3/20, hunger 17. Rain/dusk became dim night. No complete route, direct safe task, or accepted proposal; made no move or trade. Continue holding.
+Day 111 rainy night: held at -193,63,-146; health 19.3/20, hunger 17; no route/task/accepted proposal; no move or trade. Rest intent completed successfully.
