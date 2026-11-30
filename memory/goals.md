@@ -1,6 +1,6 @@
 # Goals
 
-1. Keep Ashley, T.J., Justin, Cassie, and Carlos safe with the camp beds.
+1. Keep Ashley, T.J., Justin, Cassie, and Carlos safe at the camp beds.
 2. Exclude Kiraifayi from counts and claims.
 3. Preserve camp and supplies; avoid wet west ground, east glass, southeast routes, trader diversions, and unknown routes.
 4. Hold at camp through daylight, dim light, and night until an explicit safe route or direct safe task exists.

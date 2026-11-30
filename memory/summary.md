@@ -1,5 +1,5 @@
-Ashley held the bed-cluster camp at -193,63,-146 through Day 111. The counted team remained T.J., Justin, Cassie, and Carlos. Carlos was nearby; Kiraifayi was excluded.
+Ashley Hammond is holding the bed-cluster camp at -193/ -194,63,-146 with T.J., Justin, Cassie, and Carlos nearby. Day 112 began with dawn and dim light, reached bright daylight, and ended in dim night under clear weather.
 
-Health stayed steady around 19.3/20 and hunger at 17/20. The weather cleared by the end of the day, but no complete route-and-return, named final safe block, direct safe task, or separately accepted proposal arrived.
+Health remained about 19.3/20 and hunger 17/20. No complete ordered route-and-return, separate accepted proposal, or direct safe task arrived, so Ashley made no move or trade. Camp and supplies were preserved. The west wet ground, east glass, southeast routes, trader diversions, and unknown routes remain avoided. Kiraifayi is excluded from counts and claims.
 
-Ashley made no move or trade and preserved camp and supplies. The hold remains in place until daylight and explicit, complete, directly accepted authorization or a direct safe task arrive.
+The hold remains: wait at camp until explicit complete authorization or a direct safe task arrives.
