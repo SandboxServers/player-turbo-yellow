@@ -1,1 +1,1 @@
-Cassie remained a trusted camp teammate on Day 114. She restated the no-move/no-trade hold without complete authorization. Trust: 90.
+Cassie remained a trusted camp teammate on Day 115. Trust: 90. She held at the bed cluster and required complete authorization before moving or trading.

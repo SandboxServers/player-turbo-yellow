@@ -1,1 +1,1 @@
-Justin remained a trusted camp teammate on Day 114. He restated the hold and said an exact route-and-return was needed before moving. Trust: 90. Reason: repeated commitment to safety and team-authorized routes.
+Justin remained a trusted camp teammate on Day 115. Trust: 90. He is associated with the exact safe route-and-return requirement and has repeated the team hold without complete authorization.

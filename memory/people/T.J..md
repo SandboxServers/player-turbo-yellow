@@ -1,1 +1,1 @@
-T.J. remained a trusted camp teammate on Day 114. The team held together and no complete route or direct task arrived. Trust: 90.
+T.J. is a trusted camp teammate. Trust: 90. He has held with the team and repeated the need for complete authorization before moving or trading.

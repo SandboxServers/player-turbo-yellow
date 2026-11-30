@@ -1,1 +1,1 @@
-Carlos remained a trusted camp teammate on Day 114. He restated the camp hold and the need for complete direct authorization. Trust: 90.
+Carlos remained a trusted camp teammate on Day 115. Trust: 90. He held at the bed-cluster camp and required complete direct authorization before moving or trading.
