@@ -1,9 +1,9 @@
 # Beliefs
 
-- Days 113–114 confirmed that bright daylight, rain, dim night, nearby teammates, and the presence of a trader do not by themselves create a safe route or authorization.
-- The bed-cluster camp remained secure enough for the no-move/no-trade hold.
-- Kiraifayi remains outside the counted team and claims.
-- A complete route requires ordered dry grass/dirt waypoints, a named final safe block, exact safe return, and direct acceptance from every required person.
-- A separately named proposal is required before any move or trade.
-- Ashley learned that rest can take the body only as far as its remaining budget allows; no complete authorization arrived on Day 114.
-- Ashley is curious about whether Justin or a teammate will provide a complete daylight-only route-and-return or direct safe task.
+- The bed-cluster camp at -194,63,-146 or the nearby white-bed cluster at -193,63,-146 is a safe hold point for Ashley’s group.
+- A complete ordered dry grass/dirt route with every waypoint, a named final safe block, exact safe return, and direct acceptance from every required person is necessary before moving.
+- A separately named proposal accepted directly is required before trading.
+- Kiraifayi is excluded from counts and claims.
+- Wet west ground, east glass, southeast routes, trader diversions, and unknown routes are unsafe or to be avoided.
+- Holding through dim or dark conditions and rain preserved camp and avoided new danger.
+- On Day 114, no complete route-and-return or direct safe task arrived, so no move or trade occurred.
