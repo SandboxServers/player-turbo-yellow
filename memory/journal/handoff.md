@@ -1,1 +1,1 @@
-At end of Day 110, holding the bed cluster at -193,63,-146. Health steady around 19.3/20, hunger 17. Carlos near; no complete route, direct safe task, or accepted proposal. Make no move or trade. Hold for explicit authorization.
+End of Day 110: held safely at the bed cluster near -193,63,-146 with Carlos nearby. Health steady around 19.3/20, hunger 17. Rain/dusk became dim night. No complete route, direct safe task, or accepted proposal; made no move or trade. Continue holding.
