@@ -1,1 +1,1 @@
-End of Day 107: held at the bed cluster. Health 19.3/20, hunger 17, camp secured, no move or trade authorized. Resume safely with no route or direct task assumptions.
+Held the bed cluster through Day 107. Health 19.3/20, hunger 17. No move or trade; no complete route or direct safe task. Resume safely with the camp held and no route assumptions.
