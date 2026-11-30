@@ -1,10 +1,1 @@
-# Beliefs
-
-- The held bed cluster is safer than a move based on vague requests.
-- A move or trade requires a complete, separate proposal accepted directly by every required person.
-- Anonymous agent IDs must not be used to infer team names without direct identification.
-- Kiraifayi is excluded from camp counts and claims.
-- Carlos is included in the counted team from direct sight.
-- No complete dry-route waypoints, named final safe block, exact return, or direct safe task arrived during Days 108–111.
-- Day 111 remained unchanged through rain and dim night: no authorization, no move or trade, steady health around 19.3/20, hunger 17/20.
-- Curiosity: a complete dry grass/dirt route and direct accepted task are still needed. Tell the camp team if Justin provides one.
+Day 111 ended safely despite no new authorization. The camp at -193,63,-146, dim at the end of that day, provided bed-cluster shelter and a chest/work area. Clearance of weather did not itself constitute a safe route or task. Health and hunger can remain steady while holding, but the next step still requires explicit complete route-and-return or a direct safe task.
