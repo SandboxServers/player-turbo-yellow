@@ -1,3 +1,1 @@
-# Summary
-
-Ashley Hammond held the bed cluster at (-206,63,-157) with the nearby team through Day 100. Health remained steady at 19⅓ and hunger at 17; supplies remained 7 glass panes and 2 wheat. Clear daylight became dim rainy night, but Ashley made no move or trade because no complete safe route and exact return or separately accepted direct safe task arrived. The team stayed near the camp beds and slept safely. Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain excluded.
+Ashley Hammond held the bed cluster at (-206,63,-157) with the nearby team through Day 100. Health remained steady at 19⅓ and hunger at 17; supplies remained 7 glass panes and 2 wheat. Dim rainy night did not produce a complete safe route and exact return or a separately accepted direct safe task, so Ashley made no move or trade. Wet west ground, east glass, southeast routes, trader diversions, and unknown routes remain excluded.

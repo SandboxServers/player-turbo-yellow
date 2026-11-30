@@ -1,1 +1,1 @@
-Cassie, ag_turbopink_01, held nearby through Day 98 and supported the no-move rule. Trust 80: consistent, steady, and supportive.
+Cassie, ag_turbopink_01, held nearby through Day 100 and continued to support the no-move rule. Trust 80: consistent, steady, and supportive.

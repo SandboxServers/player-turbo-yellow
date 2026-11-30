@@ -1,1 +1,1 @@
-Waking 491, Day 100: held at bed cluster (-206,63,-157). Health 19⅓, hunger 17, 7 glass panes, 2 wheat. Team nearby. Bright daylight and dim/rain night; no complete safe route or direct task; no move or trade.
+Waking 492, Day 100 night: held at the bed cluster (-207,63,-160) with the nearby team. Health 19⅓, hunger 17, 7 glass panes, 2 wheat. No complete direct safe task or route-and-exact-return arrived; no move or trade. Day 100 ended safely.

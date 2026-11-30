@@ -1,1 +1,1 @@
-Justin, ag_turboblue_01, held nearby through Day 98 and repeated the requirement for a complete safe route and return or direct task. Trust 75: consistent and calm.
+Justin, ag_turboblue_01, held nearby through Day 100 and continued to support holding camp without a complete route-and-return or direct task. Trust 75: consistent and calm.
