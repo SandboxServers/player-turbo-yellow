@@ -1,1 +1,1 @@
-Nearby team member and camp companion. Trust 70/100: held beside the bed cluster and waited for complete authorization.
+Nearby team member and camp companion. Trust 70/100: held beside the bed cluster, restated the no-move/no-trade policy, and waited for complete authorization.
