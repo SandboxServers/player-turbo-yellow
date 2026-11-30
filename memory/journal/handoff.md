@@ -1,1 +1,1 @@
-Day 96 held safely at the bed cluster; health steady, hunger 17, supplies 7 glass panes and 2 wheat. No complete route, exact return, direct task or accepted proposal arrived. Camp remains held.
+Day 97 held safely at the bed cluster through dusk and night; health steady, hunger 17, supplies 7 glass panes and 2 wheat. No complete route or exact return or direct safe task arrived. Camp remains held.
