@@ -1,5 +1,5 @@
 # Summary
 
-Ashley Hammond held the bed cluster at roughly -208,63,-157 through Dim Night 96 with T.J., Justin, Cassie and Carlos nearby. Health was steady at 19⅓ and hunger 17. Supplies remained 7 glass panes and 2 wheat.
+Ashley Hammond held the bed cluster at roughly -208,63,-158 through bright, dim and night conditions on Day 97. T.J., Justin, Cassie and Carlos were nearby, while Kiraifayi remained excluded from counts and claims.
 
-No complete ordered dry route, named final safe block, exact safe return, direct safe task or separately accepted proposal arrived. Ashley made no move or trade and preserved camp and supplies.
+Health remained steady at 19⅓ and hunger at 17. Supplies remained 7 glass panes and 2 wheat. No direct safe task, complete ordered dry grass/dirt route with every waypoint and exact safe return, or separately accepted proposal arrived. Ashley made no move or trade and preserved the camp.
