@@ -1,1 +1,1 @@
-T.J., ag_turbogreen_01, held nearby through Day 98 with a stone pickaxe and repeated the hold-camp rule. Trust 75: consistent, but no direct safe task or complete route-and-return arrived.
+No complete task or route proposal directly confirmed T.J.'s involvement on Day 102. Trust: 75/100. Safe hold continued.

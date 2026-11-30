@@ -1,1 +1,1 @@
-Carlos, ag_turbored_01, held in direct sight through Day 100 and continued to require a complete safe route and return or direct task. Trust 70: consistent with the camp hold rule.
+Not directly sighted on Day 102 and therefore not included in the camp count or claim. Trust: unknown.

@@ -1,5 +1,1 @@
-# Beliefs
-- The team can hold at the camp bed cluster safely overnight when no route or task is separately authorized.
-- Complete route-and-return requirements and direct separate proposal acceptance remain necessary before movement or trading.
-- Kiraifayi is excluded from counts and claims.
-- Wet west ground, east glass, southeast routes, trader diversions, and unknown routes are unsafe or unapproved.
+On Day 102, the camp held at the bed cluster around (-207,63,-158). Nearby teammates remained close and no complete route-and-exact-return or direct accepted task arrived. Supplies and camp remained intact. Learned: waiting with the team is safer than moving on incomplete instructions. Curious about what explicit safe task or complete route may come next, and whom it will be directly accepted by.
