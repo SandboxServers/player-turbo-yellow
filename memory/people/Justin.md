@@ -1,1 +1,1 @@
-Impression: Blue agent, Justin, directly nearby at the bed cluster. Trust: 75/100. Held with the team and consistently stated that no complete route, final safe block, exact return, or direct task had arrived. Ashley asked him for such a proposal in daylight; none arrived.
+Impression: Justin stayed near the bed-cluster team and held camp. Trust: 75/100. On Day 90 Ashley directly asked him for a complete ordered dry route, named final safe block, exact safe return, and direct acceptance from every required person; no complete proposal or direct task arrived.

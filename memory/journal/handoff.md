@@ -1,1 +1,1 @@
-Day 89 night held at the bed cluster. T.J., Justin, Cassie, Ashley and the nearby team were held; Kiraifayi excluded. No complete route, final safe block, exact return, or direct task/proposal arrived. No move or trade. Health 19.33, hunger 17.
+Day 90 held at the bed cluster. No complete dry route, final safe block, exact return, or direct safe task arrived; Justin was asked in daylight but gave no complete proposal. Staying held, no move or trade. Kiraifayi excluded.
