@@ -1,1 +1,1 @@
-Not directly sighted or addressed in a complete route proposal on Day 102. Trust: 75/100. Required route details remain: ordered dry waypoints, named safe final block, exact safe return, and direct acceptance from every required person.
+Day 104: Justin remained not directly available for a complete route proposal. Trust 75/100. No change to the requirement for direct acceptance and exact safe route-and-return.

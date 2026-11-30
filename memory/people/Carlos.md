@@ -1,1 +1,1 @@
-Not directly sighted on Day 102 and therefore not included in the camp count or claim. Trust: unknown.
+Carlos was not directly sighted on Day 104, so he remains excluded from camp counts and claims. Trust unknown.
