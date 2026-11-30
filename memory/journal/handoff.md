@@ -1,1 +1,1 @@
-Held the bed cluster through Night 107. Health 19.3/20, hunger 17, dim clear night. No move or trade; no complete route or direct safe task. Resume safely at camp; hold for direct acceptance and an exact safe route/return.
+Held the bed cluster through Night 108. Health 19.3/20, hunger 17. Carlos is now directly sighted nearby. No complete safe route or direct accepted task, no move or trade. Resume holding camp safely.
