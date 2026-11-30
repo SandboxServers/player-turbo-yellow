@@ -1,1 +1,1 @@
-Impression: Carlos remained directly unconfirmed by Ashley's accepted team count on Days 91–92, despite nearby camp talk naming him. Trust: 10/100 pending confirmation. He is included only after Ashley directly sights and confirms him under the camp hold rule.
+Carlos, ag_turbored_01, was nearby at the camp in direct sight. Trust 70: held with the team and requested no move or trade without a complete route and return or direct task.

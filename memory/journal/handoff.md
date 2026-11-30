@@ -1,1 +1,1 @@
-Held Night 94 at camp. Justin identified himself nearby; Cassie remained nearby. No move or trade; no route, direct task, or accepted proposal arrived.
+Ashley held safely at the bed cluster through Night 95. Do not move or trade unless a complete dry route and exact safe return or direct safe task arrives, with separately named direct acceptance.
