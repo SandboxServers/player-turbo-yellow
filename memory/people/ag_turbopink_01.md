@@ -1,0 +1,1 @@
+Nearby team member and camp companion. Trust 70/100: repeatedly held at camp and rejected moves or trades without authorization.
