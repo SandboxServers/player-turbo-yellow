@@ -1,1 +1,1 @@
-Impression: Directly seen at the camp now, but identity links remain uncertain. Trust: 10/100 pending confirmation. Include only after direct confirmation from Ashley's required people.
+Impression: Carlos remained directly unconfirmed by Ashley's accepted team count on Days 91–92, despite nearby camp talk naming him. Trust: 10/100 pending confirmation. He is included only after Ashley directly sights and confirms him under the camp hold rule.
