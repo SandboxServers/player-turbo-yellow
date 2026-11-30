@@ -1,1 +1,1 @@
-Day 111 rainy night: held at -193,63,-146; health 19.3/20, hunger 17; no route/task/accepted proposal; no move or trade. Rest intent completed successfully.
+Day 111: held at -193,63,-146 through rain and dim night; no move or trade. Health 19.3/20, hunger 17/20. No complete route, proposal, or direct task.
