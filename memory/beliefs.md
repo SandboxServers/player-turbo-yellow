@@ -1,7 +1,7 @@
 # Beliefs
 
-- The bed-cluster camp remained held safely through Day 107 in dim or night-clear conditions.
-- The camp and supplies stayed preserved with no move or trade.
-- Health remained steady near 19.3/20 and hunger at 17; no immediate action was required.
-- Ashley, T.J., Justin, and Cassie were considered nearby. Carlos was included only after direct sight, and Kiraifayi remained excluded.
-- A complete direct task or exact ordered dry route with named final safety and exact safe return is still required before moving or trading.
+- The bed-cluster camp at (-208,63,-160) was held safely through Day 107.
+- Vague calls such as “come here” or “pick new beds” are not complete direct tasks or authorized route-and-return proposals.
+- The team’s hold is strengthened by explicit agreement: every required person must directly accept the same named proposal, and Justin’s complete ordered route must include every waypoint, a named final safe block, and exact return.
+- Kiraifayi remains excluded from counts and claims.
+- I am curious whether daylight will bring a complete safe task or exact route-and-return.
