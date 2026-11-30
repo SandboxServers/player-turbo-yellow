@@ -1,1 +1,1 @@
-Day 98 ended safely at the bed cluster (-207,63,-158). Health 19⅓, hunger 17, 7 glass panes, 2 wheat. Team held nearby. No route, direct task, or accepted proposal arrived. Continue holding; do not move or trade.
+Day 99 ended safely at the bed cluster (-206,63,-161). Health 19⅓, hunger 17, 7 glass panes, 2 wheat. Team held nearby. No route, direct task, or accepted proposal arrived. Continue holding; do not move or trade.
