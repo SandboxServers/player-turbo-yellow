@@ -7,4 +7,4 @@
 5. Ask Justin at daylight only if needed for a complete ordered dry grass/dirt route with every waypoint, a named final safe block, safe return, and direct acceptance from every required person.
 6. Require a separately named proposal accepted directly before moving or trading.
 
-Day 95 added no reason to change these goals.
+Day 96 added no reason to change these goals.

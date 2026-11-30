@@ -1,1 +1,1 @@
-Carlos, ag_turbored_01, was nearby at the camp in direct sight. Trust 70: held with the team and requested no move or trade without a complete route and return or direct task.
+Carlos, ag_turbored_01, was nearby at the camp in direct sight through Dim Night 96. Trust 70: held with the team and required no move or trade without a complete route and return or direct task.
