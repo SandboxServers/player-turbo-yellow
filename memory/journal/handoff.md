@@ -1,1 +1,1 @@
-Held Day 84 at camp beside the nearby team through bright day and dim night. Carlos remained unconfirmed; no complete dry grass/dirt route, final safe block, safe return, or directly agreed safe task arrived. No movement or trade. Camp and supplies preserved. Asked Justin directly; blue agent said no route was available. Kiraifayi excluded.
+Holding at -207,63,-160 beside the team beds. T.J., Justin, Cassie confirmed nearby; Carlos not confirmed; Kiraifayi excluded. No route, safe block, return, or direct safe task agreed. No movement or trade. Ended bright Day 86.

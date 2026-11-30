@@ -1,1 +1,1 @@
-Cassie — the nearby pink agent. Directly sighted at camp on Day 83. Trust: 80/100. She held beside the bed camp and stated no movement or trade without a complete route or direct safe task.
+Impression: pink agent beside the camp beds. Trust: 80/100. Held camp and asked about useful tasks or routes; no complete safe move or trade arrived.

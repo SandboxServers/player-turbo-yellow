@@ -1,1 +1,1 @@
-T.J. — the nearby turquoise-green agent. Directly sighted at camp. Trust: 80/100. Held the camp and refused risky movement or trade without a complete route.
+Impression: nearby team member at camp. Trust: 80/100. Held together and made no move or trade without complete direct agreement.

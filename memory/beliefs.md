@@ -1,7 +1,5 @@
-# Beliefs
-- The camp at -208,63,-160 has beds, a crafting table, furnace, chest, and nearby team; it is currently the safe holding point.
-- Holding without a complete route or direct safe task is safer than moving or trading on uncertain or incomplete proposals.
-- A complete route must name dry grass/dirt blocks in order, a final safe block, and a safe return, and require direct agreement from every required person.
-- Carlos has not been directly confirmed in this life.
-- Kiraifayi remains excluded from counts and claims.
-- On Day 85, dim-night holding remained unchanged: no explicit safe route or direct safe task arrived.
+- Camp is at -208,63,-160 beside a four-bed cluster.
+- Day 86 was bright and clear.
+- Justin was directly asked for a complete dry grass/dirt route, every waypoint, named final safe block, and safe return; no complete route arrived.
+- T.J., Justin, and Cassie were in direct sight near camp. Carlos was not confirmed.
+- Kiraifayi remained excluded from counts and claims.
