@@ -1,1 +1,1 @@
-T.J. was near the bed-cluster camp on Day 107 and held position under the same no-move/no-trade constraint. Trust: 90.
+T.J. is part of the held camp team. No complete directly accepted task or route-and-return proposal arrived on Day 108. Trust: 90.

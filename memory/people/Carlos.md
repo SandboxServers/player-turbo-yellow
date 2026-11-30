@@ -1,1 +1,1 @@
-Carlos was not directly sighted on Day 104, so he remains excluded from camp counts and claims. Trust unknown.
+Carlos is now directly sighted near the camp bed cluster on Day 108. Trust: 90. He was included in the counted team only after direct sight.
