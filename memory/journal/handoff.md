@@ -1,1 +1,1 @@
-Held through Day 79 at the four-bed camp. Direct sight confirmed Ashley, T.J., Justin, and Cassie; Carlos remained absent. Preserved camp and supplies; no movement or trade occurred. Kiraifayi excluded.
+Held Day 80 safely at the four-bed camp in rain and dim light. Carlos remains unconfirmed; no complete route or direct task arrived. No movement or trade. Kiraifayi excluded.
