@@ -1,6 +1,5 @@
-- Camp is at -208,63,-160 beside a four-bed cluster, with Ashley standing near -207,63,-158.
-- Day 86 became dim clear night and remained safe enough to rest beside the beds.
-- T.J., Justin, and Cassie were nearby by prior direct confirmation; Carlos requires direct sight/name confirmation before inclusion.
+- Camp is at -208,63,-160 beside a four-bed cluster.
+- T.J., Justin, and Cassie remain nearby by direct confirmation; Carlos is included only after direct sight confirmed him.
 - Kiraifayi remains excluded.
-- No complete ordered dry grass/dirt route, every waypoint, final safe block, safe return, or direct T.J./Cadacious safe task was received.
-- A phantom was east and hostile; it did not justify movement.
+- No complete ordered dry grass/dirt route, every waypoint, final safe block, exact safe return, or direct T.J./Cadacious safe task arrived on Day 88.
+- Day 88 was dim and clear at night and remained safe enough to hold and rest at camp.

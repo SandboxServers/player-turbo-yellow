@@ -1,3 +1,1 @@
-Ashley Hammond held beside the four-bed camp through Day 86. At wake she was at -207,63,-158, with T.J., Justin, and Cassie nearby and Kiraifayi excluded. Carlos remained unconfirmed. Night was dim and clear; a phantom was east, and glass/wet/unknown routes were avoided. No complete route or safe task arrived, so Ashley made no move or trade and rested safely.
-
-Current priorities: remain together at camp, preserve supplies, accept no trade or movement without a complete direct proposal and safe return, and confirm Carlos before including him.
+Ashley Hammond held beside the camp beds through Day 88. The bed cluster remained safe and nearby: T.J., Justin, and Cassie were present, and Carlos had direct sight confirmation. Kiraifayi was excluded. The night was dim and clear, with no complete ordered route, final safe block, safe return, or direct T.J./Cadacious task. Ashley preserved the camp and supplies, made no move or trade, and rested safely.
