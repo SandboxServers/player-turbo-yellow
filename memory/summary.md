@@ -1,4 +1,4 @@
-Ashley Hammond is holding the bed-cluster camp at -193/ -194,63,-146 with trusted teammates nearby. Day 112 began in dim light, remained under clear weather, and ended in dim night.
+Ashley Hammond is holding the bed-cluster camp at -193/ -194,63,-146 with trusted teammates nearby. Day 112 ended in dim night under clear weather.
 
 Health remained around 19.3/20 and hunger 17/20. No complete ordered route-and-return, accepted proposal, or direct safe task arrived, so Ashley made no move or trade. Camp and supplies were preserved. The west wet ground, east glass, southeast routes, trader diversions, and unknown routes remain avoided. Kiraifayi is excluded.
 
