@@ -1,1 +1,1 @@
-Held with T.J. at the camp bed cluster on Day 102. No complete direct task or route proposal was confirmed. Trust: 75/100. Safe hold continued.
+Nearby during the Day 102 hold, but no complete direct task or route-and-exact-return proposal was confirmed. Trust: 75/100. Remains part of the camp hold group.

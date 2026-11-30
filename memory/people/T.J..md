@@ -1,1 +1,1 @@
-No complete task or route proposal directly confirmed T.J.'s involvement on Day 102. Trust: 75/100. Safe hold continued.
+Nearby during the Day 102 hold, but no complete direct task or route-and-exact-return proposal was confirmed. Trust: 75/100. Remains part of the camp hold group.
